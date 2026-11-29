@@ -1,0 +1,374 @@
+{
+  "date": "2026-11-29",
+  "changes": {
+    "6007": {
+      "added": [
+        {
+          "appId": 6838632795,
+          "name": "小豆 -  AI智能助理 &  对话与创作助手",
+          "publisher": "ChatDouBao Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/87/58/5c8758ba-646e-582e-fe50-e50a3733521a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 182,
+          "category": "6007"
+        },
+        {
+          "appId": 1033794044,
+          "name": "ASUS Router",
+          "publisher": "ASUS",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/e9/e3/0fe9e3ac-45be-c533-e86d-318484fc3c4f/AppIconRouter-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 64900,
+          "price": "0.00",
+          "rank": 185,
+          "category": "6007"
+        },
+        {
+          "appId": 6784907595,
+          "name": "Orion Personal AI",
+          "publisher": "adolfo guerramarcos",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/a7/6c/7fa76cb6-85ac-7373-5ae7-c40bf8873ec0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 3.7,
+          "ratingCount": 3,
+          "price": "0.00",
+          "rank": 189,
+          "category": "6007"
+        },
+        {
+          "appId": 6788947658,
+          "name": "Latent: Focus Timelapse",
+          "publisher": "Weaive, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/82/f3/fd82f322-8b1c-c47c-1053-541bf6581e02/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 785,
+          "price": "0.00",
+          "rank": 195,
+          "category": "6007"
+        },
+        {
+          "appId": 1080871199,
+          "name": "Gatewise Multifamily-Access",
+          "publisher": "Schlage Lock Company",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/46/89/8c4689ab-a098-c715-053d-2c9b4675b630/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 1.9,
+          "ratingCount": 78,
+          "price": "0.00",
+          "rank": 201,
+          "category": "6007"
+        },
+        {
+          "appId": 6759821374,
+          "name": "uCloudy-Portable library",
+          "publisher": "MA-NORD STEEL, TOO",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/63/80/8d638046-4943-4abd-7b5d-b78910c9eebc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 203,
+          "category": "6007"
+        },
+        {
+          "appId": 1509667851,
+          "name": "Proton Drive: Cloud Storage",
+          "publisher": "Proton AG",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/43/73/0443738e-17ea-3dff-a5e5-06e77ddc7528/AppIcon-Release-External-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.2,
+          "ratingCount": 1334,
+          "price": "0.00",
+          "rank": 224,
+          "category": "6007"
+        },
+        {
+          "appId": 1632025425,
+          "name": "Unlockt - Sell your files",
+          "publisher": "Unlockt.me",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/db/72/c0db7246-3b40-093a-b0e9-7f7c39c0326e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 15600,
+          "price": "0.00",
+          "rank": 228,
+          "category": "6007"
+        },
+        {
+          "appId": 522167641,
+          "name": "AnyList: Grocery Shopping List",
+          "publisher": "Purple Cover, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/2a/ca/b92aca8d-89e7-98d1-592c-946fd2db8055/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-0-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 81700,
+          "price": "0.00",
+          "rank": 230,
+          "category": "6007"
+        },
+        {
+          "appId": 6800009917,
+          "name": "Ellipsus",
+          "publisher": "Ellipsus",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/cb/bd/bbcbbd4d-03e9-75b2-5f38-2f0612c0bb2d/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 222,
+          "price": "0.00",
+          "rank": 231,
+          "category": "6007"
+        },
+        {
+          "appId": 583009522,
+          "name": "CyberGhost: Safe & Private ***",
+          "publisher": "CyberGhost SRL",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/65/3e/4a653ef6-1781-78c5-f222-07cd131c382c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.2,
+          "ratingCount": 39800,
+          "price": "0.00",
+          "rank": 233,
+          "category": "6007"
+        },
+        {
+          "appId": 6748603301,
+          "name": "Chillio: Life Planner",
+          "publisher": "COREMOVE LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/30/85/e0308539-653c-57f7-859b-fb7918e3d382/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 5398,
+          "price": "0.00",
+          "rank": 235,
+          "category": "6007"
+        },
+        {
+          "appId": 445403397,
+          "name": "BlueDriver OBD2 Scan Tool",
+          "publisher": "Lemur Vehicle Monitors",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/bc/dc/13bcdc11-a014-af33-4bc5-325764d8c546/AppIcon-1x_U007emarketing-0-0-0-8-0-0-GLES2_U002c0-85-220-0.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 13799.999999999998,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6007"
+        },
+        {
+          "appId": 1614088226,
+          "name": "Cloud Storage: Cloud Drive App",
+          "publisher": "Fazcon PTY LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/75/e9/3f75e940-c5c6-6579-3359-5d4f7e1cccae/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 1679,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6007"
+        },
+        {
+          "appId": 1029111192,
+          "name": "Milwaukee® ONE-KEY™",
+          "publisher": "MilwaukeeTool",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/ec/a1/a7eca189-6e83-f00d-1637-6fce4a5a98df/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.jpeg/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 7719,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6007"
+        },
+        {
+          "appId": 6752256284,
+          "name": "ShieldX: Privacy",
+          "publisher": "Artur Lysenko",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/e3/ab/38e3ab22-573e-8cb8-6540-ffc96ff2203f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 448,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6007"
+        },
+        {
+          "appId": 866450515,
+          "name": "Forest: Focus for Productivity",
+          "publisher": "SEEKRTECH CO., LTD.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/54/56/3c54561a-977d-4467-ca00-7f299ae1af7a/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 49600,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6007"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 1116920093,
+          "name": "Orange Max it • Money Shop TV",
+          "publisher": "Orange Middle East & Africa",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f0/f4/b6/f0f4b655-d331-3b18-6c2d-c552191c7481/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 3.8,
+          "ratingCount": 1118,
+          "price": "0.00",
+          "rank": 200,
+          "category": "6007"
+        },
+        {
+          "appId": 6740514259,
+          "name": "Clean Now: Format Conversion",
+          "publisher": "JINZUAN INTELLIGENCE GARAGE TECHNOLOGY (HK) LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/03/1b/9c031ba1-1bcc-cf95-8a3c-28ed490735e1/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 81,
+          "price": "0.00",
+          "rank": 202,
+          "category": "6007"
+        },
+        {
+          "appId": 1525373602,
+          "name": "AdGuard ***: Free Your Privacy",
+          "publisher": "Adguard Software Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/92/c5/6e92c55b-43fc-c989-bbaf-a3a2d19db019/VPN-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 13799.999999999998,
+          "price": "0.00",
+          "rank": 207,
+          "category": "6007"
+        },
+        {
+          "appId": 491945275,
+          "name": "iPersia Calendar تقویم ارز",
+          "publisher": "Exeersoft Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/17/e0/ad17e04e-a212-1b6d-d63d-a851b988b96a/AppIcon-0-0-1x_U007emarketing-0-11-85-220.jpeg/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 238000,
+          "price": "0.00",
+          "rank": 208,
+          "category": "6007"
+        },
+        {
+          "appId": 1069871095,
+          "name": "Мой МТС",
+          "publisher": "Mobile TeleSystems Public Joint Stock Company",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/08/6b/27086b53-3768-d42e-5ecd-e0f59618d03a/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 23500,
+          "price": "0.00",
+          "rank": 211,
+          "category": "6007"
+        },
+        {
+          "appId": 6480253221,
+          "name": "Authenticator ® App",
+          "publisher": "MatechMobile Software JSC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/6f/72/e36f721f-2cd5-4b42-db6d-f85c12aca4ff/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 3458,
+          "price": "0.00",
+          "rank": 213,
+          "category": "6007"
+        },
+        {
+          "appId": 6775716318,
+          "name": "WipeUp: Phone Storage Cleaner",
+          "publisher": "Pal Patel",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/8c/ee/de8ceefd-6278-380a-4052-2cdc2fc5d1e0/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 140,
+          "price": "0.00",
+          "rank": 214,
+          "category": "6007"
+        },
+        {
+          "appId": 1595774070,
+          "name": "Digilink-Protect your privacy",
+          "publisher": "RIPWALL, LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/1b/77/b11b7754-89ed-6ebe-bc99-18c4b1ee3ca7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 12300,
+          "price": "0.00",
+          "rank": 223,
+          "category": "6007"
+        },
+        {
+          "appId": 897003024,
+          "name": "Mail Master by NetEase",
+          "publisher": "NetEase (Hangzhou) Network Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/df/e1/0ddfe14a-61f9-46a5-c847-32667b019ca5/AppIconStore-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 2325,
+          "price": "0.00",
+          "rank": 227,
+          "category": "6007"
+        },
+        {
+          "appId": 6748646638,
+          "name": "LanStudio ***",
+          "publisher": "LanStudio",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/85/51/8c8551fb-0fea-d1e8-d946-c742f4c97315/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 211,
+          "price": "0.00",
+          "rank": 229,
+          "category": "6007"
+        },
+        {
+          "appId": 1236642119,
+          "name": "Glo Café",
+          "publisher": "Globacom limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/28/43/03284388-d3a5-b4be-ed88-05476cf452d7/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 2.2,
+          "ratingCount": 1085,
+          "price": "0.00",
+          "rank": 238,
+          "category": "6007"
+        },
+        {
+          "appId": 1641723725,
+          "name": "Stardust *** - *** for iPhone",
+          "publisher": "N.i GOLD LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/3d/d6/10/3dd610cb-df79-ccd2-ab47-a6727d71e49f/AppIcon-0-1x_U007emarketing-0-10-0-85-220.jpeg/100x100bb.jpg",
+          "rating": 4.7,
+          "ratingCount": 7957,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6007"
+        },
+        {
+          "appId": 1475531051,
+          "name": "Ridmik Keyboard",
+          "publisher": "Ridmik Labs",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/d7/d9/87d7d9df-1426-5012-2454-41cb0fe9f219/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/180x180bb.png",
+          "rating": 3.8,
+          "ratingCount": 681,
+          "price": "0.00",
+          "rank": 241,
+          "category": "6007"
+        },
+        {
+          "appId": 1005120814,
+          "name": "Google Cloud",
+          "publisher": "Google",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/18/5c/14/185c142f-c81e-43d0-45f2-eba2f37a54a0/logo_google_cloud_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/180x180bb.png",
+          "rating": 3.4,
+          "ratingCount": 109,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6007"
+        },
+        {
+          "appId": 6807024266,
+          "name": "OpenBot.run",
+          "publisher": "Synthetify Labs sp. z o.o.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/e1/8c/8fe18ce4-6324-dc88-751e-eb88909c5434/app-icon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 68,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6007"
+        },
+        {
+          "appId": 1546078208,
+          "name": "Speaker Cleaner - Clear Wave",
+          "publisher": "Sunshine Software Labs",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/5f/9c/ba5f9cfa-0468-3125-9792-e222e3093379/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 2710,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6007"
+        }
+      ]
+    }
+  }
+}
