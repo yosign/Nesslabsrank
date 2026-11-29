@@ -1,0 +1,330 @@
+{
+  "date": "2026-11-29",
+  "changes": {
+    "6012": {
+      "added": [
+        {
+          "appId": 1132187056,
+          "name": "Twinkly",
+          "publisher": "Twinkly srl",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/7f/a1/267fa13a-2705-e55a-7237-9cd874492c5e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 49300,
+          "price": "0.00",
+          "rank": 172,
+          "category": "6012"
+        },
+        {
+          "appId": 657758311,
+          "name": "LIFX",
+          "publisher": "LIFX",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/9e/3b/119e3b4b-9eb1-ab92-4d5f-e9cfa141346d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 3.7,
+          "ratingCount": 7146,
+          "price": "0.00",
+          "rank": 198,
+          "category": "6012"
+        },
+        {
+          "appId": 6502682594,
+          "name": "BrizLabs",
+          "publisher": "Shenzhen LinkTop Iot Co.,Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/47/1a/31471a8d-4f29-8de4-7e56-19d07160175c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 2.8,
+          "ratingCount": 77,
+          "price": "0.00",
+          "rank": 208,
+          "category": "6012"
+        },
+        {
+          "appId": 1115477521,
+          "name": "FlyLady: Routines & Cleaning",
+          "publisher": "FLY Premium Services, inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/b4/20/a8b4206e-31d8-09a4-a260-02c3326bf61e/AppIcon-prod-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 23600,
+          "price": "0.00",
+          "rank": 215,
+          "category": "6012"
+        },
+        {
+          "appId": 431685286,
+          "name": "Evite: Party Invitation Maker",
+          "publisher": "Evite, Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/4d/0e/f94d0eea-c9ac-4937-da97-a253ff2d9adb/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 520000,
+          "price": "0.00",
+          "rank": 229,
+          "category": "6012"
+        },
+        {
+          "appId": 1477030154,
+          "name": "Winix Smart",
+          "publisher": "WINIX INC.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/ff/b3/8fffb31c-ba08-4685-ddd5-e40bddca8ee9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 36000,
+          "price": "0.00",
+          "rank": 231,
+          "category": "6012"
+        },
+        {
+          "appId": 288487321,
+          "name": "Trulia Real Estate & Rentals",
+          "publisher": "Trulia, Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/a3/c9/12a3c93c-224b-ff29-fdbe-262a9b009aca/app-icon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 1420000,
+          "price": "0.00",
+          "rank": 232,
+          "category": "6012"
+        },
+        {
+          "appId": 1248669703,
+          "name": "Aqara Home",
+          "publisher": "Aqara Software Service Co.,Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/cd/a6/63cda61f-ba82-a1ac-71e8-2549825c7214/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 8186,
+          "price": "0.00",
+          "rank": 233,
+          "category": "6012"
+        },
+        {
+          "appId": 1222730617,
+          "name": "Parking Kitty",
+          "publisher": "City of Portland",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/d6/02/57d602dd-1866-679a-2f44-9f06eafa084f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 9366,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6012"
+        },
+        {
+          "appId": 1583154299,
+          "name": "OSAIO",
+          "publisher": "AFAR PTE. LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/d5/b4/ffd5b48c-a48c-c1b5-b08b-7612a7915986/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 3294,
+          "price": "0.00",
+          "rank": 240,
+          "category": "6012"
+        },
+        {
+          "appId": 1357742931,
+          "name": "Church Center",
+          "publisher": "Ministry Centered Technologies",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/35/84/113584af-98d1-be4f-1ee3-3846d0ad13bc/app_icon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 6557,
+          "price": "0.00",
+          "rank": 241,
+          "category": "6012"
+        },
+        {
+          "appId": 6759089677,
+          "name": "PrayerWall: Devotion&Trust",
+          "publisher": "IGNITEDDY TECH SDN.BHD.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/1b/fb/151bfb56-8f99-429c-2100-c0d01908c0e8/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 2114,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6012"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6754980416,
+          "name": "Location Finder: Phone Tracker",
+          "publisher": "ct-consult GmbH",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/de/03/d2de032c-a468-7aed-7f97-2ae97ad65338/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.1,
+          "ratingCount": 223,
+          "price": "0.00",
+          "rank": 87,
+          "category": "6012"
+        },
+        {
+          "appId": 6553957231,
+          "name": "Gather: All-in-One Mobility",
+          "publisher": "gather.life",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/f0/58/1cf0581e-0879-4c8a-92ed-91a6507bf4a7/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 1978,
+          "price": "0.00",
+          "rank": 140,
+          "category": "6012"
+        },
+        {
+          "appId": 6800439069,
+          "name": "Folk: friend in texts",
+          "publisher": "Nozomio",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/b5/2d/0eb52da1-106d-fce0-7170-feec777d0ed5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 612,
+          "price": "0.00",
+          "rank": 167,
+          "category": "6012"
+        },
+        {
+          "appId": 338701294,
+          "name": "OkCupid Dating: Date Singles",
+          "publisher": "Match Group Americas, LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/17/97/591797ba-17fe-70a1-4c6c-bc341689b7d6/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 290000,
+          "price": "0.00",
+          "rank": 176,
+          "category": "6012"
+        },
+        {
+          "appId": 6775974979,
+          "name": "DeepFind AI Search Agent",
+          "publisher": "Orbit Intelligence, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/1e/4d/171e4d44-d74f-be9f-be36-e1a7b01201e7/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 7311,
+          "price": "0.00",
+          "rank": 180,
+          "category": "6012"
+        },
+        {
+          "appId": 1609475671,
+          "name": "Moonsift - Wishlist Maker",
+          "publisher": "Moonsift Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/68/16/2b681646-5c0f-9a64-40cd-75ef5bfa7301/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 2353,
+          "price": "0.00",
+          "rank": 199,
+          "category": "6012"
+        },
+        {
+          "appId": 1669041518,
+          "name": "Find Phone: Device Tracker",
+          "publisher": "Webpeak OU",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/49/e4/1749e4f8-e9a7-0793-f4e3-290a4ff92df4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 80500,
+          "price": "0.00",
+          "rank": 204,
+          "category": "6012"
+        },
+        {
+          "appId": 315010649,
+          "name": "Alarm.com",
+          "publisher": "Alarm.com",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/a7/f0/b8a7f015-cda0-ece4-ecab-add1f380113a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 143000,
+          "price": "0.00",
+          "rank": 211,
+          "category": "6012"
+        },
+        {
+          "appId": 6819074674,
+          "name": "Super Lyve: Vibes With Friends",
+          "publisher": "Gerlinde Sassenberg",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/e5/08/00e5082d-2d1e-37b1-d5d6-66c61a77db33/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.2,
+          "ratingCount": 6,
+          "price": "0.00",
+          "rank": 217,
+          "category": "6012"
+        },
+        {
+          "appId": 1604464354,
+          "name": "ADT+",
+          "publisher": "ADT LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/26/72/0326721f-62b0-4dd6-fd52-fb153122fdd0/ADT_U002b_AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 66200,
+          "price": "0.00",
+          "rank": 218,
+          "category": "6012"
+        },
+        {
+          "appId": 1224627026,
+          "name": "Pampers Rewards",
+          "publisher": "Pampers by P&G - Nappies, Baby Products, & Rewards",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/ae/b4/e2aeb4bd-d71e-23d6-67fe-3bdbdb177158/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 209000,
+          "price": "0.00",
+          "rank": 229,
+          "category": "6012"
+        },
+        {
+          "appId": 6802919079,
+          "name": "Dwellia: AI Space Design",
+          "publisher": "Chengdu Dance Elephant Technology Co., LTD.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/b9/cd/53b9cdf3-7340-a1df-2b70-88bdff43df16/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 236,
+          "category": "6012"
+        },
+        {
+          "appId": 6754930176,
+          "name": "AI Interior Decor: Home Design",
+          "publisher": "Bloomion Tech",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/ae/70/dbae70b0-45c6-fe03-fc83-c680241bb6e6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 1787,
+          "price": "0.00",
+          "rank": 242,
+          "category": "6012"
+        },
+        {
+          "appId": 1663430725,
+          "name": "RIZZ",
+          "publisher": "TREND IT LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/3c/7e/683c7ee1-1f65-f79f-abfc-6c3bbdcf62f8/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.jpeg/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 40300,
+          "price": "0.00",
+          "rank": 243,
+          "category": "6012"
+        },
+        {
+          "appId": 6451155639,
+          "name": "Vet Tix",
+          "publisher": "Veteran Tickets Foundation",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/9e/09/229e09c4-a9f7-a7dd-152a-4fd7468c1b74/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 3.5,
+          "ratingCount": 351,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6012"
+        },
+        {
+          "appId": 6670536058,
+          "name": "District: Movies Events Dining",
+          "publisher": "Zomato Media Pvt. Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/50/d9/1d50d98e-1b21-c337-d377-367a879a73c0/AppIcon26-0-0-1x_U007ephone-0-0-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 1771,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6012"
+        },
+        {
+          "appId": 6473748536,
+          "name": "Astra - Life Advice",
+          "publisher": "Vert Ventures",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/4a/44/a24a4461-3bf0-8ad4-d684-f5d93e0d8a25/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 40000,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6012"
+        }
+      ]
+    }
+  }
+}
