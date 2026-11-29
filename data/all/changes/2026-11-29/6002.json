@@ -5,8 +5,8 @@
     {
       "appId": 6502297763,
       "previous_rank": 200,
-      "current_rank": 97,
-      "rank_change": 103,
+      "current_rank": 89,
+      "rank_change": 111,
       "category": "6002",
       "date": "2026-11-29",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/31/f9/f231f9ba-209e-fb70-a03c-ec7f2b9c831d/AppIcon-1x_U007ephone-0-1-0-85-220-0.png/180x180bb.png",
@@ -16,8 +16,8 @@
     {
       "appId": 1499828123,
       "previous_rank": 157,
-      "current_rank": 78,
-      "rank_change": 79,
+      "current_rank": 50,
+      "rank_change": 107,
       "category": "6002",
       "date": "2026-11-29",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/7e/3f/bc7e3f7b-ad14-8b78-9c62-98034687321c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
@@ -25,21 +25,10 @@
       "publisher": "Jasco Products Company LLC"
     },
     {
-      "appId": 1621229655,
-      "previous_rank": 186,
-      "current_rank": 111,
-      "rank_change": 75,
-      "category": "6002",
-      "date": "2026-11-29",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/48/0d/db480de7-de68-56a3-9fc3-fe908848c6f4/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
-      "app_name": "Sony | BRAVIA Connect",
-      "publisher": "Sony Corporation"
-    },
-    {
       "appId": 6755528083,
       "previous_rank": 243,
-      "current_rank": 175,
-      "rank_change": 68,
+      "current_rank": 144,
+      "rank_change": 99,
       "category": "6002",
       "date": "2026-11-29",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/f7/f9/5bf7f9df-9ceb-fbd1-294d-f189369c8ef2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
@@ -47,26 +36,37 @@
       "publisher": "BAO Apps"
     },
     {
-      "appId": 1564419343,
-      "previous_rank": 191,
-      "current_rank": 129,
-      "rank_change": 62,
-      "category": "6002",
-      "date": "2026-11-29",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/57/e9/5957e99d-aaa8-5a6e-8b43-e2d0d1f1a36f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
-      "app_name": "Dreamehome",
-      "publisher": "Dreame Innovation Technology (Suzhou) Co., Ltd."
-    },
-    {
       "appId": 6450443248,
       "previous_rank": 219,
-      "current_rank": 161,
-      "rank_change": 58,
+      "current_rank": 123,
+      "rank_change": 96,
       "category": "6002",
       "date": "2026-11-29",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/4d/58/6c4d5865-b76e-b491-90cf-690e9b6da758/AppIcon-0-0-1x_U007ephone-0-11-0-sRGB-85-220.png/180x180bb.png",
       "app_name": "Joyhub",
       "publisher": "Leo Seto"
+    },
+    {
+      "appId": 1621229655,
+      "previous_rank": 186,
+      "current_rank": 95,
+      "rank_change": 91,
+      "category": "6002",
+      "date": "2026-11-29",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/48/0d/db480de7-de68-56a3-9fc3-fe908848c6f4/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+      "app_name": "Sony | BRAVIA Connect",
+      "publisher": "Sony Corporation"
+    },
+    {
+      "appId": 1444627859,
+      "previous_rank": 221,
+      "current_rank": 132,
+      "rank_change": 89,
+      "category": "6002",
+      "date": "2026-11-29",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/b3/7e/92b37e33-a483-eda0-78d6-c530f82b0623/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png",
+      "app_name": "Bebird",
+      "publisher": "Black Bee Intelligent Manufacturing (Shenzhen) Technology Co., Ltd."
     }
   ]
 }
