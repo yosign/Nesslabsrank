@@ -5,8 +5,8 @@
     {
       "appId": 320606217,
       "previous_rank": 220,
-      "current_rank": 90,
-      "rank_change": 130,
+      "current_rank": 83,
+      "rank_change": 137,
       "category": "6013",
       "date": "2026-11-30",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/6d/c0/466dc04d-4a74-33dc-e41f-fb7993def81c/AppIconSleepCycle-0-0-1x_U007epad-0-1-0-0-85-220.png/180x180bb.png",
@@ -16,8 +16,8 @@
     {
       "appId": 1446447749,
       "previous_rank": 188,
-      "current_rank": 74,
-      "rank_change": 114,
+      "current_rank": 76,
+      "rank_change": 112,
       "category": "6013",
       "date": "2026-11-30",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/78/55/ab78557d-6969-88b4-6395-15f2ba18f114/AppIcon-0-0-1x_U007ephone-0-11-0-0-85-220.png/180x180bb.png",
@@ -25,21 +25,10 @@
       "publisher": "WELLTECH APPS LIMITED"
     },
     {
-      "appId": 839285684,
-      "previous_rank": 228,
-      "current_rank": 130,
-      "rank_change": 98,
-      "category": "6013",
-      "date": "2026-11-30",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/54/59/e3545944-6785-80f2-eb4d-eedb96d6e7a2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
-      "app_name": "Workout for Women: Home & Gym",
-      "publisher": "Fast Builder Limited"
-    },
-    {
       "appId": 6758021281,
       "previous_rank": 175,
-      "current_rank": 78,
-      "rank_change": 97,
+      "current_rank": 65,
+      "rank_change": 110,
       "category": "6013",
       "date": "2026-11-30",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/6e/c9/866ec966-8608-ae6b-9488-a9e56ad35187/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
@@ -47,26 +36,37 @@
       "publisher": "Dialed Labs Inc."
     },
     {
-      "appId": 6766233167,
-      "previous_rank": 194,
-      "current_rank": 115,
-      "rank_change": 79,
+      "appId": 839285684,
+      "previous_rank": 228,
+      "current_rank": 131,
+      "rank_change": 97,
       "category": "6013",
       "date": "2026-11-30",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/30/2a/45302a03-62ea-8e18-3116-ae84f73ca641/DayClass-0-0-1x_U007ephone-0-1-P3-85-220.png/180x180bb.png",
-      "app_name": "DayClass",
-      "publisher": "Simple.Life Apps, Inc."
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/54/59/e3545944-6785-80f2-eb4d-eedb96d6e7a2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+      "app_name": "Workout for Women: Home & Gym",
+      "publisher": "Fast Builder Limited"
     },
     {
       "appId": 1608405896,
       "previous_rank": 238,
-      "current_rank": 164,
-      "rank_change": 74,
+      "current_rank": 141,
+      "rank_change": 97,
       "category": "6013",
       "date": "2026-11-30",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/f3/51/34f351d5-df90-ddce-f372-125b23d16582/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
       "app_name": "Top Challenger Workout & Train",
       "publisher": "Top Challenger, Inc."
+    },
+    {
+      "appId": 6766233167,
+      "previous_rank": 194,
+      "current_rank": 118,
+      "rank_change": 76,
+      "category": "6013",
+      "date": "2026-11-30",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/30/2a/45302a03-62ea-8e18-3116-ae84f73ca641/DayClass-0-0-1x_U007ephone-0-1-P3-85-220.png/180x180bb.png",
+      "app_name": "DayClass",
+      "publisher": "Simple.Life Apps, Inc."
     }
   ]
 }
