@@ -1,0 +1,407 @@
+{
+  "date": "2026-11-30",
+  "changes": {
+    "6012": {
+      "added": [
+        {
+          "appId": 1372884614,
+          "name": "Spireworks",
+          "publisher": "Spireworks",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/fc/0c/15fc0c14-bae0-5662-f120-542757dea831/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/180x180bb.png",
+          "rating": 3.5,
+          "ratingCount": 136,
+          "price": "0.00",
+          "rank": 59,
+          "category": "6012"
+        },
+        {
+          "appId": 1357742931,
+          "name": "Church Center",
+          "publisher": "Ministry Centered Technologies",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/35/84/113584af-98d1-be4f-1ee3-3846d0ad13bc/app_icon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 6557,
+          "price": "0.00",
+          "rank": 68,
+          "category": "6012"
+        },
+        {
+          "appId": 1115477521,
+          "name": "FlyLady: Routines & Cleaning",
+          "publisher": "FLY Premium Services, inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/b4/20/a8b4206e-31d8-09a4-a260-02c3326bf61e/AppIcon-prod-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 23600,
+          "price": "0.00",
+          "rank": 178,
+          "category": "6012"
+        },
+        {
+          "appId": 6502682594,
+          "name": "BrizLabs",
+          "publisher": "Shenzhen LinkTop Iot Co.,Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/47/1a/31471a8d-4f29-8de4-7e56-19d07160175c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 2.8,
+          "ratingCount": 77,
+          "price": "0.00",
+          "rank": 181,
+          "category": "6012"
+        },
+        {
+          "appId": 1519461680,
+          "name": "Whering: Your Digital Closet",
+          "publisher": "Whering Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/a9/ac/8da9ace4-68cc-b414-fda3-f5dd4fd5945f/AppIcon-production-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 12200,
+          "price": "0.00",
+          "rank": 182,
+          "category": "6012"
+        },
+        {
+          "appId": 6756443424,
+          "name": "Hairu: AI Hairstyle Try On",
+          "publisher": "Max Klink",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/ef/f3/8aeff307-d320-1b48-baa7-75da5134870b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 613,
+          "price": "0.00",
+          "rank": 199,
+          "category": "6012"
+        },
+        {
+          "appId": 1543351744,
+          "name": "Keepsmile",
+          "publisher": "深圳市优智达科技有限公司",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/16/37/e316374f-f7cc-b243-3c8a-b724ac096f36/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/180x180bb.png",
+          "rating": 2.5,
+          "ratingCount": 4877,
+          "price": "0.00",
+          "rank": 215,
+          "category": "6012"
+        },
+        {
+          "appId": 6480463426,
+          "name": "SuperAlarm - Loud Alarm Clock",
+          "publisher": "Jiseop Han",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/d8/15/19d81509-a642-6a60-a208-04e4d7b0918c/AppIconNewLight-0-0-1x_U007epad-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 5558,
+          "price": "0.00",
+          "rank": 224,
+          "category": "6012"
+        },
+        {
+          "appId": 1623569698,
+          "name": "JoinBrands: UGC Creator Jobs",
+          "publisher": "Join Brands",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/55/c7/c755c74f-3233-4316-3f67-d44efd2953f5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 903,
+          "price": "0.00",
+          "rank": 227,
+          "category": "6012"
+        },
+        {
+          "appId": 1248669703,
+          "name": "Aqara Home",
+          "publisher": "Aqara Software Service Co.,Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/cd/a6/63cda61f-ba82-a1ac-71e8-2549825c7214/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 8186,
+          "price": "0.00",
+          "rank": 231,
+          "category": "6012"
+        },
+        {
+          "appId": 999707163,
+          "name": "Furbo - smartest pet camera",
+          "publisher": "Tomofun",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/bb/22/94bb2208-58a5-2bdd-c31d-cad8af7db358/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 5601,
+          "price": "0.00",
+          "rank": 236,
+          "category": "6012"
+        },
+        {
+          "appId": 1182728161,
+          "name": "Wyndy: Trusted Babysitting App",
+          "publisher": "Wyndy",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/bd/1f/13bd1fcf-f0b3-1867-1cc9-5d4d6c909b28/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 2461,
+          "price": "0.00",
+          "rank": 237,
+          "category": "6012"
+        },
+        {
+          "appId": 6449750416,
+          "name": "Plug AI: Texting Assistant",
+          "publisher": "Vert Media Partners LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/df/73/85df739e-b361-eefe-82ad-e05f524d223c/AppIcon_old-0-0-1x_U007ephone-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 16100.000000000002,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6012"
+        },
+        {
+          "appId": 6743861531,
+          "name": "WRizz: Rizz Keyboard",
+          "publisher": "DH Creations Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/7a/1f/1f7a1fa8-8eff-7747-218b-b717926e7c48/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 3860,
+          "price": "0.00",
+          "rank": 242,
+          "category": "6012"
+        },
+        {
+          "appId": 1477030154,
+          "name": "Winix Smart",
+          "publisher": "WINIX INC.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/ff/b3/8fffb31c-ba08-4685-ddd5-e40bddca8ee9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 36000,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6012"
+        },
+        {
+          "appId": 1663430725,
+          "name": "RIZZ",
+          "publisher": "TREND IT LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/3c/7e/683c7ee1-1f65-f79f-abfc-6c3bbdcf62f8/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.jpeg/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 40400,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6012"
+        },
+        {
+          "appId": 6739717915,
+          "name": "Embark Vet",
+          "publisher": "Embark Veterinary, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/2b/cf/a22bcf08-7ff7-e267-3ec7-2c216a2f300e/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 2772,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6012"
+        },
+        {
+          "appId": 6758983027,
+          "name": "Karpo: For the curious",
+          "publisher": "MACHINEPULSE PTE. LTD.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/f1/cf/d8f1cff7-9500-9eab-5262-b097f6c88289/AppIconClassic-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 70,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6012"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6743141285,
+          "name": "I.AM.GIA US & Canada",
+          "publisher": "A&S Labels Pty Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/4c/15/d84c150c-118c-1d5b-0800-adc75d518b22/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 3.1,
+          "ratingCount": 16,
+          "price": "0.00",
+          "rank": 127,
+          "category": "6012"
+        },
+        {
+          "appId": 1423831457,
+          "name": "ADT Control ®",
+          "publisher": "ADT LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/b2/a9/92b2a935-43ce-4148-c798-95f942d09ed5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 495000,
+          "price": "0.00",
+          "rank": 143,
+          "category": "6012"
+        },
+        {
+          "appId": 734547946,
+          "name": "Vivint",
+          "publisher": "Vivint",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/1c/d1/531cd10a-e61a-bdac-60a2-88d687203116/VIVAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 883000,
+          "price": "0.00",
+          "rank": 165,
+          "category": "6012"
+        },
+        {
+          "appId": 1438796283,
+          "name": "USAA DriveSafe",
+          "publisher": "USAA",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/5a/27/1f5a2711-1e05-c5fe-5f92-ba213b6d0fea/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 169000,
+          "price": "0.00",
+          "rank": 171,
+          "category": "6012"
+        },
+        {
+          "appId": 6499252863,
+          "name": "DOOR: Smart Access & Control",
+          "publisher": "Latchable, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/3c/27/3f3c2744-065a-aaad-0f42-ab6148184199/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 53400,
+          "price": "0.00",
+          "rank": 175,
+          "category": "6012"
+        },
+        {
+          "appId": 1481486650,
+          "name": "myVW",
+          "publisher": "Volkswagen of America Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/8a/ca/fe8aca30-938d-fc41-77b6-72c8b55c92ad/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 319000,
+          "price": "0.00",
+          "rank": 180,
+          "category": "6012"
+        },
+        {
+          "appId": 1101408626,
+          "name": "theCut: Find & Book Barbers",
+          "publisher": "theCut Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/7e/af/d07eafc7-971f-bdf1-00ee-1c8e387ad28e/app-icon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.jpeg/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 18300,
+          "price": "0.00",
+          "rank": 192,
+          "category": "6012"
+        },
+        {
+          "appId": 1565972415,
+          "name": "RAM®",
+          "publisher": "FCA US LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/aa/ee/0aaaee3c-ff64-ca07-8506-eff92a657edd/AppIcon.ram.prod-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 98200,
+          "price": "0.00",
+          "rank": 198,
+          "category": "6012"
+        },
+        {
+          "appId": 1604464354,
+          "name": "ADT+",
+          "publisher": "ADT LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/26/72/0326721f-62b0-4dd6-fd52-fb153122fdd0/ADT_U002b_AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 66500,
+          "price": "0.00",
+          "rank": 208,
+          "category": "6012"
+        },
+        {
+          "appId": 6754980416,
+          "name": "Location Finder: Phone Tracker",
+          "publisher": "ct-consult GmbH",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/de/03/d2de032c-a468-7aed-7f97-2ae97ad65338/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.1,
+          "ratingCount": 223,
+          "price": "0.00",
+          "rank": 216,
+          "category": "6012"
+        },
+        {
+          "appId": 315010649,
+          "name": "Alarm.com",
+          "publisher": "Alarm.com",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/a7/f0/b8a7f015-cda0-ece4-ecab-add1f380113a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 143000,
+          "price": "0.00",
+          "rank": 222,
+          "category": "6012"
+        },
+        {
+          "appId": 6752771686,
+          "name": "AI Decor - AI Home Design",
+          "publisher": "Yspira Digital",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/fa/4c/5bfa4c79-46eb-e728-c8e3-c41ccb0d58a5/AppIcon-0-0-1x_U007epad-0-1-0-P3-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 8551,
+          "price": "0.00",
+          "rank": 226,
+          "category": "6012"
+        },
+        {
+          "appId": 6473748536,
+          "name": "Astra - Life Advice",
+          "publisher": "Vert Ventures",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/50/a4/3c50a4cd-1887-21f9-86ba-74f9991ee89f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 40000,
+          "price": "0.00",
+          "rank": 233,
+          "category": "6012"
+        },
+        {
+          "appId": 1609475671,
+          "name": "Moonsift - Wishlist Maker",
+          "publisher": "Moonsift Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/68/16/2b681646-5c0f-9a64-40cd-75ef5bfa7301/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 2403,
+          "price": "0.00",
+          "rank": 237,
+          "category": "6012"
+        },
+        {
+          "appId": 792612452,
+          "name": "Sensi",
+          "publisher": "Copeland LP",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/8c/f2/978cf298-05fd-349c-31ff-cf078e42e99c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 249000,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6012"
+        },
+        {
+          "appId": 1280670682,
+          "name": "SmartRent",
+          "publisher": "Smartrent.com, LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/5e/fc/735efcc3-edc9-a728-b000-5d3b22c66d06/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 125000,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6012"
+        },
+        {
+          "appId": 6754930176,
+          "name": "AI Interior Decor: Home Design",
+          "publisher": "Bloomion Tech",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/ae/70/dbae70b0-45c6-fe03-fc83-c680241bb6e6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 1787,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6012"
+        },
+        {
+          "appId": 6744415578,
+          "name": "MySimilac Rewards",
+          "publisher": "Abbott",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/94/6e/f1946e85-b4ed-c75a-0989-26485d13727e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 2.2,
+          "ratingCount": 120,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6012"
+        }
+      ]
+    }
+  }
+}
