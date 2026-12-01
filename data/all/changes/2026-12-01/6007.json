@@ -3,21 +3,10 @@
   "genre": "6007",
   "topRisers": [
     {
-      "appId": 1091505266,
-      "previous_rank": 248,
-      "current_rank": 120,
-      "rank_change": 128,
-      "category": "6007",
-      "date": "2026-12-01",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/36/15/7f361580-1c0c-89f8-1a25-0fc545d7ac02/SharePointAppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/180x180bb.png",
-      "app_name": "Microsoft SharePoint",
-      "publisher": "Microsoft Corporation"
-    },
-    {
       "appId": 1540124885,
       "previous_rank": 228,
-      "current_rank": 106,
-      "rank_change": 122,
+      "current_rank": 111,
+      "rank_change": 117,
       "category": "6007",
       "date": "2026-12-01",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/41/ed/c041ed90-9f5f-f387-f4ee-8f9bbf495793/AppIcon-2-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png",
@@ -25,10 +14,21 @@
       "publisher": "LCS"
     },
     {
+      "appId": 1091505266,
+      "previous_rank": 248,
+      "current_rank": 131,
+      "rank_change": 117,
+      "category": "6007",
+      "date": "2026-12-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/36/15/7f361580-1c0c-89f8-1a25-0fc545d7ac02/SharePointAppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/180x180bb.png",
+      "app_name": "Microsoft SharePoint",
+      "publisher": "Microsoft Corporation"
+    },
+    {
       "appId": 6788947658,
       "previous_rank": 185,
-      "current_rank": 65,
-      "rank_change": 120,
+      "current_rank": 73,
+      "rank_change": 112,
       "category": "6007",
       "date": "2026-12-01",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/82/f3/fd82f322-8b1c-c47c-1053-541bf6581e02/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
@@ -38,8 +38,8 @@
     {
       "appId": 1401184723,
       "previous_rank": 174,
-      "current_rank": 62,
-      "rank_change": 112,
+      "current_rank": 68,
+      "rank_change": 106,
       "category": "6007",
       "date": "2026-12-01",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/a6/4f/70a64f57-1cf5-94eb-85f5-b0f0e32990b4/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
@@ -47,26 +47,26 @@
       "publisher": "Double Good"
     },
     {
+      "appId": 6448588504,
+      "previous_rank": 159,
+      "current_rank": 66,
+      "rank_change": 93,
+      "category": "6007",
+      "date": "2026-12-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/42/05/07420588-cf25-8264-e736-2ca81c7a3766/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+      "app_name": "Red***: ***, eSIM & Security",
+      "publisher": "RedVPN"
+    },
+    {
       "appId": 412650768,
       "previous_rank": 225,
-      "current_rank": 116,
-      "rank_change": 109,
+      "current_rank": 132,
+      "rank_change": 93,
       "category": "6007",
       "date": "2026-12-01",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/89/e4/ec89e46b-a1c8-185a-90a4-1ba5cf21fd60/appIcon-0-1x_U007epad-0-11-0-85-220-0.png/180x180bb.png",
       "app_name": "EZ Receipts",
       "publisher": "HealthEquity"
-    },
-    {
-      "appId": 1515133401,
-      "previous_rank": 209,
-      "current_rank": 125,
-      "rank_change": 84,
-      "category": "6007",
-      "date": "2026-12-01",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/4a/43/0a4a4334-841c-9709-877f-c61fa19ad178/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
-      "app_name": "PDF Converter - Word to PDF",
-      "publisher": "Minimodev Technologies LTD"
     }
   ]
 }
