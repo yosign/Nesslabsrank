@@ -1,0 +1,539 @@
+{
+  "date": "2026-12-01",
+  "changes": {
+    "6007": {
+      "added": [
+        {
+          "appId": 1136298377,
+          "name": "Cleanfox - Email Cleaner",
+          "publisher": "FOXINTEL",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/af/31/c9af3179-8999-8d40-77f7-e7f7105ea716/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 27400.000000000004,
+          "price": "0.00",
+          "rank": 173,
+          "category": "6007"
+        },
+        {
+          "appId": 6784907595,
+          "name": "Orion Personal AI",
+          "publisher": "adolfo guerramarcos",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/f5/9d/60f59da3-b178-71a1-db59-3e6b185dab53/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 5,
+          "ratingCount": 6,
+          "price": "0.00",
+          "rank": 181,
+          "category": "6007"
+        },
+        {
+          "appId": 1590978658,
+          "name": "EquateAccess",
+          "publisher": "Equatex AG",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/3b/fc/b73bfcfc-d71e-f295-3bee-81990ddc8714/app_icon-0-0-1x_U007ephone-0-0-0-11-0-0-85-220.png/180x180bb.png",
+          "rating": 1.3,
+          "ratingCount": 238,
+          "price": "0.00",
+          "rank": 182,
+          "category": "6007"
+        },
+        {
+          "appId": 6463116243,
+          "name": "Quillbot-AI Writing & Keyboard",
+          "publisher": "QuillBot, a Learneo Inc. business",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/89/a9/8e89a979-6a1b-f97d-4f37-372eff9b57f4/qb_app_icon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 3123,
+          "price": "0.00",
+          "rank": 186,
+          "category": "6007"
+        },
+        {
+          "appId": 1448454304,
+          "name": "Wepa Print",
+          "publisher": "WEPA Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/36/0e/f1360e42-f7e2-9b9c-71c2-5dad144d4d1b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 1.5,
+          "ratingCount": 475,
+          "price": "0.00",
+          "rank": 191,
+          "category": "6007"
+        },
+        {
+          "appId": 6745221060,
+          "name": "Authenticator App - 2FA &. MFA",
+          "publisher": "APPLY DIJITAL HIZMETLER TICARET LIMITED SIRKETI",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/06/f2/b206f278-77ad-5cea-7b8b-bc709b4298a2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 303,
+          "price": "0.00",
+          "rank": 192,
+          "category": "6007"
+        },
+        {
+          "appId": 6449222543,
+          "name": "Toys for Tots",
+          "publisher": "Marine Toys for Tots Foundation",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/45/d7/3045d780-87c7-143c-2cea-c63df4d39926/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.1,
+          "ratingCount": 9,
+          "price": "0.00",
+          "rank": 196,
+          "category": "6007"
+        },
+        {
+          "appId": 1080871199,
+          "name": "Gatewise Multifamily-Access",
+          "publisher": "Schlage Lock Company",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/46/89/8c4689ab-a098-c715-053d-2c9b4675b630/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 1.9,
+          "ratingCount": 78,
+          "price": "0.00",
+          "rank": 197,
+          "category": "6007"
+        },
+        {
+          "appId": 6445823638,
+          "name": "Homeaglow for Cleaners",
+          "publisher": "homeaglow",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/74/4a/6f744ae3-8a12-a160-c835-aa5f0683329f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 17400,
+          "price": "0.00",
+          "rank": 198,
+          "category": "6007"
+        },
+        {
+          "appId": 909262651,
+          "name": "Zoho Mail - Email and Calendar",
+          "publisher": "Zoho Corporation",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/4d/44/264d4401-b70e-e80c-59cb-32e54300039f/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 8038,
+          "price": "0.00",
+          "rank": 204,
+          "category": "6007"
+        },
+        {
+          "appId": 461504587,
+          "name": "Trello: Daily Task Tracker",
+          "publisher": "Trello, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/11/46/941146d8-d3f0-3984-bf8b-93d5888da36c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 7059,
+          "price": "0.00",
+          "rank": 205,
+          "category": "6007"
+        },
+        {
+          "appId": 6443812921,
+          "name": "Cubbily Shared Family Calendar",
+          "publisher": "DISCOVERY BAY PTE. LTD.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/3c/db/903cdbbe-7dfe-488e-f75c-b2f63e74e25d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 1394,
+          "price": "0.00",
+          "rank": 207,
+          "category": "6007"
+        },
+        {
+          "appId": 6756182989,
+          "name": "Countdown Widget: Days Until",
+          "publisher": "APPLAYERS LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/13/5a/f4135a77-dcb3-ad80-98b7-306e1cf6ec7d/Icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 674,
+          "price": "0.00",
+          "rank": 212,
+          "category": "6007"
+        },
+        {
+          "appId": 743974925,
+          "name": "PDF Expert: Editor & Reader",
+          "publisher": "Readdle Technologies Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/7c/6d/ba7c6d16-e67f-5bf4-3096-02200237cb6c/AppIcon-Production-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 217000,
+          "price": "0.00",
+          "rank": 213,
+          "category": "6007"
+        },
+        {
+          "appId": 6480253221,
+          "name": "Authenticator ® App",
+          "publisher": "MatechMobile Software JSC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/6f/72/e36f721f-2cd5-4b42-db6d-f85c12aca4ff/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 3476,
+          "price": "0.00",
+          "rank": 221,
+          "category": "6007"
+        },
+        {
+          "appId": 1474967653,
+          "name": "BlockSite: Block Apps & Focus",
+          "publisher": "BlockSite LP",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/46/17/1d46171a-1939-4b0f-9b67-822f7c98279d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 6329,
+          "price": "0.00",
+          "rank": 224,
+          "category": "6007"
+        },
+        {
+          "appId": 496889629,
+          "name": "FamilyWall: Family Organizer",
+          "publisher": "Family & Co",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/10/32/ff10326b-f321-cdcb-3d96-4418afca0123/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 25400,
+          "price": "0.00",
+          "rank": 225,
+          "category": "6007"
+        },
+        {
+          "appId": 6470381988,
+          "name": "Forms fоr Google Form",
+          "publisher": "Sanpeliano LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/9d/88/2a9d886c-a2a2-8c81-7298-2e0bfe3545b5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 5311,
+          "price": "0.00",
+          "rank": 227,
+          "category": "6007"
+        },
+        {
+          "appId": 489262811,
+          "name": "SignNow: e-Signature app",
+          "publisher": "airSlate, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/80/40/50804000-0f4e-dc46-68cf-3516eb86148a/AppIcon-0-0-1x_U007emarketing-0-11-0-0-GLES2_U002c0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 18300,
+          "price": "0.00",
+          "rank": 230,
+          "category": "6007"
+        },
+        {
+          "appId": 6800009917,
+          "name": "Ellipsus",
+          "publisher": "Ellipsus",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/cb/bd/bbcbbd4d-03e9-75b2-5f38-2f0612c0bb2d/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 222,
+          "price": "0.00",
+          "rank": 237,
+          "category": "6007"
+        },
+        {
+          "appId": 6502340091,
+          "name": "Text to Speech - Listen AI",
+          "publisher": "CODEWAY TECHNOLOGIES - FZCO",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/1c/3f/951c3fa0-1a91-4ae2-6b4a-cfb9a2dcac07/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 6312,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6007"
+        },
+        {
+          "appId": 6760768570,
+          "name": "Ace - Chat & Assistant",
+          "publisher": "BrowseAI LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/de/fe/20defe2e-b1dd-0c60-07f8-bef9cbfd3bb7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 3.6,
+          "ratingCount": 56,
+          "price": "0.00",
+          "rank": 243,
+          "category": "6007"
+        },
+        {
+          "appId": 1121088244,
+          "name": "DayCount",
+          "publisher": "Zaminiti Pty Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/9c/79/219c7995-4c81-ed6e-cbc6-df5eca8138e9/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 26300,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6007"
+        },
+        {
+          "appId": 1609286976,
+          "name": "Empower, by ISN",
+          "publisher": "ISNetworld",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/6a/82/866a82e1-e2e9-bbd1-0946-5d8e9db686ec/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 31700,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6007"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6825325723,
+          "name": "Ellie — Second Opinion",
+          "publisher": "POLY INTERNATIONAL TRADING SDN. BHD.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/0e/67/910e6764-398a-7bda-5469-a86383701fc1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 161,
+          "category": "6007"
+        },
+        {
+          "appId": 6822210227,
+          "name": "TidyPop",
+          "publisher": "SMALL RED CAT LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/7a/1a/f97a1a8c-b661-5ad7-25d2-268f2d3c0f28/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 3.9,
+          "ratingCount": 15,
+          "price": "0.00",
+          "rank": 162,
+          "category": "6007"
+        },
+        {
+          "appId": 6757454480,
+          "name": "ВПН - Супер *** Proxy",
+          "publisher": "FREE VPN CO., LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/a0/8d/02a08d86-513f-a1f9-fedf-f8d61a0cde8e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.2,
+          "ratingCount": 5028,
+          "price": "0.00",
+          "rank": 177,
+          "category": "6007"
+        },
+        {
+          "appId": 553266487,
+          "name": "Yandex Disk secure storage",
+          "publisher": "Direct Cursus Computer Systems Trading",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/df/18/f5df182b-37bd-7bf0-ac1a-462751dd83c9/AppIconDisk-0-0-1x_U007epad-0-1-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 6384,
+          "price": "0.00",
+          "rank": 186,
+          "category": "6007"
+        },
+        {
+          "appId": 1615422104,
+          "name": "Wire*** - Fast *** & Proxy",
+          "publisher": "WEILAI NETWORK TECHNOLOGY CO., LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/eb/9a/bfeb9a96-5f74-9e0d-538f-7a08b61f41b0/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 111000,
+          "price": "0.00",
+          "rank": 195,
+          "category": "6007"
+        },
+        {
+          "appId": 1282216562,
+          "name": "*** - Fast *** Proxy",
+          "publisher": "Mobile Jump Pte Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/f9/f5/01f9f5ae-1307-a34a-e453-e0f974833204/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.jpeg/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 178000,
+          "price": "0.00",
+          "rank": 196,
+          "category": "6007"
+        },
+        {
+          "appId": 6746785083,
+          "name": "Playbacks: AI Note Taker",
+          "publisher": "Playbacks",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/d4/37/1dd43700-cd4a-ca21-9ade-6c53e0c0cca2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 1378,
+          "price": "0.00",
+          "rank": 197,
+          "category": "6007"
+        },
+        {
+          "appId": 6759821374,
+          "name": "uCloudy-Portable library",
+          "publisher": "MA-NORD STEEL, TOO",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/63/80/8d638046-4943-4abd-7b5d-b78910c9eebc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 199,
+          "category": "6007"
+        },
+        {
+          "appId": 491945275,
+          "name": "iPersia Calendar تقویم ارز",
+          "publisher": "Exeersoft Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/17/e0/ad17e04e-a212-1b6d-d63d-a851b988b96a/AppIcon-0-0-1x_U007emarketing-0-11-85-220.jpeg/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 238000,
+          "price": "0.00",
+          "rank": 202,
+          "category": "6007"
+        },
+        {
+          "appId": 1069871095,
+          "name": "Мой МТС",
+          "publisher": "Mobile TeleSystems Public Joint Stock Company",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/08/6b/27086b53-3768-d42e-5ecd-e0f59618d03a/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 23500,
+          "price": "0.00",
+          "rank": 208,
+          "category": "6007"
+        },
+        {
+          "appId": 6779576561,
+          "name": "*** Proxy: Fast & Secure ***",
+          "publisher": "Hong Kong Real Joy Technology Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/95/fc/4d95fc6f-5541-15c5-8ec2-f52cab2cdc5a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 783,
+          "price": "0.00",
+          "rank": 215,
+          "category": "6007"
+        },
+        {
+          "appId": 6805447002,
+          "name": "Voicenote AI ：Note Taker",
+          "publisher": "冠宇 陈",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/4d/de/164dde3c-cc2e-39ee-9c0c-3ba4ef41f5f8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 218,
+          "category": "6007"
+        },
+        {
+          "appId": 1562976967,
+          "name": "Fonts - Install Font",
+          "publisher": "OCO Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/2a/c7/6c/2ac76ce6-1009-2578-6c01-00b93cda9593/AppIcon-1x_U007emarketing-0-7-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 15000,
+          "price": "0.00",
+          "rank": 219,
+          "category": "6007"
+        },
+        {
+          "appId": 391093033,
+          "name": "Member Tools",
+          "publisher": "The Church of Jesus Christ of Latter-day Saints",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/56/7c/8a567c18-9e23-7955-d32b-6016ccb39648/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 115000,
+          "price": "0.00",
+          "rank": 220,
+          "category": "6007"
+        },
+        {
+          "appId": 6809529696,
+          "name": "Platen — Paper & Ink",
+          "publisher": "Jerry Munyoka Nkongolo",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/f6/2f/47f62f59-cb68-8da5-ca7e-3ef278075ed5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 129,
+          "price": "0.00",
+          "rank": 222,
+          "category": "6007"
+        },
+        {
+          "appId": 1532634346,
+          "name": "Ostrich *** - Proxy Master",
+          "publisher": "GeWare Technology Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/91/0b/7f910b08-96c6-550a-b7f7-01f7fd4d09e4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 23800,
+          "price": "0.00",
+          "rank": 223,
+          "category": "6007"
+        },
+        {
+          "appId": 6470222478,
+          "name": "HappMody - Working Game Mods",
+          "publisher": "Oleksandr Korniienko",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/6f/e9/aa6fe958-98ae-8ab7-4c27-585a65919502/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 3.4,
+          "ratingCount": 58,
+          "price": "0.00",
+          "rank": 227,
+          "category": "6007"
+        },
+        {
+          "appId": 1525373602,
+          "name": "AdGuard ***: Free Your Privacy",
+          "publisher": "Adguard Software Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/92/c5/6e92c55b-43fc-c989-bbaf-a3a2d19db019/VPN-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 13799.999999999998,
+          "price": "0.00",
+          "rank": 229,
+          "category": "6007"
+        },
+        {
+          "appId": 6760273542,
+          "name": "Fire *** - Fast *** Proxy",
+          "publisher": "Da Bomb, LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/39/72/b4397275-869e-c8c9-eca7-f674dba110f2/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.2,
+          "ratingCount": 102,
+          "price": "0.00",
+          "rank": 231,
+          "category": "6007"
+        },
+        {
+          "appId": 6748603301,
+          "name": "Chillio: Life Planner",
+          "publisher": "COREMOVE LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/30/85/e0308539-653c-57f7-859b-fb7918e3d382/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 5451,
+          "price": "0.00",
+          "rank": 232,
+          "category": "6007"
+        },
+        {
+          "appId": 6761168714,
+          "name": "Vincen - Your Super AI Agent",
+          "publisher": "Apptribe Dijital Hizmetler Limited Sirketi",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/9e/24/8c9e249e-02ac-e7f7-cb60-1aa73e11032a/new_logo-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 2502,
+          "price": "0.00",
+          "rank": 233,
+          "category": "6007"
+        },
+        {
+          "appId": 1475531051,
+          "name": "Ridmik Keyboard",
+          "publisher": "Ridmik Labs",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/d7/d9/87d7d9df-1426-5012-2454-41cb0fe9f219/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/180x180bb.png",
+          "rating": 3.8,
+          "ratingCount": 681,
+          "price": "0.00",
+          "rank": 234,
+          "category": "6007"
+        },
+        {
+          "appId": 1386930269,
+          "name": "LA Wallet",
+          "publisher": "Louisiana Division of Administration",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/94/ce/a294ceb6-fc08-95e4-7af0-5f4a7094b90b/appicon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png",
+          "rating": 3.4,
+          "ratingCount": 1187,
+          "price": "0.00",
+          "rank": 240,
+          "category": "6007"
+        },
+        {
+          "appId": 6749645337,
+          "name": "Google AI Edge Gallery",
+          "publisher": "Google",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/9e/b3/b29eb3a6-4228-987d-2c27-3984c0c0e69a/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-0-85-220.png/180x180bb.png",
+          "rating": 4.1,
+          "ratingCount": 175,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6007"
+        }
+      ]
+    }
+  }
+}
