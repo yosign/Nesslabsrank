@@ -1,0 +1,517 @@
+{
+  "date": "2026-12-01",
+  "changes": {
+    "6013": {
+      "added": [
+        {
+          "appId": 6811146921,
+          "name": "Homemade: Non-Toxic Recipes",
+          "publisher": "Homemade Labs",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/bc/62/eebc6231-45f5-7b47-675a-c74b537fc965/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 102,
+          "price": "0.00",
+          "rank": 74,
+          "category": "6013"
+        },
+        {
+          "appId": 6471596320,
+          "name": "Limber Health Home Exercise",
+          "publisher": "Limber Health, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/41/61/d74161fd-6f4a-78d1-08e8-1254ac5b0819/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.1,
+          "ratingCount": 566,
+          "price": "0.00",
+          "rank": 152,
+          "category": "6013"
+        },
+        {
+          "appId": 6743873832,
+          "name": "Mindflow AI: Overcome ADHD",
+          "publisher": "Mindflow AI Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/1b/23/f81b23f8-a1c4-1aa1-9670-706f42ed0f63/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 3025,
+          "price": "0.00",
+          "rank": 160,
+          "category": "6013"
+        },
+        {
+          "appId": 6502008032,
+          "name": "FusionGO",
+          "publisher": "InnoSoft Canada Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/29/ad/5429ad17-c184-7bc8-098b-510bb88b3170/productionAppIcon-1x_U007emarketing-0-11-0-85-220-0.png/180x180bb.png",
+          "rating": 2.7,
+          "ratingCount": 18,
+          "price": "0.00",
+          "rank": 162,
+          "category": "6013"
+        },
+        {
+          "appId": 571088532,
+          "name": "BCBSIL",
+          "publisher": "Blue Cross and Blue Shield of Illinois",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/45/78/eb45782a-46a2-96a6-837e-bb2808ddecb5/AppIcon-IL-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 31000,
+          "price": "0.00",
+          "rank": 180,
+          "category": "6013"
+        },
+        {
+          "appId": 793322895,
+          "name": "Personify Health",
+          "publisher": "Personify Health, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/f9/60/42f960e9-1d43-7fe7-3d88-4c743dcec739/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 253000,
+          "price": "0.00",
+          "rank": 190,
+          "category": "6013"
+        },
+        {
+          "appId": 1636906550,
+          "name": "myAPP by AdaptHealth",
+          "publisher": "AdaptHealth Corp",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/86/ca/1386cac4-0ed8-bb74-d434-5c6500e2d4d2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 11800,
+          "price": "0.00",
+          "rank": 193,
+          "category": "6013"
+        },
+        {
+          "appId": 1487751824,
+          "name": "Solin: Challenges & Nutrition",
+          "publisher": "Solin",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/12/70/b012704d-801d-ce47-9a76-c568d424d061/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 4113,
+          "price": "0.00",
+          "rank": 199,
+          "category": "6013"
+        },
+        {
+          "appId": 6781622650,
+          "name": "Khtwa: AI Calorie Counter",
+          "publisher": "Abdulrahman Maaz",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/a9/a5/c6a9a5eb-9ad7-74c7-bbce-b3c75111fa1d/Icon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 202,
+          "price": "0.00",
+          "rank": 209,
+          "category": "6013"
+        },
+        {
+          "appId": 931986739,
+          "name": "Your Texas Benefits",
+          "publisher": "HHSC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/d7/d5/c4d7d5af-ef3d-9744-f8fb-a84ee27ca0e5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 388000,
+          "price": "0.00",
+          "rank": 210,
+          "category": "6013"
+        },
+        {
+          "appId": 1534654470,
+          "name": "Lyra Health",
+          "publisher": "Lyra Health, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/6e/1d/366e1d07-e015-fa8e-2aef-1b5eba55aeeb/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 8020,
+          "price": "0.00",
+          "rank": 221,
+          "category": "6013"
+        },
+        {
+          "appId": 6475697994,
+          "name": "Connect Pelvic Floor Fitness",
+          "publisher": "Find Your Fitness LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/39/0f/b1390fbf-2c51-b7ff-af3b-b9a7660f4b9c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 5,
+          "ratingCount": 496,
+          "price": "0.00",
+          "rank": 225,
+          "category": "6013"
+        },
+        {
+          "appId": 1185595325,
+          "name": "NYC ACCESS HRA",
+          "publisher": "Department of Information Technology And Telecomm",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/f7/56/dff756d9-5599-ad37-db11-fb47e39590d5/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.jpg",
+          "rating": 4.6,
+          "ratingCount": 150000,
+          "price": "0.00",
+          "rank": 227,
+          "category": "6013"
+        },
+        {
+          "appId": 6448703360,
+          "name": "MyRepeat: Patient Rewards",
+          "publisher": "RepeatMD, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/43/0b/4b430b4d-5b4f-b85f-5207-325ecd4d9c3b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 27700,
+          "price": "0.00",
+          "rank": 234,
+          "category": "6013"
+        },
+        {
+          "appId": 1309909578,
+          "name": "PushPress Members",
+          "publisher": "PushPress, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/c2/b4/14c2b421-6d95-b577-e4f5-0765a7e01459/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 6712,
+          "price": "0.00",
+          "rank": 235,
+          "category": "6013"
+        },
+        {
+          "appId": 1562706384,
+          "name": "How We Feel",
+          "publisher": "The How We Feel Project, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/7a/7e/547a7ee3-6657-e12b-5794-c04ce4b5a426/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 30500,
+          "price": "0.00",
+          "rank": 237,
+          "category": "6013"
+        },
+        {
+          "appId": 6444292787,
+          "name": "Hybrid Calisthenics",
+          "publisher": "Hybrid Calisthenics LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/2b/99/8f2b993f-134f-b44d-c479-5ab6708d1594/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 3229,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6013"
+        },
+        {
+          "appId": 6754048419,
+          "name": "Sobo: Sober Best Friend",
+          "publisher": "Grata Health",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/c7/15/83c715df-f52e-12ad-58f1-b097ea92e70b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 2085,
+          "price": "0.00",
+          "rank": 240,
+          "category": "6013"
+        },
+        {
+          "appId": 1609482416,
+          "name": "JETSET Pilates",
+          "publisher": "Geisler Young",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/d0/82/8dd08228-73f1-d67a-4a5a-aa69242e4dfe/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 5,
+          "ratingCount": 6861,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6013"
+        },
+        {
+          "appId": 728293729,
+          "name": "Blue Shield of California",
+          "publisher": "Blue Shield of California",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/87/48/8e8748b2-2504-092f-c43a-caa976b26d9e/AppIcon-0-0-1x_U007emarketing-0-0-0-6-0-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 21100,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6013"
+        },
+        {
+          "appId": 6767491627,
+          "name": "TrailPay:Health & Wealth",
+          "publisher": "Quantivox Technology Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/39/f9/3539f981-2500-0ffb-a201-e7b0fe0cc3ef/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 1521,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6013"
+        },
+        {
+          "appId": 6770570604,
+          "name": "Stance: AI Workout Coach",
+          "publisher": "Ysamihal Labs",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/92/77/f2927727-b7c5-a615-7d5c-c5c0f37636c3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 96,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6013"
+        },
+        {
+          "appId": 6737156524,
+          "name": "MacroFactor Workouts: Tracker",
+          "publisher": "Stronger By Science Technologies LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/b0/30/08b03088-4d18-09f0-fcf0-87b88d82d4a5/WorkoutsAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 5065,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6013"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 1341944736,
+          "name": "Insomnia Coach",
+          "publisher": "US Department of Veterans Affairs (VA)",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/0b/64/830b641e-51b4-bea4-054a-87ac1675d819/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 3.7,
+          "ratingCount": 90,
+          "price": "0.00",
+          "rank": 142,
+          "category": "6013"
+        },
+        {
+          "appId": 6761263730,
+          "name": "sotie: AI Best Friend",
+          "publisher": "pvlppv",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/d9/14/b2d914b3-43dd-971c-3292-caf1e72117a8/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 32,
+          "price": "0.00",
+          "rank": 173,
+          "category": "6013"
+        },
+        {
+          "appId": 6777871057,
+          "name": "PaceGains: Walk & Gain More",
+          "publisher": "MindsEye Mobile Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/8a/02/f28a0219-c6c6-133a-cae9-020c20e8c163/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 483,
+          "price": "0.00",
+          "rank": 191,
+          "category": "6013"
+        },
+        {
+          "appId": 6450302677,
+          "name": "dubbii: the body doubling app",
+          "publisher": "ADHD Love",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/51/5a/fe515a6b-5cb5-20aa-5fad-45d8672a682a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 789,
+          "price": "0.00",
+          "rank": 192,
+          "category": "6013"
+        },
+        {
+          "appId": 907295335,
+          "name": "Bedtime Fan, White Noise Baby",
+          "publisher": "Slumber Studios, LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/dd/43/9fdd4354-ca2c-f59c-4099-4cbfec163f9f/white_fan_with_snow_icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 206000,
+          "price": "0.00",
+          "rank": 195,
+          "category": "6013"
+        },
+        {
+          "appId": 6777606663,
+          "name": "BoxMaxxing: AI Boxing Workout",
+          "publisher": "MetaTensor",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/6d/e1/5b6de14f-a8c1-d1c2-c0bc-cfb5dfd928bd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 162,
+          "price": "0.00",
+          "rank": 214,
+          "category": "6013"
+        },
+        {
+          "appId": 391599899,
+          "name": "Wahoo",
+          "publisher": "Wahoo Fitness",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/62/b7/1162b728-ee3f-a0ae-33df-dad3f24f7b5b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 43500,
+          "price": "0.00",
+          "rank": 219,
+          "category": "6013"
+        },
+        {
+          "appId": 447374873,
+          "name": "komoot - hike, bike & run",
+          "publisher": "komoot GmbH",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/c1/eb/c5c1eb3b-3dad-fd0b-9c1d-8afd4044db94/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 9927,
+          "price": "0.00",
+          "rank": 224,
+          "category": "6013"
+        },
+        {
+          "appId": 922744883,
+          "name": "SmartGym: Gym & Home Workouts",
+          "publisher": "SmartGym Services LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/69/78/7969782b-376c-b8d8-2948-07bfbd2653aa/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 35100,
+          "price": "0.00",
+          "rank": 225,
+          "category": "6013"
+        },
+        {
+          "appId": 6742336314,
+          "name": "DAWG - Discipline & Motivation",
+          "publisher": "DWG Labs LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/3c/0b/5a3c0b81-3133-27c2-aa91-f9adf6ba5e2f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 7279,
+          "price": "0.00",
+          "rank": 227,
+          "category": "6013"
+        },
+        {
+          "appId": 1450500729,
+          "name": "SmartHealth",
+          "publisher": "Shenzhen Yucheng Innovation Technology Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/83/b0/3883b0d5-da4a-629a-1d89-184c65bb7634/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 3.2,
+          "ratingCount": 2584,
+          "price": "0.00",
+          "rank": 231,
+          "category": "6013"
+        },
+        {
+          "appId": 1512947756,
+          "name": "Wearfit Pro",
+          "publisher": "深圳市微克科技有限公司",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/3d/57/463d5705-8d1c-2469-617b-79971fde51e4/AppIconWKOS-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 3.1,
+          "ratingCount": 2417,
+          "price": "0.00",
+          "rank": 232,
+          "category": "6013"
+        },
+        {
+          "appId": 6738117953,
+          "name": "Blood Pressure: Health Daily",
+          "publisher": "Shaanxi Jinxi Network Technology Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/3e/fb/cc3efb7f-68de-1fd7-727c-919f97fbffcb/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 3.8,
+          "ratingCount": 8,
+          "price": "0.00",
+          "rank": 233,
+          "category": "6013"
+        },
+        {
+          "appId": 1603931285,
+          "name": "MERACH:Fitness Freedom at Home",
+          "publisher": "Zhejiang Yulu e-commerce Co., Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/53/56/20535684-6304-b609-4ed5-f5925ad5af56/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 810,
+          "price": "0.00",
+          "rank": 235,
+          "category": "6013"
+        },
+        {
+          "appId": 6739682904,
+          "name": "Thelo: AI Workout Planner",
+          "publisher": "One Labs LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/3e/7b/ee3e7bc7-5623-446b-8557-4f4f7a4748fc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 3969,
+          "price": "0.00",
+          "rank": 236,
+          "category": "6013"
+        },
+        {
+          "appId": 6792671689,
+          "name": "Pilat: Pilates Workout at Home",
+          "publisher": "MWM",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/a5/fa/a5a5fadf-9e01-f54b-4ada-6949954ba3b0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 206,
+          "price": "0.00",
+          "rank": 237,
+          "category": "6013"
+        },
+        {
+          "appId": 1134655040,
+          "name": "Zwift: Indoor Cycling Fitness",
+          "publisher": "Zwift, Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/85/57/d08557c6-aeaa-07ea-490d-9fc1d7fc6761/AppIcon-0-0-1x_U007emarketing-0-5-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 21500,
+          "price": "0.00",
+          "rank": 240,
+          "category": "6013"
+        },
+        {
+          "appId": 6569262069,
+          "name": "FitFast: Intermittent Fasting",
+          "publisher": "VALSELA LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/1e/ad/361ead83-cc7e-e0c3-52dc-a872b542f1ef/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 949,
+          "price": "0.00",
+          "rank": 241,
+          "category": "6013"
+        },
+        {
+          "appId": 1631792129,
+          "name": "DDX Fitness",
+          "publisher": "DDX Tech",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/b7/5c/50b75c42-bc2e-bc44-f106-b62880ffb465/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.1,
+          "ratingCount": 216,
+          "price": "0.00",
+          "rank": 242,
+          "category": "6013"
+        },
+        {
+          "appId": 1357527742,
+          "name": "Workout for Women: Fit at Home",
+          "publisher": "Leap Health",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/b0/2b/40b02ba1-4ded-4cb0-0400-75be00835d24/AppIcon-0-0-1x_U007emarketing-0-0-0-4-0-0-85-220.jpeg/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 30800,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6013"
+        },
+        {
+          "appId": 6447005546,
+          "name": "Ozlo Sleepbuds",
+          "publisher": "Drowsy Digital Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/d4/9d/88d49df2-2628-4308-3bcd-67fec6458675/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 2907,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6013"
+        },
+        {
+          "appId": 1520530067,
+          "name": "Boxbollen / Footbollen",
+          "publisher": "Eriksson Bros AB",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/4b/ce/b54bce27-f9f5-cd6d-2dfd-8488ebe8e0c7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 4207,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6013"
+        },
+        {
+          "appId": 1183799668,
+          "name": "Inito Fertility Monitor",
+          "publisher": "Samplytics",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/ad/fb/24adfb94-22fb-695f-c94a-29cf0d58a8d7/InitoAppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 5423,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6013"
+        }
+      ]
+    }
+  }
+}
