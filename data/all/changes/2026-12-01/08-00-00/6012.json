@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-01",
+  "changes": {
+    "6012": {
+      "added": [
+        {
+          "appId": 1372884614,
+          "name": "Spireworks",
+          "publisher": "Spireworks",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/fc/0c/15fc0c14-bae0-5662-f120-542757dea831/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/180x180bb.png",
+          "rating": 3.5,
+          "ratingCount": 136,
+          "price": "0.00",
+          "rank": 124,
+          "category": "6012"
+        },
+        {
+          "appId": 1138970986,
+          "name": "MyChoice Benefits",
+          "publisher": "Businessolver",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/7d/a9/427da94a-be0c-51c2-6b6d-dbfe2c4defab/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 25600,
+          "price": "0.00",
+          "rank": 141,
+          "category": "6012"
+        },
+        {
+          "appId": 6761958634,
+          "name": "Contracted",
+          "publisher": "Contracted AI",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/04/c1/1304c149-72cf-964a-5d97-f32b72b98964/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 1213,
+          "price": "0.00",
+          "rank": 159,
+          "category": "6012"
+        },
+        {
+          "appId": 315010649,
+          "name": "Alarm.com",
+          "publisher": "Alarm.com",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/a7/f0/b8a7f015-cda0-ece4-ecab-add1f380113a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 143000,
+          "price": "0.00",
+          "rank": 191,
+          "category": "6012"
+        },
+        {
+          "appId": 1182728161,
+          "name": "Wyndy: Trusted Babysitting App",
+          "publisher": "Wyndy",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/46/56/1e46564e-5096-c39d-1f85-3219e874abe4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 2461,
+          "price": "0.00",
+          "rank": 193,
+          "category": "6012"
+        },
+        {
+          "appId": 6743631737,
+          "name": "Lovio - Couples App & Widgets",
+          "publisher": "FOURPLEX SIA",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/50/5b/ff505b86-d375-b0fa-65b6-37d31f70ee9f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 456,
+          "price": "0.00",
+          "rank": 195,
+          "category": "6012"
+        },
+        {
+          "appId": 6819074674,
+          "name": "Super Lyve: Vibes With Friends",
+          "publisher": "Gerlinde Sassenberg",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/e5/08/00e5082d-2d1e-37b1-d5d6-66c61a77db33/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/180x180bb.png",
+          "rating": 3.8,
+          "ratingCount": 9,
+          "price": "0.00",
+          "rank": 205,
+          "category": "6012"
+        },
+        {
+          "appId": 1623569698,
+          "name": "JoinBrands: UGC Creator Jobs",
+          "publisher": "Join Brands",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/82/53/bc825385-0105-98ee-714e-aed9d41a8b37/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 904,
+          "price": "0.00",
+          "rank": 207,
+          "category": "6012"
+        },
+        {
+          "appId": 6756443424,
+          "name": "Hairu: AI Hairstyle Try On",
+          "publisher": "Max Klink",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/ef/f3/8aeff307-d320-1b48-baa7-75da5134870b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 613,
+          "price": "0.00",
+          "rank": 227,
+          "category": "6012"
+        },
+        {
+          "appId": 1280670682,
+          "name": "SmartRent",
+          "publisher": "Smartrent.com, LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/5e/fc/735efcc3-edc9-a728-b000-5d3b22c66d06/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 125000,
+          "price": "0.00",
+          "rank": 229,
+          "category": "6012"
+        },
+        {
+          "appId": 1042822181,
+          "name": "Meeting Guide",
+          "publisher": "Alcoholics Anonymous World Services, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/d4/da/71d4dad5-f9e9-5ca3-be14-784c748643f6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 1066,
+          "price": "0.00",
+          "rank": 231,
+          "category": "6012"
+        },
+        {
+          "appId": 6830692112,
+          "name": "Bored Billionaires",
+          "publisher": "ChatSales",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/b2/64/a4b2644b-f0b2-948e-8545-6d6b0dad904e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 1,
+          "ratingCount": 5,
+          "price": "0.00",
+          "rank": 235,
+          "category": "6012"
+        },
+        {
+          "appId": 6744415578,
+          "name": "MySimilac Rewards",
+          "publisher": "Abbott",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/94/6e/f1946e85-b4ed-c75a-0989-26485d13727e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 2.2,
+          "ratingCount": 120,
+          "price": "0.00",
+          "rank": 243,
+          "category": "6012"
+        },
+        {
+          "appId": 6480463426,
+          "name": "SuperAlarm - Loud Alarm Clock",
+          "publisher": "Jiseop Han",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/d8/15/19d81509-a642-6a60-a208-04e4d7b0918c/AppIconNewLight-0-0-1x_U007epad-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 5558,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6012"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 951812684,
+          "name": "Glovo: Food Delivery, Takeaway",
+          "publisher": "Glovoapp 23 SL",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/50/13/715013fe-2421-8c43-d614-3db3df2ebdb1/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 241000,
+          "price": "0.00",
+          "rank": 152,
+          "category": "6012"
+        },
+        {
+          "appId": 6553957231,
+          "name": "Gather: All-in-One Mobility",
+          "publisher": "gather.life",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/f0/58/1cf0581e-0879-4c8a-92ed-91a6507bf4a7/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 1982,
+          "price": "0.00",
+          "rank": 179,
+          "category": "6012"
+        },
+        {
+          "appId": 351091731,
+          "name": "Dianping: Discover Good Places",
+          "publisher": "Hanhai Information Technology (Shanghai) Co.Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/49/43/bf4943db-6dcc-ef8e-0cc6-b420decd0e39/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 7063,
+          "price": "0.00",
+          "rank": 192,
+          "category": "6012"
+        },
+        {
+          "appId": 6800439069,
+          "name": "Folk: friend in texts",
+          "publisher": "Nozomio",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/b5/2d/0eb52da1-106d-fce0-7170-feec777d0ed5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 616,
+          "price": "0.00",
+          "rank": 202,
+          "category": "6012"
+        },
+        {
+          "appId": 1375330146,
+          "name": "Super Slime Simulator",
+          "publisher": "Dramaton LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/76/9b/79769bc8-6c38-862d-82ff-21c2f651ffe7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 422000,
+          "price": "0.00",
+          "rank": 209,
+          "category": "6012"
+        },
+        {
+          "appId": 657758311,
+          "name": "LIFX",
+          "publisher": "LIFX",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/9e/3b/119e3b4b-9eb1-ab92-4d5f-e9cfa141346d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 3.7,
+          "ratingCount": 7146,
+          "price": "0.00",
+          "rank": 214,
+          "category": "6012"
+        },
+        {
+          "appId": 423084029,
+          "name": "Meituan-Eat Better,Live Better",
+          "publisher": "美团",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/4e/31/3a4e3170-1ce8-6ccd-ede2-5731c6951d6f/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 3,
+          "ratingCount": 1825,
+          "price": "0.00",
+          "rank": 215,
+          "category": "6012"
+        },
+        {
+          "appId": 1489209093,
+          "name": "Microsoft Family Safety",
+          "publisher": "Microsoft Corporation",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/7f/53/037f53c3-4faf-7dcf-fea0-0c7b44136877/AppIcon-prod-1x_U007emarketing-0-6-0-0-85-220-0.png/180x180bb.png",
+          "rating": 4.2,
+          "ratingCount": 8434,
+          "price": "0.00",
+          "rank": 221,
+          "category": "6012"
+        },
+        {
+          "appId": 6767473764,
+          "name": "Scoper: Profile Insights",
+          "publisher": "POINT ONE TECHNOLOGY LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/e2/e2/33e2e2b3-4c82-4595-d88c-bf07d74fa1ab/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 3.5,
+          "ratingCount": 592,
+          "price": "0.00",
+          "rank": 231,
+          "category": "6012"
+        },
+        {
+          "appId": 6752771686,
+          "name": "AI Decor - AI Home Design",
+          "publisher": "Yspira Digital",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/fa/4c/5bfa4c79-46eb-e728-c8e3-c41ccb0d58a5/AppIcon-0-0-1x_U007epad-0-1-0-P3-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 233,
+          "category": "6012"
+        },
+        {
+          "appId": 6743141285,
+          "name": "I.AM.GIA US & Canada",
+          "publisher": "A&S Labels Pty Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/4c/15/d84c150c-118c-1d5b-0800-adc75d518b22/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 3.1,
+          "ratingCount": 16,
+          "price": "0.00",
+          "rank": 237,
+          "category": "6012"
+        },
+        {
+          "appId": 1076159017,
+          "name": "Home Planner AI：Room Design 3D",
+          "publisher": "Room Planner Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/95/89/77958911-6d81-132b-fde2-400f8566a9b0/AppIcon-0-0-1x_U007epad-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 46800,
+          "price": "0.00",
+          "rank": 238,
+          "category": "6012"
+        },
+        {
+          "appId": 6755456312,
+          "name": "AI Lover: AI Character Chat",
+          "publisher": "AI Lover Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/39/10/f539103d-5b1d-09a8-6aeb-e5b5d32f95dc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6012"
+        },
+        {
+          "appId": 969997496,
+          "name": "Muzz: Where Muslims Marry",
+          "publisher": "MUZZ LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/0b/6d/450b6d6f-3185-a0d9-2d73-0a6c7c9ef119/AppIcon_Muzz-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 55700,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6012"
+        }
+      ]
+    }
+  }
+}
