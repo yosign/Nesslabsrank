@@ -5,8 +5,8 @@
     {
       "appId": 6758370070,
       "previous_rank": 215,
-      "current_rank": 113,
-      "rank_change": 102,
+      "current_rank": 108,
+      "rank_change": 107,
       "category": "6013",
       "date": "2026-12-02",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/06/5b/4b065bd9-fb17-c878-0d69-18be9a6b5885/AppIcon-0-0-1x_U007ephone-0-11-0-sRGB-85-220.png/180x180bb.png",
@@ -14,21 +14,10 @@
       "publisher": "UniqueHuman"
     },
     {
-      "appId": 1185595325,
-      "previous_rank": 227,
-      "current_rank": 147,
-      "rank_change": 80,
-      "category": "6013",
-      "date": "2026-12-02",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/f7/56/dff756d9-5599-ad37-db11-fb47e39590d5/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.jpg",
-      "app_name": "NYC ACCESS HRA",
-      "publisher": "Department of Information Technology And Telecomm"
-    },
-    {
       "appId": 1064020872,
       "previous_rank": 231,
-      "current_rank": 166,
-      "rank_change": 65,
+      "current_rank": 154,
+      "rank_change": 77,
       "category": "6013",
       "date": "2026-12-02",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/40/33/b64033e9-343b-aa7b-ebf4-4421281eff8c/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
@@ -36,37 +25,48 @@
       "publisher": "Foodvisor"
     },
     {
-      "appId": 728293729,
-      "previous_rank": 245,
-      "current_rank": 181,
-      "rank_change": 64,
+      "appId": 1185595325,
+      "previous_rank": 227,
+      "current_rank": 155,
+      "rank_change": 72,
       "category": "6013",
       "date": "2026-12-02",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/87/48/8e8748b2-2504-092f-c43a-caa976b26d9e/AppIcon-0-0-1x_U007emarketing-0-0-0-6-0-0-85-220.png/180x180bb.png",
-      "app_name": "Blue Shield of California",
-      "publisher": "Blue Shield of California"
-    },
-    {
-      "appId": 6471596320,
-      "previous_rank": 152,
-      "current_rank": 92,
-      "rank_change": 60,
-      "category": "6013",
-      "date": "2026-12-02",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/41/61/d74161fd-6f4a-78d1-08e8-1254ac5b0819/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
-      "app_name": "Limber Health Home Exercise",
-      "publisher": "Limber Health, Inc."
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/f7/56/dff756d9-5599-ad37-db11-fb47e39590d5/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.jpg",
+      "app_name": "NYC ACCESS HRA",
+      "publisher": "Department of Information Technology And Telecomm"
     },
     {
       "appId": 6753938721,
       "previous_rank": 176,
-      "current_rank": 121,
-      "rank_change": 55,
+      "current_rank": 105,
+      "rank_change": 71,
       "category": "6013",
       "date": "2026-12-02",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/e2/77/1de277c2-8da4-3cd3-e589-105e82875c7b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
       "app_name": "Slim – Calorie Tracker",
       "publisher": "Futuresoft sp.k"
+    },
+    {
+      "appId": 6755092667,
+      "previous_rank": 173,
+      "current_rank": 114,
+      "rank_change": 59,
+      "category": "6013",
+      "date": "2026-12-02",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/9d/38/019d3866-51ba-53ce-e8da-3a8992ebfc57/soul-icon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+      "app_name": "Soul.App - The AI Friend",
+      "publisher": "Soul Global, Inc."
+    },
+    {
+      "appId": 728293729,
+      "previous_rank": 245,
+      "current_rank": 186,
+      "rank_change": 59,
+      "category": "6013",
+      "date": "2026-12-02",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/87/48/8e8748b2-2504-092f-c43a-caa976b26d9e/AppIcon-0-0-1x_U007emarketing-0-0-0-6-0-0-85-220.png/180x180bb.png",
+      "app_name": "Blue Shield of California",
+      "publisher": "Blue Shield of California"
     }
   ]
 }
