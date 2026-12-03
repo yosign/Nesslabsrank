@@ -5,8 +5,8 @@
     {
       "appId": 6814438343,
       "previous_rank": 168,
-      "current_rank": 71,
-      "rank_change": 97,
+      "current_rank": 74,
+      "rank_change": 94,
       "category": "6027",
       "date": "2026-12-03",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/43/d0/5243d0c6-3b4b-05a6-2454-7f4f55006e95/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
@@ -16,8 +16,8 @@
     {
       "appId": 6771103086,
       "previous_rank": 245,
-      "current_rank": 174,
-      "rank_change": 71,
+      "current_rank": 175,
+      "rank_change": 70,
       "category": "6027",
       "date": "2026-12-03",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/ed/6a/8bed6a70-3f4c-79db-caef-a9379a1d07ed/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
@@ -25,21 +25,10 @@
       "publisher": "Harshit Tyagi"
     },
     {
-      "appId": 6760891694,
-      "previous_rank": 211,
-      "current_rank": 148,
-      "rank_change": 63,
-      "category": "6027",
-      "date": "2026-12-03",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/b2/2d/62b22d48-a7b2-f971-dd83-b144ba9f0b40/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
-      "app_name": "Avatar Maker: OC Creator",
-      "publisher": "Nam Tran Van"
-    },
-    {
       "appId": 6835399180,
       "previous_rank": 223,
-      "current_rank": 165,
-      "rank_change": 58,
+      "current_rank": 160,
+      "rank_change": 63,
       "category": "6027",
       "date": "2026-12-03",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/14/d6/4f14d62b-0601-c723-958e-1de4b3aa62d4/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
@@ -47,26 +36,37 @@
       "publisher": "淑娟 潘"
     },
     {
-      "appId": 1527983896,
-      "previous_rank": 123,
-      "current_rank": 78,
-      "rank_change": 45,
+      "appId": 6760891694,
+      "previous_rank": 211,
+      "current_rank": 153,
+      "rank_change": 58,
       "category": "6027",
       "date": "2026-12-03",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/f0/4a/55f04a54-4309-7a4e-181d-ac16256337a9/Wallpapers_Central_IconComposer-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
-      "app_name": "Wallpapers Central: Live 4K",
-      "publisher": "iSpazio S.r.l."
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/b2/2d/62b22d48-a7b2-f971-dd83-b144ba9f0b40/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+      "app_name": "Avatar Maker: OC Creator",
+      "publisher": "Nam Tran Van"
     },
     {
       "appId": 6820276565,
       "previous_rank": 212,
-      "current_rank": 171,
-      "rank_change": 41,
+      "current_rank": 159,
+      "rank_change": 53,
       "category": "6027",
       "date": "2026-12-03",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/93/7b/9a937bce-5fff-feec-0da4-ec36f9871f88/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/180x180bb.png",
       "app_name": "Prompts for Sora AI: MXT",
       "publisher": "Traian Rusanescu"
+    },
+    {
+      "appId": 1527983896,
+      "previous_rank": 123,
+      "current_rank": 80,
+      "rank_change": 43,
+      "category": "6027",
+      "date": "2026-12-03",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/f0/4a/55f04a54-4309-7a4e-181d-ac16256337a9/Wallpapers_Central_IconComposer-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+      "app_name": "Wallpapers Central: Live 4K",
+      "publisher": "iSpazio S.r.l."
     }
   ]
 }
