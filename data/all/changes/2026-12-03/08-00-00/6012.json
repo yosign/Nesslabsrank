@@ -1,0 +1,495 @@
+{
+  "date": "2026-12-03",
+  "changes": {
+    "6012": {
+      "added": [
+        {
+          "appId": 6840875611,
+          "name": "PawPoints: Pet & Owner",
+          "publisher": "Bayasgalan Battsetseg",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/87/3e/e3873e83-b951-f7c7-e26c-8af5c0fb80b0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 57,
+          "category": "6012"
+        },
+        {
+          "appId": 6785965006,
+          "name": "MogU: Glow Up",
+          "publisher": "Azim Qudrat",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/57/27/e3572791-dc40-258b-87d1-c9056a038db1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 10,
+          "price": "0.00",
+          "rank": 125,
+          "category": "6012"
+        },
+        {
+          "appId": 6751903400,
+          "name": "C5.now",
+          "publisher": "Fourthwall, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/1c/e6/801ce641-e9c9-0202-1741-90776300f0d8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 254,
+          "price": "0.00",
+          "rank": 151,
+          "category": "6012"
+        },
+        {
+          "appId": 994053492,
+          "name": "PETKIT",
+          "publisher": "Petkit Smart Technology Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/63/62/136362d1-7a97-d1ba-b1e5-c99844182099/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 22100,
+          "price": "0.00",
+          "rank": 199,
+          "category": "6012"
+        },
+        {
+          "appId": 6802420892,
+          "name": "Torqara: Car Screen Companion",
+          "publisher": "PEDALVA SL.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/df/da/7fdfdacc-883f-dce0-bf4e-67ba6d7cab32/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/180x180bb.png",
+          "rating": 4,
+          "ratingCount": 591,
+          "price": "0.00",
+          "rank": 209,
+          "category": "6012"
+        },
+        {
+          "appId": 6446290569,
+          "name": "Watch Faces - WatchLab",
+          "publisher": "Live Wallpapers",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/9c/90/899c9096-a880-687c-f6da-1d1c978ae402/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 19200,
+          "price": "0.00",
+          "rank": 211,
+          "category": "6012"
+        },
+        {
+          "appId": 6478389867,
+          "name": "Chyrpe: Female-Led Dating",
+          "publisher": "Chyrpe",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/66/91/e36691b7-9f0b-f1d2-1e0f-ee81b546b7bc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4,
+          "ratingCount": 3628,
+          "price": "0.00",
+          "rank": 214,
+          "category": "6012"
+        },
+        {
+          "appId": 1477030154,
+          "name": "Winix Smart",
+          "publisher": "WINIX INC.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/ff/b3/8fffb31c-ba08-4685-ddd5-e40bddca8ee9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 36000,
+          "price": "0.00",
+          "rank": 215,
+          "category": "6012"
+        },
+        {
+          "appId": 6743355635,
+          "name": "Candle: Couples & Relationship",
+          "publisher": "Encore AI Labs, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/08/f3/ba08f353-4605-bde7-bfd2-e44bc7bbab7d/AppIcon-0-0-1x_U007epad-0-2-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 12000,
+          "price": "0.00",
+          "rank": 216,
+          "category": "6012"
+        },
+        {
+          "appId": 6737612921,
+          "name": "Wellance – AI Health & Balance",
+          "publisher": "Peppervale",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/f1/f7/74f1f714-e440-472b-3a79-06eb41644a5e/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.jpeg/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 3010,
+          "price": "0.00",
+          "rank": 222,
+          "category": "6012"
+        },
+        {
+          "appId": 6799121277,
+          "name": "BojiaLed",
+          "publisher": "彩红 李",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/3a/6f/643a6f5b-402e-c44f-d3a6-64680ae3d61f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 2.1,
+          "ratingCount": 46,
+          "price": "0.00",
+          "rank": 229,
+          "category": "6012"
+        },
+        {
+          "appId": 6756443424,
+          "name": "Hairu: AI Hairstyle Try On",
+          "publisher": "Max Klink",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/ef/f3/8aeff307-d320-1b48-baa7-75da5134870b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 613,
+          "price": "0.00",
+          "rank": 237,
+          "category": "6012"
+        },
+        {
+          "appId": 6752771686,
+          "name": "AI Decor - AI Home Design",
+          "publisher": "Yspira Digital",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/46/37/e64637c0-9430-cc5f-ac44-78385bb6bc97/AppIcon-0-0-1x_U007epad-0-1-0-P3-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 8614,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6012"
+        },
+        {
+          "appId": 6480463426,
+          "name": "SuperAlarm - Loud Alarm Clock",
+          "publisher": "Jiseop Han",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/db/dd/cadbddcd-b89e-daaa-7c2a-0fbd831ddcd6/AppIconNewLight-0-0-1x_U007epad-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 5588,
+          "price": "0.00",
+          "rank": 240,
+          "category": "6012"
+        },
+        {
+          "appId": 628215241,
+          "name": "Punchbowl: Invitations & Cards",
+          "publisher": "Punchbowl, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/8d/2b/b98d2b55-0ed0-9e5c-94ef-dec6a494be3a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 111000,
+          "price": "0.00",
+          "rank": 242,
+          "category": "6012"
+        },
+        {
+          "appId": 6473748536,
+          "name": "Astra - Life Advice",
+          "publisher": "Vert Ventures",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/2a/75/632a754a-d162-5974-5bac-4288b75c9b42/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 40100,
+          "price": "0.00",
+          "rank": 243,
+          "category": "6012"
+        },
+        {
+          "appId": 1248669703,
+          "name": "Aqara Home",
+          "publisher": "Aqara Software Service Co.,Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/cd/a6/63cda61f-ba82-a1ac-71e8-2549825c7214/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 8186,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6012"
+        },
+        {
+          "appId": 6450612690,
+          "name": "222 - find your people.",
+          "publisher": "TwoTwoTwo Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/bf/18/09bf1865-e879-931f-ff33-afad6c0bc0b3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 7933,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6012"
+        },
+        {
+          "appId": 1583154299,
+          "name": "OSAIO",
+          "publisher": "AFAR PTE. LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/d5/b4/ffd5b48c-a48c-c1b5-b08b-7612a7915986/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 3335,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6012"
+        },
+        {
+          "appId": 6754930176,
+          "name": "AI Interior Decor: Home Design",
+          "publisher": "Bloomion Tech",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/ae/70/dbae70b0-45c6-fe03-fc83-c680241bb6e6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 1817,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6012"
+        },
+        {
+          "appId": 1536584047,
+          "name": "Branded Surveys: Paid rewards",
+          "publisher": "brandedSURVEYS",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/dc/99/c5dc9978-30ab-4e7c-51c2-23191f35580d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 15700,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6012"
+        },
+        {
+          "appId": 6757818920,
+          "name": "Emma: AI Companion",
+          "publisher": "Pascal Scheidegger",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/c3/51/52c3510a-ecb7-1e2a-20f2-e2d6c5fb0b3b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6012"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6836270551,
+          "name": "Monkey: Love New Friends",
+          "publisher": "VERITY PRITCHARD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/67/56/58675660-2608-6286-ad77-5358eb827101/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 557,
+          "price": "0.00",
+          "rank": 64,
+          "category": "6012"
+        },
+        {
+          "appId": 6743631737,
+          "name": "Lovio - Couples App & Widgets",
+          "publisher": "FOURPLEX SIA",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/50/5b/ff505b86-d375-b0fa-65b6-37d31f70ee9f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 456,
+          "price": "0.00",
+          "rank": 111,
+          "category": "6012"
+        },
+        {
+          "appId": 6553957231,
+          "name": "Gather: All-in-One Mobility",
+          "publisher": "gather.life",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/14/d6/3814d66a-afed-f149-f4b4-0318e96b5413/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 1998,
+          "price": "0.00",
+          "rank": 166,
+          "category": "6012"
+        },
+        {
+          "appId": 951812684,
+          "name": "Glovo: Food Delivery, Takeaway",
+          "publisher": "Glovoapp 23 SL",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/6b/41/6b6b419a-0d52-483c-97bf-52337cf595b7/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 241000,
+          "price": "0.00",
+          "rank": 178,
+          "category": "6012"
+        },
+        {
+          "appId": 6768380647,
+          "name": "KidHub by Unleashed Brands",
+          "publisher": "Unleashed Services",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/74/24/337424e5-88c9-a423-e18a-52952ee4c7ab/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 837,
+          "price": "0.00",
+          "rank": 180,
+          "category": "6012"
+        },
+        {
+          "appId": 1372884614,
+          "name": "Spireworks",
+          "publisher": "Spireworks",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/fc/0c/15fc0c14-bae0-5662-f120-542757dea831/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/180x180bb.png",
+          "rating": 3.5,
+          "ratingCount": 136,
+          "price": "0.00",
+          "rank": 192,
+          "category": "6012"
+        },
+        {
+          "appId": 6740480652,
+          "name": "TopSurveys: Paid Survey & Poll",
+          "publisher": "Top Survey AB",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/64/b8/3e64b8e4-50cd-03c0-2b9b-adacdc1824b6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 115000,
+          "price": "0.00",
+          "rank": 194,
+          "category": "6012"
+        },
+        {
+          "appId": 6819074674,
+          "name": "Super Lyve: Vibes With Friends",
+          "publisher": "Gerlinde Sassenberg",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/e5/08/00e5082d-2d1e-37b1-d5d6-66c61a77db33/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/180x180bb.png",
+          "rating": 3.8,
+          "ratingCount": 9,
+          "price": "0.00",
+          "rank": 198,
+          "category": "6012"
+        },
+        {
+          "appId": 6478923910,
+          "name": "Five Surveys - Earn Money Fast",
+          "publisher": "Five Survey AB",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/a7/b0/efa7b091-bb6d-cdb2-210c-040cc41dd6dc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 130000,
+          "price": "0.00",
+          "rank": 202,
+          "category": "6012"
+        },
+        {
+          "appId": 1658539065,
+          "name": "myPurina – Pet Rewards & Care",
+          "publisher": "Nestlé Purina Petcare Company",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/e7/36/d1e7363d-c803-8f7f-112c-d3ec936b4a77/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 90100,
+          "price": "0.00",
+          "rank": 209,
+          "category": "6012"
+        },
+        {
+          "appId": 1565972415,
+          "name": "RAM®",
+          "publisher": "FCA US LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/aa/ee/0aaaee3c-ff64-ca07-8506-eff92a657edd/AppIcon.ram.prod-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 98500,
+          "price": "0.00",
+          "rank": 211,
+          "category": "6012"
+        },
+        {
+          "appId": 6471983227,
+          "name": "IDEXX Vello",
+          "publisher": "IDEXX Laboratories",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/df/5c/3ddf5cc7-5129-8883-70a9-d7966cf5405c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 35,
+          "price": "0.00",
+          "rank": 217,
+          "category": "6012"
+        },
+        {
+          "appId": 1182728161,
+          "name": "Wyndy: Trusted Babysitting App",
+          "publisher": "Wyndy",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/46/56/1e46564e-5096-c39d-1f85-3219e874abe4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 2463,
+          "price": "0.00",
+          "rank": 219,
+          "category": "6012"
+        },
+        {
+          "appId": 854624810,
+          "name": "HomeGoods",
+          "publisher": "HomeGoods",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/75/9e/dc759ed9-e487-17ca-23bd-7031439e8905/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png",
+          "rating": 2.6,
+          "ratingCount": 2133,
+          "price": "0.00",
+          "rank": 228,
+          "category": "6012"
+        },
+        {
+          "appId": 394286729,
+          "name": "AARP Now",
+          "publisher": "AARP",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/1a/67/dd1a6765-31c6-3cc7-43cc-b5c003727e86/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 184000,
+          "price": "0.00",
+          "rank": 236,
+          "category": "6012"
+        },
+        {
+          "appId": 423084029,
+          "name": "Meituan-Eat Better,Live Better",
+          "publisher": "美团",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/4e/31/3a4e3170-1ce8-6ccd-ede2-5731c6951d6f/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 3,
+          "ratingCount": 1826,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6012"
+        },
+        {
+          "appId": 955254528,
+          "name": "Flush Toilet Finder & Map",
+          "publisher": "JRustonApps B.V.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/8a/bf/fd8abfda-c52c-ecc1-9602-6312cb37b3de/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 10800,
+          "price": "0.00",
+          "rank": 240,
+          "category": "6012"
+        },
+        {
+          "appId": 6450182934,
+          "name": "Prime Opinion: Earn Real Money",
+          "publisher": "Prime Opinion AB",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/6b/f2/9f6bf26f-f3df-5545-7240-7223edce4bf6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 55400,
+          "price": "0.00",
+          "rank": 241,
+          "category": "6012"
+        },
+        {
+          "appId": 1563849940,
+          "name": "Public Safety by Everbridge",
+          "publisher": "Everbridge, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/b6/58/49b65899-28e2-ba77-f226-6ed5a5635935/AppIcon-production-0-1x_U007emarketing-0-11-0-85-220-0.png/180x180bb.png",
+          "rating": 1.8,
+          "ratingCount": 56,
+          "price": "0.00",
+          "rank": 242,
+          "category": "6012"
+        },
+        {
+          "appId": 6499445456,
+          "name": "AHS: American Home Shield",
+          "publisher": "Frontdoor Incorporated",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/34/0f/5d340fbf-f852-9233-c151-ae8cbb301167/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 67100,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6012"
+        },
+        {
+          "appId": 1519461680,
+          "name": "Whering: Your Digital Closet",
+          "publisher": "Whering Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/1e/f2/951ef262-847d-57a1-34e9-75a495ad15ca/AppIcon-production-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 12200,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6012"
+        },
+        {
+          "appId": 1024722275,
+          "name": "Aladdin Connect",
+          "publisher": "Overhead Door Corporation",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/87/d4/6987d45f-ef2b-3a2c-853c-fccfb2827951/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 116000,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6012"
+        }
+      ]
+    }
+  }
+}
