@@ -5,8 +5,8 @@
     {
       "appId": 6447014685,
       "previous_rank": 236,
-      "current_rank": 157,
-      "rank_change": 79,
+      "current_rank": 154,
+      "rank_change": 82,
       "category": "6007",
       "date": "2026-12-04",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/23/f1/7023f11b-c263-1fe9-f900-0f390b1bc8c2/Finalist41-0-0-1x_U007epad-0-1-sRGB-85-220.png/180x180bb.png",
@@ -14,10 +14,21 @@
       "publisher": "Diversion Marketing Inc"
     },
     {
+      "appId": 6822210227,
+      "previous_rank": 218,
+      "current_rank": 139,
+      "rank_change": 79,
+      "category": "6007",
+      "date": "2026-12-04",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/7a/1a/f97a1a8c-b661-5ad7-25d2-268f2d3c0f28/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+      "app_name": "TidyPop",
+      "publisher": "SMALL RED CAT LIMITED"
+    },
+    {
       "appId": 6812126412,
       "previous_rank": 112,
-      "current_rank": 45,
-      "rank_change": 67,
+      "current_rank": 53,
+      "rank_change": 59,
       "category": "6007",
       "date": "2026-12-04",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/e5/cb/66e5cb8c-9086-409e-597a-49e3c21d2634/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
@@ -27,24 +38,13 @@
     {
       "appId": 6760768570,
       "previous_rank": 201,
-      "current_rank": 134,
-      "rank_change": 67,
+      "current_rank": 142,
+      "rank_change": 59,
       "category": "6007",
       "date": "2026-12-04",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/6c/91/5e6c9161-3ffb-fbee-c33f-32c611007df2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
       "app_name": "Ace - Chat & Assistant",
       "publisher": "BrowseAI LLC"
-    },
-    {
-      "appId": 6670622037,
-      "previous_rank": 129,
-      "current_rank": 72,
-      "rank_change": 57,
-      "category": "6007",
-      "date": "2026-12-04",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/b0/fd/c7b0fd1d-d891-e30a-e0fe-bb6e0cfac0a1/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.jpeg/180x180bb.png",
-      "app_name": "Translator Keyboard : Lingo",
-      "publisher": "App Rover"
     },
     {
       "appId": 6756059656,
@@ -58,15 +58,15 @@
       "publisher": "EcoGPT Inc"
     },
     {
-      "appId": 6822210227,
-      "previous_rank": 218,
-      "current_rank": 163,
-      "rank_change": 55,
+      "appId": 6759581694,
+      "previous_rank": 246,
+      "current_rank": 190,
+      "rank_change": 56,
       "category": "6007",
       "date": "2026-12-04",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/7a/1a/f97a1a8c-b661-5ad7-25d2-268f2d3c0f28/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
-      "app_name": "TidyPop",
-      "publisher": "SMALL RED CAT LIMITED"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/19/7f/f8197f8f-3401-8805-bbd0-d175d86d2b7d/AppIcon-Intune-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/180x180bb.png",
+      "app_name": "ChatGPT for Intune",
+      "publisher": "OpenAI OpCo, LLC"
     }
   ]
 }
