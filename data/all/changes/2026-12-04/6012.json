@@ -5,8 +5,8 @@
     {
       "appId": 6775974979,
       "previous_rank": 198,
-      "current_rank": 132,
-      "rank_change": 66,
+      "current_rank": 127,
+      "rank_change": 71,
       "category": "6012",
       "date": "2026-12-04",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/1e/4d/171e4d44-d74f-be9f-be36-e1a7b01201e7/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
@@ -16,8 +16,8 @@
     {
       "appId": 6478389867,
       "previous_rank": 246,
-      "current_rank": 189,
-      "rank_change": 57,
+      "current_rank": 186,
+      "rank_change": 60,
       "category": "6012",
       "date": "2026-12-04",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/66/91/e36691b7-9f0b-f1d2-1e0f-ee81b546b7bc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
@@ -25,10 +25,21 @@
       "publisher": "Chyrpe"
     },
     {
+      "appId": 351091731,
+      "previous_rank": 234,
+      "current_rank": 180,
+      "rank_change": 54,
+      "category": "6012",
+      "date": "2026-12-04",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/ea/02/22ea02d5-de3c-330f-3f26-dff642d881b0/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.jpeg/180x180bb.png",
+      "app_name": "Dianping: Discover Good Places",
+      "publisher": "Hanhai Information Technology (Shanghai) Co.Ltd"
+    },
+    {
       "appId": 6737748858,
       "previous_rank": 96,
-      "current_rank": 46,
-      "rank_change": 50,
+      "current_rank": 51,
+      "rank_change": 45,
       "category": "6012",
       "date": "2026-12-04",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/8f/02/3a8f02dd-84ed-a14a-0431-a4b81a3b1ddd/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
@@ -36,37 +47,26 @@
       "publisher": "DIGICORP JOINT STOCK COMPANY"
     },
     {
-      "appId": 6760682108,
-      "previous_rank": 146,
-      "current_rank": 105,
+      "appId": 350189835,
+      "previous_rank": 222,
+      "current_rank": 179,
+      "rank_change": 43,
+      "category": "6012",
+      "date": "2026-12-04",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/b2/dc/f2b2dc74-2271-5edd-3d7a-b1ec29ff3a01/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/180x180bb.png",
+      "app_name": "Weedmaps: Buy Local Weed",
+      "publisher": "WeedMaps"
+    },
+    {
+      "appId": 1595390736,
+      "previous_rank": 244,
+      "current_rank": 203,
       "rank_change": 41,
       "category": "6012",
       "date": "2026-12-04",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/22/ff/ad22ff4f-dba4-84d0-c862-92050c55dc5a/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/180x180bb.png",
-      "app_name": "Aurelux",
-      "publisher": "Shenzhen Juele Technology Co., Ltd"
-    },
-    {
-      "appId": 1586120661,
-      "previous_rank": 180,
-      "current_rank": 141,
-      "rank_change": 39,
-      "category": "6012",
-      "date": "2026-12-04",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/83/50/17835041-3a6d-1d79-5cb7-2992d24ebe72/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
-      "app_name": "Petlibro",
-      "publisher": "Designlibro Inc"
-    },
-    {
-      "appId": 6502682594,
-      "previous_rank": 196,
-      "current_rank": 158,
-      "rank_change": 38,
-      "category": "6012",
-      "date": "2026-12-04",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/47/1a/31471a8d-4f29-8de4-7e56-19d07160175c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
-      "app_name": "BrizLabs",
-      "publisher": "Shenzhen LinkTop Iot Co.,Ltd"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/02/e7/2902e774-6ba7-ebee-bcc7-6ee7611859e5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+      "app_name": "Instinct: Casual Dating App",
+      "publisher": "Instinct Dating Company"
     }
   ]
 }
