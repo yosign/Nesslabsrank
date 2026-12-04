@@ -3,21 +3,10 @@
   "genre": "6002",
   "topRisers": [
     {
-      "appId": 6748255435,
-      "previous_rank": 181,
-      "current_rank": 69,
-      "rank_change": 112,
-      "category": "6002",
-      "date": "2026-12-04",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/5b/47/195b471a-315d-0bc9-b95d-1f063a3bd2a2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/180x180bb.png",
-      "app_name": "AI Cleaner: Clean Up Now",
-      "publisher": "金旺 沈"
-    },
-    {
       "appId": 1667391175,
       "previous_rank": 200,
-      "current_rank": 93,
-      "rank_change": 107,
+      "current_rank": 89,
+      "rank_change": 111,
       "category": "6002",
       "date": "2026-12-04",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/c3/14/cdc3140b-7f34-1b41-3f94-95d7a925f312/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/180x180bb.png",
@@ -25,10 +14,21 @@
       "publisher": "Koodos, Inc."
     },
     {
+      "appId": 6748255435,
+      "previous_rank": 181,
+      "current_rank": 84,
+      "rank_change": 97,
+      "category": "6002",
+      "date": "2026-12-04",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/5b/47/195b471a-315d-0bc9-b95d-1f063a3bd2a2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/180x180bb.png",
+      "app_name": "AI Cleaner: Clean Up Now",
+      "publisher": "金旺 沈"
+    },
+    {
       "appId": 6771698060,
       "previous_rank": 238,
-      "current_rank": 165,
-      "rank_change": 73,
+      "current_rank": 173,
+      "rank_change": 65,
       "category": "6002",
       "date": "2026-12-04",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/f8/48/f2f84822-22ad-d939-f04a-044a183c38e6/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
@@ -36,37 +36,37 @@
       "publisher": "TinyWork Apps"
     },
     {
-      "appId": 6756433205,
-      "previous_rank": 236,
-      "current_rank": 166,
-      "rank_change": 70,
+      "appId": 6737295423,
+      "previous_rank": 183,
+      "current_rank": 121,
+      "rank_change": 62,
       "category": "6002",
       "date": "2026-12-04",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/b3/a0/f2b3a01a-3928-2bb7-daef-be26aa7ebf7f/Icon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
-      "app_name": "Honorlock",
-      "publisher": "Honorlock"
-    },
-    {
-      "appId": 6755528083,
-      "previous_rank": 140,
-      "current_rank": 79,
-      "rank_change": 61,
-      "category": "6002",
-      "date": "2026-12-04",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/f7/f9/5bf7f9df-9ceb-fbd1-294d-f189369c8ef2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
-      "app_name": "Clean AI・Phone Storage Cleanup",
-      "publisher": "BAO Apps"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/31/57/ad31571f-bbdc-5fe2-e270-94b304bbdce5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+      "app_name": "Led Banner - Neon Signboard",
+      "publisher": "Hieu Tran Thanh"
     },
     {
       "appId": 1035199024,
       "previous_rank": 168,
-      "current_rank": 110,
-      "rank_change": 58,
+      "current_rank": 114,
+      "rank_change": 54,
       "category": "6002",
       "date": "2026-12-04",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/b6/1a/2bb61a09-4016-46fb-48dd-8a45c38d583d/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/180x180bb.png",
       "app_name": "Kika Keyboard: Custom Themes",
       "publisher": "Cheese Mobile, Inc."
+    },
+    {
+      "appId": 6755528083,
+      "previous_rank": 140,
+      "current_rank": 87,
+      "rank_change": 53,
+      "category": "6002",
+      "date": "2026-12-04",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/f7/f9/5bf7f9df-9ceb-fbd1-294d-f189369c8ef2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+      "app_name": "Clean AI・Phone Storage Cleanup",
+      "publisher": "BAO Apps"
     }
   ]
 }
