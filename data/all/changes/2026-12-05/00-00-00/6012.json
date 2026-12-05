@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-05",
+  "changes": {
+    "6012": {
+      "added": [
+        {
+          "appId": 6471247274,
+          "name": "The Bank of the Universe",
+          "publisher": "Marco Depperu",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/f8/b6/fdf8b6b4-603f-4b86-6083-f4685b6df019/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 201,
+          "category": "6012"
+        },
+        {
+          "appId": 6450612690,
+          "name": "222 - find your people.",
+          "publisher": "TwoTwoTwo Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/bf/18/09bf1865-e879-931f-ff33-afad6c0bc0b3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 7933,
+          "price": "0.00",
+          "rank": 222,
+          "category": "6012"
+        },
+        {
+          "appId": 854624810,
+          "name": "HomeGoods",
+          "publisher": "HomeGoods",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/75/9e/dc759ed9-e487-17ca-23bd-7031439e8905/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png",
+          "rating": 2.6,
+          "ratingCount": 2133,
+          "price": "0.00",
+          "rank": 231,
+          "category": "6012"
+        },
+        {
+          "appId": 1449109039,
+          "name": "LED LAMP",
+          "publisher": "Shenzhen Zhongji Technology Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/70/58/e57058e3-4fc4-00ee-9514-186ca7e32b5c/AppIcon-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/180x180bb.png",
+          "rating": 1.9,
+          "ratingCount": 2043,
+          "price": "0.00",
+          "rank": 237,
+          "category": "6012"
+        },
+        {
+          "appId": 6471983227,
+          "name": "IDEXX Vello",
+          "publisher": "IDEXX Laboratories",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/0c/7a/9a0c7aef-630f-f254-6a6b-ce998791a596/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 35,
+          "price": "0.00",
+          "rank": 238,
+          "category": "6012"
+        },
+        {
+          "appId": 6835873887,
+          "name": "FeetFindre: Lace Lab",
+          "publisher": "Avi Ben-Ami",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/f7/d1/74f7d1c7-6a37-d01b-2bbb-1acafc8b36d0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6012"
+        },
+        {
+          "appId": 1583154299,
+          "name": "OSAIO",
+          "publisher": "AFAR PTE. LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/d5/b4/ffd5b48c-a48c-c1b5-b08b-7612a7915986/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 3335,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6012"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6766795119,
+          "name": "PineReels",
+          "publisher": "TOP GENIUS TECHNOLOGY LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/e5/6c/88e56cd9-730b-91f2-d879-6efdf1fbf07e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 2.3,
+          "ratingCount": 29,
+          "price": "0.00",
+          "rank": 225,
+          "category": "6012"
+        },
+        {
+          "appId": 1536584047,
+          "name": "Branded Surveys: Paid rewards",
+          "publisher": "brandedSURVEYS",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/dc/99/c5dc9978-30ab-4e7c-51c2-23191f35580d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 15700,
+          "price": "0.00",
+          "rank": 233,
+          "category": "6012"
+        },
+        {
+          "appId": 6760414626,
+          "name": "Home by Landmark",
+          "publisher": "Entrata, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/cd/fe/23cdfe33-ab3a-6714-a2c5-1aa421d5b573/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 2.7,
+          "ratingCount": 15,
+          "price": "0.00",
+          "rank": 238,
+          "category": "6012"
+        },
+        {
+          "appId": 1587679090,
+          "name": "Led Light Controller LedRemote",
+          "publisher": "Kain Suite Pte. Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/76/1a/a6761a50-6cb7-2310-4d1f-433bcc1d4649/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 3.9,
+          "ratingCount": 60599.99999999999,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6012"
+        },
+        {
+          "appId": 6837278479,
+          "name": "Doglog-",
+          "publisher": "TANNE PAES",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2a/a2/76/2aa276de-af40-abf4-f969-5cca0fee90ee/AppIcon-1x_U007ephone-0-1-85-220-0.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6012"
+        },
+        {
+          "appId": 6499445456,
+          "name": "AHS: American Home Shield",
+          "publisher": "Frontdoor Incorporated",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/34/0f/5d340fbf-f852-9233-c151-ae8cbb301167/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 67100,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6012"
+        }
+      ]
+    }
+  }
+}
