@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-05",
+  "changes": {
+    "6002": {
+      "added": [
+        {
+          "appId": 6833912437,
+          "name": "Voltora Charge Diary",
+          "publisher": "Hoang Ngoc Van",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/4f/b8/9c4fb8cc-a709-1959-b26d-4e72bc12f136/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 123,
+          "category": "6002"
+        },
+        {
+          "appId": 6801714627,
+          "name": "Speaker Care & Water Eject",
+          "publisher": "Son Le Hong",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/95/fa/8695fa50-236a-90ac-5515-fa720b1fe809/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 207,
+          "category": "6002"
+        },
+        {
+          "appId": 6755033589,
+          "name": "myCar: Car Widgets・Play Themes",
+          "publisher": "DOFUapps",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/aa/2f/bfaa2f4d-f04d-fc85-177a-8f46c399fb34/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 14400,
+          "price": "0.00",
+          "rank": 220,
+          "category": "6002"
+        },
+        {
+          "appId": 6759894144,
+          "name": "Phone Tracker: Always Close",
+          "publisher": "HodorHK",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/ba/4d/a7ba4dcc-a4cd-6c3f-faa0-263bd9abefcb/AppIcon-0-0-1x_U007ephone-0-1-0-P3-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 8,
+          "price": "0.00",
+          "rank": 226,
+          "category": "6002"
+        },
+        {
+          "appId": 6741686691,
+          "name": "Tin Can - Companion App",
+          "publisher": "Tin Can",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/fe/d3/8ffed3a1-4186-3d71-6375-574b15b59401/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.1,
+          "ratingCount": 327,
+          "price": "0.00",
+          "rank": 230,
+          "category": "6002"
+        },
+        {
+          "appId": 1665625393,
+          "name": "Car Connect, Play, Widgets",
+          "publisher": "Bloomup LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/35/09/d535097e-960c-d0da-e17a-40c45ccfed84/AppIcon_3-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 49900,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6002"
+        },
+        {
+          "appId": 6755528973,
+          "name": "CardSale - We buy gift cards",
+          "publisher": "Ansheer, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/17/07/93170701-4d29-a92e-1f94-551c652cf056/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 1756,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6002"
+        },
+        {
+          "appId": 6761042254,
+          "name": "Clone App-Parallel Dual Space™",
+          "publisher": "Jinal Virani",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/6e/27/5e6e2799-120c-4dc6-3b39-ee6751569a2b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 302,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6002"
+        },
+        {
+          "appId": 1117310635,
+          "name": "Samsung Galaxy Watch (Gear S)",
+          "publisher": "Samsung Electronics Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/27/a0/bf/27a0bfaf-3df0-385d-eeb0-a44663348484/AppIcon-1x_U007emarketing-0-5-0-0-85-220.png/180x180bb.png",
+          "rating": 4,
+          "ratingCount": 15900,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6002"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6749863577,
+          "name": "Authenticator App • 2FA, MFA",
+          "publisher": "Solid Apps LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/f7/50/c6f75007-709b-6846-b991-43c15f3a376a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4,
+          "ratingCount": 275,
+          "price": "0.00",
+          "rank": 113,
+          "category": "6002"
+        },
+        {
+          "appId": 6839692720,
+          "name": "PolyBuzz: Your heroes",
+          "publisher": "Ekaterina Salko",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/dd/3b/54dd3b59-07ee-81c6-7b4b-0a0d812e73b6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 121,
+          "category": "6002"
+        },
+        {
+          "appId": 6445917429,
+          "name": "Cleaner ・Phone Storage Cleanup",
+          "publisher": "Seven Mile Apps",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/61/3e/5d613ee1-5deb-aaf6-3eb3-d76814104f3e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 10000,
+          "price": "0.00",
+          "rank": 213,
+          "category": "6002"
+        },
+        {
+          "appId": 1462358802,
+          "name": "Reality Composer",
+          "publisher": "Apple",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ec/d6/d6/ecd6d609-3c53-043f-9e41-e9435020de80/AppIcon-1x_U007emarketing-0-0-0-7-0-0-P3-85-220-0.png/180x180bb.png",
+          "rating": 4.2,
+          "ratingCount": 282,
+          "price": "0.00",
+          "rank": 235,
+          "category": "6002"
+        },
+        {
+          "appId": 1096545820,
+          "name": "NIOSH Sound Level Meter",
+          "publisher": "EA LAB",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/fe/b7/b6feb7ed-5b93-d404-e9a5-fbac4ea48872/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 17100,
+          "price": "0.00",
+          "rank": 238,
+          "category": "6002"
+        },
+        {
+          "appId": 6760910617,
+          "name": "SnapClean:Quick Clean",
+          "publisher": "Record For Health Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/d5/23/24d52379-a649-981c-1afe-00e773e4fc69/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 42,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6002"
+        },
+        {
+          "appId": 6748596826,
+          "name": "Tripo AI: 3D Model Generator",
+          "publisher": "Holymolly Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/8c/20/ed8c20c1-4b1f-25be-fcb6-c565225d3d4f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 3225,
+          "price": "0.00",
+          "rank": 243,
+          "category": "6002"
+        },
+        {
+          "appId": 6560113660,
+          "name": "NumberBox:CallerID",
+          "publisher": "Marvan Salemi",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/35/d2/cc35d291-ca46-6b04-3dde-0f68064d086f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 610,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6002"
+        },
+        {
+          "appId": 6451399317,
+          "name": "Car Key Connect - Remote Start",
+          "publisher": "TV Cast Pte. Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/fa/b2/22fab267-6b3c-9b81-3caa-6be005fab148/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 28000,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6002"
+        },
+        {
+          "appId": 6450534064,
+          "name": "Streisand",
+          "publisher": "ARCADIA ODYSSEY INC.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/2c/6a/532c6aa1-eba0-8a9d-1caf-ab5505c12fde/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 2153,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6002"
+        }
+      ]
+    }
+  }
+}
