@@ -1,0 +1,517 @@
+{
+  "date": "2026-12-05",
+  "changes": {
+    "6002": {
+      "added": [
+        {
+          "appId": 6833912437,
+          "name": "Voltora Charge Diary",
+          "publisher": "Hoang Ngoc Van",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/4f/b8/9c4fb8cc-a709-1959-b26d-4e72bc12f136/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 38,
+          "category": "6002"
+        },
+        {
+          "appId": 6741686691,
+          "name": "Tin Can - Companion App",
+          "publisher": "Tin Can",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/fe/d3/8ffed3a1-4186-3d71-6375-574b15b59401/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.1,
+          "ratingCount": 327,
+          "price": "0.00",
+          "rank": 174,
+          "category": "6002"
+        },
+        {
+          "appId": 6803554471,
+          "name": "Own***",
+          "publisher": "S.T. MOSTRA MEZE LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/ee/19/55ee194b-06c7-3182-c930-ec9a95ac2d8b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 2.6,
+          "ratingCount": 19,
+          "price": "0.00",
+          "rank": 202,
+          "category": "6002"
+        },
+        {
+          "appId": 6502992988,
+          "name": "ONN TV Remote",
+          "publisher": "Ihsan Ullah",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/35/82/4835829f-8cd9-ce79-8b80-770fcf156a7a/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png",
+          "rating": 3.5,
+          "ratingCount": 2168,
+          "price": "0.00",
+          "rank": 204,
+          "category": "6002"
+        },
+        {
+          "appId": 1561954125,
+          "name": "Smart Remote for Sam TV",
+          "publisher": "EVOLLY.APP",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/97/ae/7d97aef2-bd4b-59d1-bcc3-745fa39cdecb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.2,
+          "ratingCount": 11200.000000000002,
+          "price": "0.00",
+          "rank": 205,
+          "category": "6002"
+        },
+        {
+          "appId": 6755033589,
+          "name": "myCar: Car Widgets・Play Themes",
+          "publisher": "DOFUapps",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/aa/2f/bfaa2f4d-f04d-fc85-177a-8f46c399fb34/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 14400,
+          "price": "0.00",
+          "rank": 208,
+          "category": "6002"
+        },
+        {
+          "appId": 1455009028,
+          "name": "Remote for Samsung",
+          "publisher": "Oz Shabbatth",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/0e/3d/340e3dfd-fe95-dc95-6c60-4a61e01ede8c/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 59500,
+          "price": "0.00",
+          "rank": 215,
+          "category": "6002"
+        },
+        {
+          "appId": 1502909594,
+          "name": "Translator Keyboard - Language",
+          "publisher": "Air Apps Systems",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/81/43/3781438d-6eb2-b69a-4db2-6bef6d01f159/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 21500,
+          "price": "0.00",
+          "rank": 216,
+          "category": "6002"
+        },
+        {
+          "appId": 1577663728,
+          "name": "Creality Cloud - 3D Printing",
+          "publisher": "CREALITY 3D (HK) TECHNOLOGY LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/ae/ce/d1aeced5-0971-9f77-62b8-52d7e37e8fb8/AppIcon2022_us-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 7236,
+          "price": "0.00",
+          "rank": 220,
+          "category": "6002"
+        },
+        {
+          "appId": 6777946673,
+          "name": "*** - whale plus v2box ify",
+          "publisher": "PRIMROSE TECH LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/bc/02/c0bc0263-f29e-e67c-8371-2850bf4b9fc3/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 1.9,
+          "ratingCount": 95,
+          "price": "0.00",
+          "rank": 224,
+          "category": "6002"
+        },
+        {
+          "appId": 6461419341,
+          "name": "RemoTV: Universal TV Remote",
+          "publisher": "EpicScale Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/d0/12/9cd01220-0107-71c9-e310-0a3999826d55/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 18300,
+          "price": "0.00",
+          "rank": 225,
+          "category": "6002"
+        },
+        {
+          "appId": 6788507362,
+          "name": "ONN TV REMOTE CONTROL",
+          "publisher": "Apps Venture Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/02/1e/01021e8f-1732-ff80-8ced-196ec5ec08fe/AppIcon-105-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 1447,
+          "price": "0.00",
+          "rank": 229,
+          "category": "6002"
+        },
+        {
+          "appId": 6444176737,
+          "name": "Cast for Chromecast",
+          "publisher": "Creative Zone",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/e8/20/50e8209d-92c8-45c5-db79-5ad3d6bd103c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.1,
+          "ratingCount": 9127,
+          "price": "0.00",
+          "rank": 230,
+          "category": "6002"
+        },
+        {
+          "appId": 1571506312,
+          "name": "AutoPaste - Keyboard",
+          "publisher": "Sociaaal LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/d7/a8/5bd7a8dd-b8cf-5ce0-1181-b750288a2780/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 126000,
+          "price": "0.00",
+          "rank": 231,
+          "category": "6002"
+        },
+        {
+          "appId": 1016562846,
+          "name": "Rokie - Remote for Roku Player",
+          "publisher": "KRAFTWERK 9 LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/f1/a6/7df1a6e5-946c-79ea-ef3b-e04974abd76a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 715000,
+          "price": "0.00",
+          "rank": 233,
+          "category": "6002"
+        },
+        {
+          "appId": 6759894144,
+          "name": "Phone Tracker: Always Close",
+          "publisher": "HodorHK",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/ba/4d/a7ba4dcc-a4cd-6c3f-faa0-263bd9abefcb/AppIcon-0-0-1x_U007ephone-0-1-0-P3-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 8,
+          "price": "0.00",
+          "rank": 236,
+          "category": "6002"
+        },
+        {
+          "appId": 448155923,
+          "name": "Decibel X:dB Sound Level Meter",
+          "publisher": "SkyPaw Co., Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/7c/dd/717cdde3-14fe-c2fd-5acb-8bddc61c3523/AppIcon-Decibel-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 165000,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6002"
+        },
+        {
+          "appId": 6746798716,
+          "name": "TCL Remote Control: Home & TV",
+          "publisher": "Remote Control Systems",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/94/53/fd945350-8985-ca4b-95bd-6e1e2091e14a/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.jpeg/180x180bb.png",
+          "rating": 4.1,
+          "ratingCount": 1762,
+          "price": "0.00",
+          "rank": 240,
+          "category": "6002"
+        },
+        {
+          "appId": 1592740556,
+          "name": "Fun Print",
+          "publisher": "Shenzhen Miaoxuewang Technology Co. Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/c9/d5/72c9d501-10cd-0603-0033-bd34aec4928d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 3.2,
+          "ratingCount": 496,
+          "price": "0.00",
+          "rank": 241,
+          "category": "6002"
+        },
+        {
+          "appId": 1538548013,
+          "name": "AiMOR",
+          "publisher": "HOTSALES GLOBAL TRADE LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/6e/e3/ea6ee31f-98eb-ffbf-e965-725370caab14/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 17100,
+          "price": "0.00",
+          "rank": 242,
+          "category": "6002"
+        },
+        {
+          "appId": 6794257189,
+          "name": "Clash - Rule Based Proxy",
+          "publisher": "Open Sourced",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e9/d7/38/e9d738e4-c056-91aa-5f3f-dddb09372c5c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 308,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6002"
+        },
+        {
+          "appId": 1563131490,
+          "name": "Offline Music Player-MP3&Video",
+          "publisher": "STUDIO INFINITY HK LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/4e/54/6b/4e546b70-81ed-7eba-425b-20a7d15aa788/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/180x180bb.png",
+          "rating": 4.2,
+          "ratingCount": 8487,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6002"
+        },
+        {
+          "appId": 6740205332,
+          "name": "Universal TV Remote Control .",
+          "publisher": "Apps Venture Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/98/13/ea981384-3315-f62d-a861-202d40f79e60/AppIcon-104-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 12300,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6002"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6749863577,
+          "name": "Authenticator App • 2FA, MFA",
+          "publisher": "Solid Apps LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/f7/50/c6f75007-709b-6846-b991-43c15f3a376a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4,
+          "ratingCount": 275,
+          "price": "0.00",
+          "rank": 113,
+          "category": "6002"
+        },
+        {
+          "appId": 6839692720,
+          "name": "PolyBuzz: Your heroes",
+          "publisher": "Ekaterina Salko",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/dd/3b/54dd3b59-07ee-81c6-7b4b-0a0d812e73b6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 121,
+          "category": "6002"
+        },
+        {
+          "appId": 1548251213,
+          "name": "Vans VM",
+          "publisher": "JoinOnesoft Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/5e/9a/205e9af0-5ed7-ac62-d389-c125242dc5aa/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 1.3,
+          "ratingCount": 318,
+          "price": "0.00",
+          "rank": 153,
+          "category": "6002"
+        },
+        {
+          "appId": 1552572916,
+          "name": "CSC GO",
+          "publisher": "CSC ServiceWorks Holdings, INC.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/9a/d1/469ad1f8-497a-70f7-2cf5-16948141bac5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 177000,
+          "price": "0.00",
+          "rank": 180,
+          "category": "6002"
+        },
+        {
+          "appId": 1575330471,
+          "name": "Free *** - Unlimited *** Proxy",
+          "publisher": "Free VPN LTD (Apps)",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/17/06/191706dc-633b-1bf7-572f-f04492dac900/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 52300.00000000001,
+          "price": "0.00",
+          "rank": 194,
+          "category": "6002"
+        },
+        {
+          "appId": 1106069401,
+          "name": "Samsara Driver",
+          "publisher": "Samsara Networks, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/5d/c3/045dc3df-ab7d-7745-ae9d-21199a5e254e/D2AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 53900,
+          "price": "0.00",
+          "rank": 203,
+          "category": "6002"
+        },
+        {
+          "appId": 354604876,
+          "name": "Travelers Mobile",
+          "publisher": "The Travelers Indemnity Company",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/30/7a/38307af3-8586-b314-cbdc-ca54d09d1c56/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 133000,
+          "price": "0.00",
+          "rank": 206,
+          "category": "6002"
+        },
+        {
+          "appId": 6746750584,
+          "name": "Clean Lion",
+          "publisher": "EIGHT PUNCH(HONGKONG)CO.,LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/d7/50/9fd75069-58a9-423e-cfab-b0ff6b0a1cbb/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 178,
+          "price": "0.00",
+          "rank": 211,
+          "category": "6002"
+        },
+        {
+          "appId": 6445917429,
+          "name": "Cleaner ・Phone Storage Cleanup",
+          "publisher": "Seven Mile Apps",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/61/3e/5d613ee1-5deb-aaf6-3eb3-d76814104f3e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 10000,
+          "price": "0.00",
+          "rank": 213,
+          "category": "6002"
+        },
+        {
+          "appId": 1050704155,
+          "name": "Yandex with Alice AI",
+          "publisher": "Direct Cursus Computer Systems Trading",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/15/77/4c157789-8138-22e3-082b-2449ec2a65d7/YandexAppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 29400,
+          "price": "0.00",
+          "rank": 216,
+          "category": "6002"
+        },
+        {
+          "appId": 1437807477,
+          "name": "Tape Measure®",
+          "publisher": "AI Photo Editor Lab SRL",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/27/28/c4272884-b333-db35-88c7-219f7d0bf14f/AppIcon1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 45700,
+          "price": "0.00",
+          "rank": 223,
+          "category": "6002"
+        },
+        {
+          "appId": 6448098057,
+          "name": "Sennheiser Smart Control Plus",
+          "publisher": "Sonova Consumer Hearing GmbH",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/22/d5/1622d5bd-3911-aba4-d771-87ca404fa7d2/AppIcon-0-0-1x_U007ephone-0-9-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 5480,
+          "price": "0.00",
+          "rank": 224,
+          "category": "6002"
+        },
+        {
+          "appId": 1176131273,
+          "name": "AnyDesk Remote Desktop",
+          "publisher": "AnyDesk Software GmbH",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/06/a6/5d06a665-0120-194a-b06a-da5adcd6e0fc/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 28500,
+          "price": "0.00",
+          "rank": 228,
+          "category": "6002"
+        },
+        {
+          "appId": 1004956012,
+          "name": "17TRACK Package Tracker",
+          "publisher": "Demon Network Tech Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/82/9f/57829f82-afc6-38a1-ceda-b2ae0e01ed03/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/100x100bb.jpg",
+          "rating": 4.8,
+          "ratingCount": 21300,
+          "price": "0.00",
+          "rank": 230,
+          "category": "6002"
+        },
+        {
+          "appId": 6748106726,
+          "name": "SpeedTop ***: Fast & Secure",
+          "publisher": "SOON BODYWERKZ AUTO PTE. LTD.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/17/e4/8517e4ec-265c-8daa-21c6-d4ff31b1d5cb/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 1573,
+          "price": "0.00",
+          "rank": 234,
+          "category": "6002"
+        },
+        {
+          "appId": 1462358802,
+          "name": "Reality Composer",
+          "publisher": "Apple",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ec/d6/d6/ecd6d609-3c53-043f-9e41-e9435020de80/AppIcon-1x_U007emarketing-0-0-0-7-0-0-P3-85-220-0.png/180x180bb.png",
+          "rating": 4.2,
+          "ratingCount": 282,
+          "price": "0.00",
+          "rank": 235,
+          "category": "6002"
+        },
+        {
+          "appId": 1096545820,
+          "name": "NIOSH Sound Level Meter",
+          "publisher": "EA LAB",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/fe/b7/b6feb7ed-5b93-d404-e9a5-fbac4ea48872/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 17100,
+          "price": "0.00",
+          "rank": 238,
+          "category": "6002"
+        },
+        {
+          "appId": 6760910617,
+          "name": "SnapClean:Quick Clean",
+          "publisher": "Record For Health Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/d5/23/24d52379-a649-981c-1afe-00e773e4fc69/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 42,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6002"
+        },
+        {
+          "appId": 6463778651,
+          "name": "iLoveCleaner: Clean Up Storage",
+          "publisher": "ZHONGZHI YOLO HK LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/7e/41/4d7e41b2-a2bc-0a20-f4d9-a91a24687e19/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 86,
+          "price": "0.00",
+          "rank": 241,
+          "category": "6002"
+        },
+        {
+          "appId": 1462268018,
+          "name": "My Airtel Africa",
+          "publisher": "Airtel Africa",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/04/0f/80040f0b-a8ca-0ccb-487a-076d73ad1fa7/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.1,
+          "ratingCount": 4763,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6002"
+        },
+        {
+          "appId": 6749566371,
+          "name": "Pulse Monitor-Blood Sugar",
+          "publisher": "PIECES OF WOOD CO., LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/fa/77/2cfa77ad-2df8-ef56-3615-32c9bcf8cf76/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 1.9,
+          "ratingCount": 8,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6002"
+        },
+        {
+          "appId": 6451399317,
+          "name": "Car Key Connect - Remote Start",
+          "publisher": "TV Cast Pte. Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/fa/b2/22fab267-6b3c-9b81-3caa-6be005fab148/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 28000,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6002"
+        },
+        {
+          "appId": 6450534064,
+          "name": "Streisand",
+          "publisher": "ARCADIA ODYSSEY INC.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/2c/6a/532c6aa1-eba0-8a9d-1caf-ab5505c12fde/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 2153,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6002"
+        }
+      ]
+    }
+  }
+}
