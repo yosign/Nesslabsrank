@@ -1,0 +1,440 @@
+{
+  "date": "2026-12-06",
+  "changes": {
+    "6002": {
+      "added": [
+        {
+          "appId": 6760608312,
+          "name": "Today: Personal AI Assistant",
+          "publisher": "Today AI",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/4f/1b/714f1bb3-10a6-3e1b-2e10-16730ef50717/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 3.6,
+          "ratingCount": 17,
+          "price": "0.00",
+          "rank": 167,
+          "category": "6002"
+        },
+        {
+          "appId": 6740897723,
+          "name": "عين العراق AynIQ",
+          "publisher": "Moiiq",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/fb/2f/98fb2fa5-22d2-0305-1376-810171b6b7d0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 3.6,
+          "ratingCount": 1639,
+          "price": "0.00",
+          "rank": 190,
+          "category": "6002"
+        },
+        {
+          "appId": 1561954125,
+          "name": "Smart Remote for Sam TV",
+          "publisher": "EVOLLY.APP",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/97/ae/7d97aef2-bd4b-59d1-bcc3-745fa39cdecb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.2,
+          "ratingCount": 11200.000000000002,
+          "price": "0.00",
+          "rank": 202,
+          "category": "6002"
+        },
+        {
+          "appId": 6803554471,
+          "name": "Own***",
+          "publisher": "S.T. MOSTRA MEZE LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/ee/19/55ee194b-06c7-3182-c930-ec9a95ac2d8b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 2.6,
+          "ratingCount": 19,
+          "price": "0.00",
+          "rank": 205,
+          "category": "6002"
+        },
+        {
+          "appId": 6560113660,
+          "name": "NumberBox:CallerID",
+          "publisher": "Marvan Salemi",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/35/d2/cc35d291-ca46-6b04-3dde-0f68064d086f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 610,
+          "price": "0.00",
+          "rank": 215,
+          "category": "6002"
+        },
+        {
+          "appId": 6502992988,
+          "name": "ONN TV Remote",
+          "publisher": "Ihsan Ullah",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/35/82/4835829f-8cd9-ce79-8b80-770fcf156a7a/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png",
+          "rating": 3.5,
+          "ratingCount": 2179,
+          "price": "0.00",
+          "rank": 218,
+          "category": "6002"
+        },
+        {
+          "appId": 1538548013,
+          "name": "AiMOR",
+          "publisher": "HOTSALES GLOBAL TRADE LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/6e/e3/ea6ee31f-98eb-ffbf-e965-725370caab14/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 17200,
+          "price": "0.00",
+          "rank": 223,
+          "category": "6002"
+        },
+        {
+          "appId": 1571506312,
+          "name": "AutoPaste - Keyboard",
+          "publisher": "Sociaaal LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/d7/a8/5bd7a8dd-b8cf-5ce0-1181-b750288a2780/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 126000,
+          "price": "0.00",
+          "rank": 224,
+          "category": "6002"
+        },
+        {
+          "appId": 1455009028,
+          "name": "Remote for Samsung",
+          "publisher": "Oz Shabbatth",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/0e/3d/340e3dfd-fe95-dc95-6c60-4a61e01ede8c/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 59500,
+          "price": "0.00",
+          "rank": 228,
+          "category": "6002"
+        },
+        {
+          "appId": 1577663728,
+          "name": "Creality Cloud - 3D Printing",
+          "publisher": "CREALITY 3D (HK) TECHNOLOGY LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/ae/ce/d1aeced5-0971-9f77-62b8-52d7e37e8fb8/AppIcon2022_us-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 7236,
+          "price": "0.00",
+          "rank": 232,
+          "category": "6002"
+        },
+        {
+          "appId": 6748596826,
+          "name": "Tripo AI: 3D Model Generator",
+          "publisher": "Holymolly Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/8c/20/ed8c20c1-4b1f-25be-fcb6-c565225d3d4f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 3243,
+          "price": "0.00",
+          "rank": 233,
+          "category": "6002"
+        },
+        {
+          "appId": 6777946673,
+          "name": "*** - whale plus v2box ify",
+          "publisher": "PRIMROSE TECH LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/bc/02/c0bc0263-f29e-e67c-8371-2850bf4b9fc3/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 1.9,
+          "ratingCount": 95,
+          "price": "0.00",
+          "rank": 235,
+          "category": "6002"
+        },
+        {
+          "appId": 6804629968,
+          "name": "RingTune Studio: Maker&Editor",
+          "publisher": "龙龙 曹",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/76/69/777669a0-00b5-7e30-b747-349444d411fe/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 22,
+          "price": "0.00",
+          "rank": 238,
+          "category": "6002"
+        },
+        {
+          "appId": 6566179234,
+          "name": "Dont Touch My Phone: Antitheft",
+          "publisher": "Fitness Training Global",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/e4/4c/b1e44c81-ccd2-d14d-7168-0af7ab7183cc/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.jpeg/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 35400,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6002"
+        },
+        {
+          "appId": 1592740556,
+          "name": "Fun Print",
+          "publisher": "Shenzhen Miaoxuewang Technology Co. Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/c9/d5/72c9d501-10cd-0603-0033-bd34aec4928d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 3.2,
+          "ratingCount": 496,
+          "price": "0.00",
+          "rank": 240,
+          "category": "6002"
+        },
+        {
+          "appId": 1502909594,
+          "name": "Translator Keyboard - Language",
+          "publisher": "Air Apps Systems",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/81/43/3781438d-6eb2-b69a-4db2-6bef6d01f159/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 21500,
+          "price": "0.00",
+          "rank": 241,
+          "category": "6002"
+        },
+        {
+          "appId": 6443842645,
+          "name": "UseePlus",
+          "publisher": "亮 连",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/ce/a4/23cea451-1c41-b3df-dc58-58be8e50ab3b/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/180x180bb.png",
+          "rating": 2.3,
+          "ratingCount": 339,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6002"
+        },
+        {
+          "appId": 1639136627,
+          "name": "Scan QR Code.",
+          "publisher": "East End Technologies Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/aa/f1/67aaf1b4-f5b3-063b-8f49-851f0097cac0/AppIcon-0-1x_U007epad-0-9-0-0-85-220-0.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 15800,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6002"
+        },
+        {
+          "appId": 6756779254,
+          "name": "Flash Studio",
+          "publisher": "浙江闪铸三维科技有限公司",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/cf/b9/49cfb989-9a94-f927-79d1-0cad7ac551c8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 7770,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6002"
+        },
+        {
+          "appId": 6748386594,
+          "name": "ClearSpace：Clean Storage",
+          "publisher": "GOOD STUDY NETWORK TECHNOLOGY LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/69/bb/1f69bb79-0865-264b-5afb-3724dece34cb/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4,
+          "ratingCount": 74,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6002"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 1237328534,
+          "name": "FPL",
+          "publisher": "NextEra Energy, Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/1e/0e/601e0e69-4411-85e1-aa5e-05756de703b4/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 23900,
+          "price": "0.00",
+          "rank": 178,
+          "category": "6002"
+        },
+        {
+          "appId": 1325217974,
+          "name": "Duke Energy",
+          "publisher": "Duke Energy",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/28/97/212897aa-4de9-f36b-544c-287a9554906c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-P3-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 190000,
+          "price": "0.00",
+          "rank": 183,
+          "category": "6002"
+        },
+        {
+          "appId": 6746750584,
+          "name": "Clean Lion",
+          "publisher": "EIGHT PUNCH(HONGKONG)CO.,LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/d7/50/9fd75069-58a9-423e-cfab-b0ff6b0a1cbb/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 178,
+          "price": "0.00",
+          "rank": 197,
+          "category": "6002"
+        },
+        {
+          "appId": 494168017,
+          "name": "Twilio Authy",
+          "publisher": "Authy Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/a5/88/50a58860-c32a-9cc1-845d-292d7a1b8dc6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 53600,
+          "price": "0.00",
+          "rank": 204,
+          "category": "6002"
+        },
+        {
+          "appId": 6801714627,
+          "name": "Speaker Care & Water Eject",
+          "publisher": "Son Le Hong",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/95/fa/8695fa50-236a-90ac-5515-fa720b1fe809/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 207,
+          "category": "6002"
+        },
+        {
+          "appId": 1050704155,
+          "name": "Yandex with Alice AI",
+          "publisher": "Direct Cursus Computer Systems Trading",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/15/77/4c157789-8138-22e3-082b-2449ec2a65d7/YandexAppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 29400,
+          "price": "0.00",
+          "rank": 215,
+          "category": "6002"
+        },
+        {
+          "appId": 354604876,
+          "name": "Travelers Mobile",
+          "publisher": "The Travelers Indemnity Company",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/30/7a/38307af3-8586-b314-cbdc-ca54d09d1c56/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 133000,
+          "price": "0.00",
+          "rank": 216,
+          "category": "6002"
+        },
+        {
+          "appId": 6759894144,
+          "name": "Phone Tracker: Always Close",
+          "publisher": "HodorHK",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/ba/4d/a7ba4dcc-a4cd-6c3f-faa0-263bd9abefcb/AppIcon-0-0-1x_U007ephone-0-1-0-P3-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 8,
+          "price": "0.00",
+          "rank": 226,
+          "category": "6002"
+        },
+        {
+          "appId": 1575330471,
+          "name": "Free *** - Unlimited *** Proxy",
+          "publisher": "Free VPN LTD (Apps)",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/17/06/191706dc-633b-1bf7-572f-f04492dac900/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 52300.00000000001,
+          "price": "0.00",
+          "rank": 227,
+          "category": "6002"
+        },
+        {
+          "appId": 1552572916,
+          "name": "CSC GO",
+          "publisher": "CSC ServiceWorks Holdings, INC.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/9a/d1/469ad1f8-497a-70f7-2cf5-16948141bac5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 177000,
+          "price": "0.00",
+          "rank": 229,
+          "category": "6002"
+        },
+        {
+          "appId": 1004956012,
+          "name": "17TRACK Package Tracker",
+          "publisher": "Demon Network Tech Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/82/9f/57829f82-afc6-38a1-ceda-b2ae0e01ed03/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/100x100bb.jpg",
+          "rating": 4.8,
+          "ratingCount": 21300,
+          "price": "0.00",
+          "rank": 233,
+          "category": "6002"
+        },
+        {
+          "appId": 1106069401,
+          "name": "Samsara Driver",
+          "publisher": "Samsara Networks, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/5d/c3/045dc3df-ab7d-7745-ae9d-21199a5e254e/D2AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 53900,
+          "price": "0.00",
+          "rank": 234,
+          "category": "6002"
+        },
+        {
+          "appId": 6448098057,
+          "name": "Sennheiser Smart Control Plus",
+          "publisher": "Sonova Consumer Hearing GmbH",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/22/d5/1622d5bd-3911-aba4-d771-87ca404fa7d2/AppIcon-0-0-1x_U007ephone-0-9-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 5480,
+          "price": "0.00",
+          "rank": 241,
+          "category": "6002"
+        },
+        {
+          "appId": 1176131273,
+          "name": "AnyDesk Remote Desktop",
+          "publisher": "AnyDesk Software GmbH",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/06/a6/5d06a665-0120-194a-b06a-da5adcd6e0fc/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 28500,
+          "price": "0.00",
+          "rank": 242,
+          "category": "6002"
+        },
+        {
+          "appId": 1548251213,
+          "name": "Vans VM",
+          "publisher": "JoinOnesoft Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/5e/9a/205e9af0-5ed7-ac62-d389-c125242dc5aa/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 1.3,
+          "ratingCount": 318,
+          "price": "0.00",
+          "rank": 243,
+          "category": "6002"
+        },
+        {
+          "appId": 6755528973,
+          "name": "CardSale - We buy gift cards",
+          "publisher": "Ansheer, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/17/07/93170701-4d29-a92e-1f94-551c652cf056/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 1756,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6002"
+        },
+        {
+          "appId": 583700738,
+          "name": "中国移动（手机营业厅）",
+          "publisher": "中移在线",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/b1/2b/6cb12b04-241d-1b2b-83b9-a73d04ff5200/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+          "rating": 4.4,
+          "ratingCount": 42200,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6002"
+        },
+        {
+          "appId": 6761042254,
+          "name": "Clone App-Parallel Dual Space™",
+          "publisher": "Jinal Virani",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/6e/27/5e6e2799-120c-4dc6-3b39-ee6751569a2b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 302,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6002"
+        },
+        {
+          "appId": 1117310635,
+          "name": "Samsung Galaxy Watch (Gear S)",
+          "publisher": "Samsung Electronics Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/27/a0/bf/27a0bfaf-3df0-385d-eeb0-a44663348484/AppIcon-1x_U007emarketing-0-5-0-0-85-220.png/180x180bb.png",
+          "rating": 4,
+          "ratingCount": 15900,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6002"
+        }
+      ]
+    }
+  }
+}
