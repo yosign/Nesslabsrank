@@ -3,17 +3,6 @@
   "genre": "6002",
   "topRisers": [
     {
-      "appId": 6741686691,
-      "previous_rank": 230,
-      "current_rank": 123,
-      "rank_change": 107,
-      "category": "6002",
-      "date": "2026-12-06",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/fe/d3/8ffed3a1-4186-3d71-6375-574b15b59401/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
-      "app_name": "Tin Can - Companion App",
-      "publisher": "Tin Can"
-    },
-    {
       "appId": 6833912437,
       "previous_rank": 123,
       "current_rank": 20,
@@ -25,48 +14,59 @@
       "publisher": "Hoang Ngoc Van"
     },
     {
-      "appId": 1621229655,
-      "previous_rank": 218,
-      "current_rank": 132,
-      "rank_change": 86,
+      "appId": 6741686691,
+      "previous_rank": 230,
+      "current_rank": 149,
+      "rank_change": 81,
       "category": "6002",
       "date": "2026-12-06",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/48/0d/db480de7-de68-56a3-9fc3-fe908848c6f4/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
-      "app_name": "Sony | BRAVIA Connect",
-      "publisher": "Sony Corporation"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/fe/d3/8ffed3a1-4186-3d71-6375-574b15b59401/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+      "app_name": "Tin Can - Companion App",
+      "publisher": "Tin Can"
     },
     {
-      "appId": 6755316041,
-      "previous_rank": 203,
-      "current_rank": 124,
-      "rank_change": 79,
+      "appId": 1670649189,
+      "previous_rank": 238,
+      "current_rank": 163,
+      "rank_change": 75,
       "category": "6002",
       "date": "2026-12-06",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/fb/c3/96fbc39e-ea4f-f3d7-47ff-1b9da756ed86/AppIcon-100-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
-      "app_name": "TCL Remote Control for TV",
-      "publisher": "Apps Venture Inc."
-    },
-    {
-      "appId": 6760101307,
-      "previous_rank": 208,
-      "current_rank": 129,
-      "rank_change": 79,
-      "category": "6002",
-      "date": "2026-12-06",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/90/24/5290245e-0034-7319-98d1-ac37691bc601/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
-      "app_name": "Remoto: Universal Remote TV",
-      "publisher": "SUPERNOVA GLOBAL JOINT STOCK COMPANY"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/75/02/e575023b-38a9-c6b0-1608-55410bac06b5/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+      "app_name": "TV Remote - Universal",
+      "publisher": "Zap Software Studio BV"
     },
     {
       "appId": 6807298469,
       "previous_rank": 156,
-      "current_rank": 78,
-      "rank_change": 78,
+      "current_rank": 82,
+      "rank_change": 74,
       "category": "6002",
       "date": "2026-12-06",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/20/45/ce20458b-e9d8-6cf1-08d5-92f3aaa4bcc4/AppIcon-1x_U007emarketing-0-6-0-85-220-0.png/180x180bb.png",
       "app_name": "Screen Mirroring With Miracast",
       "publisher": "Ahtisham Muhammad Sagheer"
+    },
+    {
+      "appId": 6447293797,
+      "previous_rank": 166,
+      "current_rank": 94,
+      "rank_change": 72,
+      "category": "6002",
+      "date": "2026-12-06",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/9f/d7/389fd7c9-1e61-3701-5122-87a2416fc9ce/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+      "app_name": "البطاقة التموينية",
+      "publisher": "PMO"
+    },
+    {
+      "appId": 6755316041,
+      "previous_rank": 203,
+      "current_rank": 133,
+      "rank_change": 70,
+      "category": "6002",
+      "date": "2026-12-06",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/fb/c3/96fbc39e-ea4f-f3d7-47ff-1b9da756ed86/AppIcon-100-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+      "app_name": "TCL Remote Control for TV",
+      "publisher": "Apps Venture Inc."
     }
   ]
 }
