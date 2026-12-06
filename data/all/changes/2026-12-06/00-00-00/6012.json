@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-06",
+  "changes": {
+    "6012": {
+      "added": [
+        {
+          "appId": 6768380647,
+          "name": "KidHub by Unleashed Brands",
+          "publisher": "Unleashed Services",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/74/24/337424e5-88c9-a423-e18a-52952ee4c7ab/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 837,
+          "price": "0.00",
+          "rank": 102,
+          "category": "6012"
+        },
+        {
+          "appId": 6754980416,
+          "name": "Location Finder: Phone Tracker",
+          "publisher": "ct-consult GmbH",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/de/03/d2de032c-a468-7aed-7f97-2ae97ad65338/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4,
+          "ratingCount": 251,
+          "price": "0.00",
+          "rank": 180,
+          "category": "6012"
+        },
+        {
+          "appId": 6467880678,
+          "name": "Joy Family Assistant & Experts",
+          "publisher": "Joy Memories Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/0a/19/690a1946-d039-ca8e-aa65-efd6fd6baf9c/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 1022,
+          "price": "0.00",
+          "rank": 183,
+          "category": "6012"
+        },
+        {
+          "appId": 1403308360,
+          "name": "Sport Clips Haircuts Check-In",
+          "publisher": "Sport Clips",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/7e/8d/107e8dc6-d3d0-b886-5539-d5475a8258d5/AppIcon-1x_U007ephone-0-1-85-220-0.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 85000,
+          "price": "0.00",
+          "rank": 222,
+          "category": "6012"
+        },
+        {
+          "appId": 1587679090,
+          "name": "Led Light Controller LedRemote",
+          "publisher": "Kain Suite Pte. Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/76/1a/a6761a50-6cb7-2310-4d1f-433bcc1d4649/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 3.9,
+          "ratingCount": 60599.99999999999,
+          "price": "0.00",
+          "rank": 226,
+          "category": "6012"
+        },
+        {
+          "appId": 6752409911,
+          "name": "Scentiment 2.0",
+          "publisher": "Scentiment, LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/bb/42/51bb42cf-4bb4-d49a-1a99-9a03c67481db/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 1.5,
+          "ratingCount": 203,
+          "price": "0.00",
+          "rank": 229,
+          "category": "6012"
+        },
+        {
+          "appId": 6799121277,
+          "name": "BojiaLed",
+          "publisher": "彩红 李",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/3a/6f/643a6f5b-402e-c44f-d3a6-64680ae3d61f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 2.1,
+          "ratingCount": 46,
+          "price": "0.00",
+          "rank": 233,
+          "category": "6012"
+        },
+        {
+          "appId": 1180774926,
+          "name": "bObsweep",
+          "publisher": "Bobsweep Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/a1/3c/cca13cae-0911-e6c7-9afb-c34055ebac8f/AppIcon-0-0-1x_U007emarketing-0-11-0-0-GLES2_U002c0-85-220.png/180x180bb.png",
+          "rating": 3.7,
+          "ratingCount": 474,
+          "price": "0.00",
+          "rank": 235,
+          "category": "6012"
+        },
+        {
+          "appId": 1664083251,
+          "name": "LED Light Controller Universal",
+          "publisher": "Codenhagen.IO ApS",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/ad/d7/50add77c-488a-6676-c02c-127497323773/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 10400,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6012"
+        },
+        {
+          "appId": 1248669703,
+          "name": "Aqara Home",
+          "publisher": "Aqara Software Service Co.,Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/cd/a6/63cda61f-ba82-a1ac-71e8-2549825c7214/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 8186,
+          "price": "0.00",
+          "rank": 242,
+          "category": "6012"
+        },
+        {
+          "appId": 6737127897,
+          "name": "Homeaglow",
+          "publisher": "homeaglow",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/53/a0/7053a0ec-5eb4-ce01-b553-ffb2fc0acdb3/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 5916,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6012"
+        },
+        {
+          "appId": 1617064080,
+          "name": "Watch Faces & Widget Gallery",
+          "publisher": "Hyperday MB",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/b0/4a/4fb04afc-ec34-0f91-edb3-2717932f9460/AppIcon-old-0-0-1x_U007ephone-0-1-0-sRGB-85-220.jpeg/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 24400,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6012"
+        },
+        {
+          "appId": 1397726277,
+          "name": "Wansview Cloud",
+          "publisher": "Ajcloud Labs Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/fd/bf/35fdbf39-14ac-8265-ca02-81030acbf82b/AppIcon_WanviewCloud-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 55400,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6012"
+        },
+        {
+          "appId": 6755449231,
+          "name": "Lekondo",
+          "publisher": "Lekondo",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/2a/68/232a6833-942a-9a09-b50f-10dd6d906969/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 580,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6012"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6825380010,
+          "name": "Nina: A Second Look",
+          "publisher": "ALSTORIA GLOBAL TECH SRL",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/06/01/a30601ba-b17e-bef7-557d-9bec2834b259/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 148,
+          "category": "6012"
+        },
+        {
+          "appId": 6471247274,
+          "name": "The Bank of the Universe",
+          "publisher": "Marco Depperu",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/f8/b6/fdf8b6b4-603f-4b86-6083-f4685b6df019/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 201,
+          "category": "6012"
+        },
+        {
+          "appId": 6590609277,
+          "name": "Short Acts-Stream Drama Shorts",
+          "publisher": "Shaanxi Meiteyoupin Network Technology Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/23/9d/42239dd6-7a92-67c5-cd25-634d1c6a1513/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 11,
+          "price": "0.00",
+          "rank": 213,
+          "category": "6012"
+        },
+        {
+          "appId": 1623569698,
+          "name": "JoinBrands: UGC Creator Jobs",
+          "publisher": "Join Brands",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/82/53/bc825385-0105-98ee-714e-aed9d41a8b37/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 904,
+          "price": "0.00",
+          "rank": 218,
+          "category": "6012"
+        },
+        {
+          "appId": 1485452102,
+          "name": "UserTesting",
+          "publisher": "UserTesting",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/29/f5/2629f540-fa8c-ba33-0ccf-ac3ba31dfec1/George-AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 3.1,
+          "ratingCount": 2963,
+          "price": "0.00",
+          "rank": 227,
+          "category": "6012"
+        },
+        {
+          "appId": 6840875611,
+          "name": "PawPoints: Tasks & Rewards",
+          "publisher": "Bayasgalan Battsetseg",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/92/10/ca92101c-56bc-ad95-80a2-fdb0c1727693/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 3.5,
+          "ratingCount": 11,
+          "price": "0.00",
+          "rank": 230,
+          "category": "6012"
+        },
+        {
+          "appId": 1103530261,
+          "name": "Precious - Baby Photo Art",
+          "publisher": "Curious Creators Co.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/68/27/aa682771-a9f9-8f67-14ea-6f86e57e9621/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 139000,
+          "price": "0.00",
+          "rank": 233,
+          "category": "6012"
+        },
+        {
+          "appId": 6755228595,
+          "name": "NightGrace：Sleep & Podcasts",
+          "publisher": "Forerunner Technology Limited (HK)",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/3e/82/aa3e82fc-3564-745f-0873-9a9884054ec1/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 6560,
+          "price": "0.00",
+          "rank": 236,
+          "category": "6012"
+        },
+        {
+          "appId": 6471983227,
+          "name": "IDEXX Vello",
+          "publisher": "IDEXX Laboratories",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/0c/7a/9a0c7aef-630f-f254-6a6b-ce998791a596/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 35,
+          "price": "0.00",
+          "rank": 238,
+          "category": "6012"
+        },
+        {
+          "appId": 6836548899,
+          "name": "The Loaded Tea Shop",
+          "publisher": "Champs Tea Shop Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/c8/ba/b6c8ba0c-e4a6-ec50-3b09-a60e84b79ef8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 5,
+          "ratingCount": 355,
+          "price": "0.00",
+          "rank": 241,
+          "category": "6012"
+        },
+        {
+          "appId": 6773065691,
+          "name": "Slay 75",
+          "publisher": "BETTER BOUND LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/e1/14/92e11417-811f-5ac6-6648-f3fe907b2b23/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 10800,
+          "price": "0.00",
+          "rank": 243,
+          "category": "6012"
+        },
+        {
+          "appId": 6744415578,
+          "name": "MySimilac Rewards",
+          "publisher": "Abbott",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/94/6e/f1946e85-b4ed-c75a-0989-26485d13727e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 2.2,
+          "ratingCount": 121,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6012"
+        },
+        {
+          "appId": 6835873887,
+          "name": "FeetFindre: Lace Lab",
+          "publisher": "Avi Ben-Ami",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/f7/d1/74f7d1c7-6a37-d01b-2bbb-1acafc8b36d0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6012"
+        },
+        {
+          "appId": 394286729,
+          "name": "AARP Now",
+          "publisher": "AARP",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/1a/67/dd1a6765-31c6-3cc7-43cc-b5c003727e86/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 184000,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6012"
+        },
+        {
+          "appId": 1624758651,
+          "name": "Couple Joy - Relationship App",
+          "publisher": "HEARTBIT S.R.L.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/4b/02/6e4b023a-0674-7dcb-94ce-3916c5fec242/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 41000,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6012"
+        }
+      ]
+    }
+  }
+}
