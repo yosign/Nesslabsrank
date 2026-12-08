@@ -3,10 +3,21 @@
   "genre": "6013",
   "topRisers": [
     {
+      "appId": 320606217,
+      "previous_rank": 230,
+      "current_rank": 82,
+      "rank_change": 148,
+      "category": "6013",
+      "date": "2026-12-08",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/cd/61/0dcd6128-95a8-3f11-49f6-5e8335aca711/AppIconSleepCycle-0-0-1x_U007epad-0-1-0-0-85-220.png/180x180bb.png",
+      "app_name": "Sleep Cycle - Tracker & Sounds",
+      "publisher": "Sleep Cycle AB"
+    },
+    {
       "appId": 6837199691,
       "previous_rank": 160,
-      "current_rank": 48,
-      "rank_change": 112,
+      "current_rank": 55,
+      "rank_change": 105,
       "category": "6013",
       "date": "2026-12-08",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/1e/0e/0d1e0eb3-9ada-58bd-1edb-0284de06629e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
@@ -14,32 +25,10 @@
       "publisher": "Trilbertech Limited"
     },
     {
-      "appId": 703761434,
-      "previous_rank": 191,
-      "current_rank": 97,
-      "rank_change": 94,
-      "category": "6013",
-      "date": "2026-12-08",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/6e/91/ce6e913c-815e-9f49-a84b-6826ab578400/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
-      "app_name": "Wellhub (Gympass)",
-      "publisher": "GymPass"
-    },
-    {
-      "appId": 6737156524,
-      "previous_rank": 241,
-      "current_rank": 155,
-      "rank_change": 86,
-      "category": "6013",
-      "date": "2026-12-08",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/38/25/6b38258b-2d60-4d5f-e8b7-912052d144da/WorkoutsAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
-      "app_name": "MacroFactor Workouts: Tracker",
-      "publisher": "Stronger By Science Technologies LLC"
-    },
-    {
       "appId": 6471596320,
       "previous_rank": 214,
-      "current_rank": 130,
-      "rank_change": 84,
+      "current_rank": 113,
+      "rank_change": 101,
       "category": "6013",
       "date": "2026-12-08",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/41/61/d74161fd-6f4a-78d1-08e8-1254ac5b0819/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
@@ -49,8 +38,8 @@
     {
       "appId": 571088532,
       "previous_rank": 245,
-      "current_rank": 167,
-      "rank_change": 78,
+      "current_rank": 163,
+      "rank_change": 82,
       "category": "6013",
       "date": "2026-12-08",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/45/78/eb45782a-46a2-96a6-837e-bb2808ddecb5/AppIcon-IL-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
@@ -58,15 +47,26 @@
       "publisher": "Blue Cross and Blue Shield of Illinois"
     },
     {
-      "appId": 6504838951,
-      "previous_rank": 179,
-      "current_rank": 102,
-      "rank_change": 77,
+      "appId": 6737156524,
+      "previous_rank": 241,
+      "current_rank": 160,
+      "rank_change": 81,
       "category": "6013",
       "date": "2026-12-08",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/de/9c/97de9c40-5cb6-633c-eff3-c698ccf56a58/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
-      "app_name": "SuppCo: Supplement Scanner",
-      "publisher": "Supple Stack Inc"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/38/25/6b38258b-2d60-4d5f-e8b7-912052d144da/WorkoutsAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+      "app_name": "MacroFactor Workouts: Tracker",
+      "publisher": "Stronger By Science Technologies LLC"
+    },
+    {
+      "appId": 493145008,
+      "previous_rank": 171,
+      "current_rank": 91,
+      "rank_change": 80,
+      "category": "6013",
+      "date": "2026-12-08",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/7b/14/0a7b1406-b3aa-024d-f7d8-b1523dee2332/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+      "app_name": "Headspace: Sleep & Meditation",
+      "publisher": "Headspace Inc."
     }
   ]
 }
