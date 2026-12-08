@@ -5,8 +5,8 @@
     {
       "appId": 1667391175,
       "previous_rank": 217,
-      "current_rank": 78,
-      "rank_change": 139,
+      "current_rank": 91,
+      "rank_change": 126,
       "category": "6002",
       "date": "2026-12-08",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/d2/6b/51d26b29-a7ea-7d9d-ab5b-bf7791a8dd63/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/180x180bb.png",
@@ -16,8 +16,8 @@
     {
       "appId": 6756433205,
       "previous_rank": 240,
-      "current_rank": 102,
-      "rank_change": 138,
+      "current_rank": 119,
+      "rank_change": 121,
       "category": "6002",
       "date": "2026-12-08",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/b3/a0/f2b3a01a-3928-2bb7-daef-be26aa7ebf7f/Icon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
@@ -25,10 +25,21 @@
       "publisher": "Honorlock"
     },
     {
+      "appId": 1147094379,
+      "previous_rank": 199,
+      "current_rank": 120,
+      "rank_change": 79,
+      "category": "6002",
+      "date": "2026-12-08",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/df/0c/f9df0cfd-38f5-a15a-8a74-708a0d70e7c0/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+      "app_name": "WhatSticker - Sticker Maker",
+      "publisher": "WHATSTICKER APPS SRL"
+    },
+    {
       "appId": 978439794,
       "previous_rank": 228,
-      "current_rank": 140,
-      "rank_change": 88,
+      "current_rank": 157,
+      "rank_change": 71,
       "category": "6002",
       "date": "2026-12-08",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/6a/bc/e46abccf-5f93-f1be-4656-41af1ece3bde/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
@@ -36,37 +47,26 @@
       "publisher": "Frontier Communications"
     },
     {
-      "appId": 1615277532,
-      "previous_rank": 232,
-      "current_rank": 149,
-      "rank_change": 83,
-      "category": "6002",
-      "date": "2026-12-08",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/29/99/e32999f9-5bd8-baff-e01f-e40320947012/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
-      "app_name": "Jadens Printer",
-      "publisher": "JADENS COMPANY LIMITED"
-    },
-    {
-      "appId": 474874963,
-      "previous_rank": 233,
-      "current_rank": 153,
-      "rank_change": 80,
-      "category": "6002",
-      "date": "2026-12-08",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/2b/b3/b02bb3e5-4765-6b74-f201-d9f7cefc7e8d/SHAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
-      "app_name": "SmartHub",
-      "publisher": "National Information Solutions Cooperative"
-    },
-    {
       "appId": 322664011,
       "previous_rank": 248,
-      "current_rank": 169,
-      "rank_change": 79,
+      "current_rank": 177,
+      "rank_change": 71,
       "category": "6002",
       "date": "2026-12-08",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/a8/7b/b0a87bcf-de40-c4c9-88ba-45d186b18528/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png",
       "app_name": "Offender Locator: Find & Watch",
       "publisher": "Offender Locator Inc."
+    },
+    {
+      "appId": 474874963,
+      "previous_rank": 233,
+      "current_rank": 168,
+      "rank_change": 65,
+      "category": "6002",
+      "date": "2026-12-08",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/2b/b3/b02bb3e5-4765-6b74-f201-d9f7cefc7e8d/SHAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+      "app_name": "SmartHub",
+      "publisher": "National Information Solutions Cooperative"
     }
   ]
 }
