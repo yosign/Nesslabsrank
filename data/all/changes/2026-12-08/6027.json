@@ -5,8 +5,8 @@
     {
       "appId": 6801365962,
       "previous_rank": 230,
-      "current_rank": 158,
-      "rank_change": 72,
+      "current_rank": 173,
+      "rank_change": 57,
       "category": "6027",
       "date": "2026-12-08",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/05/33/2f0533b5-25ed-ca9b-058d-96dd165cae1a/AppIcon-0-0-1x_U007ephone-0-1-0-GLES2_U002c0-85-220.png/180x180bb.png",
@@ -16,8 +16,8 @@
     {
       "appId": 6824406689,
       "previous_rank": 237,
-      "current_rank": 179,
-      "rank_change": 58,
+      "current_rank": 182,
+      "rank_change": 55,
       "category": "6027",
       "date": "2026-12-08",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/37/e5/2537e52b-d33f-5131-4a5b-cb43bc9f38cd/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
@@ -25,21 +25,10 @@
       "publisher": "Sixten Ohman"
     },
     {
-      "appId": 6748279924,
-      "previous_rank": 236,
-      "current_rank": 187,
-      "rank_change": 49,
-      "category": "6027",
-      "date": "2026-12-08",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/ae/53/8fae53f0-140e-38e4-52fc-a225be200bfc/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
-      "app_name": "Wixel - AI Design Agent",
-      "publisher": "Wix.com Inc."
-    },
-    {
       "appId": 1337666644,
       "previous_rank": 238,
-      "current_rank": 190,
-      "rank_change": 48,
+      "current_rank": 188,
+      "rank_change": 50,
       "category": "6027",
       "date": "2026-12-08",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/ce/6d/eece6d6c-bbfd-8c92-22aa-3d4dce4cc927/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
@@ -47,26 +36,37 @@
       "publisher": "Bhavesh Gabani"
     },
     {
+      "appId": 6748279924,
+      "previous_rank": 236,
+      "current_rank": 190,
+      "rank_change": 46,
+      "category": "6027",
+      "date": "2026-12-08",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/c9/54/24c954dc-822e-959d-a43a-49c18724a2e3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+      "app_name": "Wixel - AI Design Agent",
+      "publisher": "Wix.com Inc."
+    },
+    {
+      "appId": 6476790495,
+      "previous_rank": 204,
+      "current_rank": 159,
+      "rank_change": 45,
+      "category": "6027",
+      "date": "2026-12-08",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/62/36/13623600-136e-91fe-971f-2d070fb03dff/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+      "app_name": "Ideogram AI - Image Generator",
+      "publisher": "Ideogram"
+    },
+    {
       "appId": 1458660369,
       "previous_rank": 121,
-      "current_rank": 76,
-      "rank_change": 45,
+      "current_rank": 78,
+      "rank_change": 43,
       "category": "6027",
       "date": "2026-12-08",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/51/89/d5518981-e842-4904-2cfe-0b4a20c0aaf1/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/180x180bb.png",
       "app_name": "Adobe Fresco: Draw & Paint App",
       "publisher": "Adobe Inc."
-    },
-    {
-      "appId": 6759527185,
-      "previous_rank": 249,
-      "current_rank": 204,
-      "rank_change": 45,
-      "category": "6027",
-      "date": "2026-12-08",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/0d/95/4c0d952a-564f-72ed-9ae6-3ce18efeccf2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
-      "app_name": "Feng Shui Calendar Widget",
-      "publisher": "Sincerely Studios, Inc."
     }
   ]
 }
