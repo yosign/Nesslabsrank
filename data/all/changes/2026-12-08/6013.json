@@ -5,8 +5,8 @@
     {
       "appId": 320606217,
       "previous_rank": 230,
-      "current_rank": 82,
-      "rank_change": 148,
+      "current_rank": 54,
+      "rank_change": 176,
       "category": "6013",
       "date": "2026-12-08",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/cd/61/0dcd6128-95a8-3f11-49f6-5e8335aca711/AppIconSleepCycle-0-0-1x_U007epad-0-1-0-0-85-220.png/180x180bb.png",
@@ -16,8 +16,8 @@
     {
       "appId": 6837199691,
       "previous_rank": 160,
-      "current_rank": 55,
-      "rank_change": 105,
+      "current_rank": 34,
+      "rank_change": 126,
       "category": "6013",
       "date": "2026-12-08",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/1e/0e/0d1e0eb3-9ada-58bd-1edb-0284de06629e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
@@ -27,8 +27,8 @@
     {
       "appId": 6471596320,
       "previous_rank": 214,
-      "current_rank": 113,
-      "rank_change": 101,
+      "current_rank": 120,
+      "rank_change": 94,
       "category": "6013",
       "date": "2026-12-08",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/41/61/d74161fd-6f4a-78d1-08e8-1254ac5b0819/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
@@ -36,21 +36,10 @@
       "publisher": "Limber Health, Inc."
     },
     {
-      "appId": 571088532,
-      "previous_rank": 245,
-      "current_rank": 163,
-      "rank_change": 82,
-      "category": "6013",
-      "date": "2026-12-08",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/45/78/eb45782a-46a2-96a6-837e-bb2808ddecb5/AppIcon-IL-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
-      "app_name": "BCBSIL",
-      "publisher": "Blue Cross and Blue Shield of Illinois"
-    },
-    {
       "appId": 6737156524,
       "previous_rank": 241,
-      "current_rank": 160,
-      "rank_change": 81,
+      "current_rank": 151,
+      "rank_change": 90,
       "category": "6013",
       "date": "2026-12-08",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/38/25/6b38258b-2d60-4d5f-e8b7-912052d144da/WorkoutsAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
@@ -60,13 +49,24 @@
     {
       "appId": 493145008,
       "previous_rank": 171,
-      "current_rank": 91,
-      "rank_change": 80,
+      "current_rank": 88,
+      "rank_change": 83,
       "category": "6013",
       "date": "2026-12-08",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/7b/14/0a7b1406-b3aa-024d-f7d8-b1523dee2332/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
       "app_name": "Headspace: Sleep & Meditation",
       "publisher": "Headspace Inc."
+    },
+    {
+      "appId": 6504838951,
+      "previous_rank": 179,
+      "current_rank": 104,
+      "rank_change": 75,
+      "category": "6013",
+      "date": "2026-12-08",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/de/9c/97de9c40-5cb6-633c-eff3-c698ccf56a58/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+      "app_name": "SuppCo: Supplement Scanner",
+      "publisher": "Supple Stack Inc"
     }
   ]
 }
