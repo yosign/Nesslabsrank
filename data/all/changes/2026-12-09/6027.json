@@ -5,8 +5,8 @@
     {
       "appId": 6756993424,
       "previous_rank": 198,
-      "current_rank": 102,
-      "rank_change": 96,
+      "current_rank": 45,
+      "rank_change": 153,
       "category": "6027",
       "date": "2026-12-09",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/40/21/c4402121-ee93-07e7-1a56-a9fa1489cdc2/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/180x180bb.png",
@@ -14,10 +14,21 @@
       "publisher": "Tam Tran"
     },
     {
+      "appId": 6801474723,
+      "previous_rank": 237,
+      "current_rank": 153,
+      "rank_change": 84,
+      "category": "6027",
+      "date": "2026-12-09",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/9f/0f/349f0f31-a0fe-c447-c707-4a304dce7b26/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/180x180bb.png",
+      "app_name": "Origami World: Learn & Play",
+      "publisher": "NELI CREATIVE"
+    },
+    {
       "appId": 6502443433,
       "previous_rank": 174,
-      "current_rank": 93,
-      "rank_change": 81,
+      "current_rank": 96,
+      "rank_change": 78,
       "category": "6027",
       "date": "2026-12-09",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/a3/e3/f1a3e355-9707-8414-e619-d68e97ff1a8e/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/180x180bb.png",
@@ -25,48 +36,37 @@
       "publisher": "KLYPP OTERHOLM"
     },
     {
-      "appId": 6444421373,
-      "previous_rank": 239,
-      "current_rank": 175,
-      "rank_change": 64,
+      "appId": 6742477423,
+      "previous_rank": 226,
+      "current_rank": 160,
+      "rank_change": 66,
       "category": "6027",
       "date": "2026-12-09",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/9f/37/7c9f3788-fff2-bdef-72c8-8e2b02d8e44b/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
-      "app_name": "Floor Plan & AI Home - CamPlan",
-      "publisher": "CamPlan AI Ltd"
-    },
-    {
-      "appId": 1337666644,
-      "previous_rank": 213,
-      "current_rank": 169,
-      "rank_change": 44,
-      "category": "6027",
-      "date": "2026-12-09",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/ce/6d/eece6d6c-bbfd-8c92-22aa-3d4dce4cc927/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
-      "app_name": "Flyer Maker + Poster Maker",
-      "publisher": "Bhavesh Gabani"
-    },
-    {
-      "appId": 6748279924,
-      "previous_rank": 216,
-      "current_rank": 176,
-      "rank_change": 40,
-      "category": "6027",
-      "date": "2026-12-09",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/c9/54/24c954dc-822e-959d-a43a-49c18724a2e3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
-      "app_name": "Wixel - AI Design Agent",
-      "publisher": "Wix.com Inc."
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/23/dc/5c23dcbe-a419-b0fb-1e8f-4c499278b4d3/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+      "app_name": "iland - 4K Wallpapers",
+      "publisher": "Pal Patel"
     },
     {
       "appId": 6760999798,
       "previous_rank": 244,
-      "current_rank": 209,
-      "rank_change": 35,
+      "current_rank": 182,
+      "rank_change": 62,
       "category": "6027",
       "date": "2026-12-09",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/70/a3/5570a3ba-f5d8-0d5e-a4f3-681b05f312ec/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
       "app_name": "AI Tattoo Design: ArtReel",
       "publisher": "COOL SUMMER LIMITED"
+    },
+    {
+      "appId": 6444421373,
+      "previous_rank": 239,
+      "current_rank": 188,
+      "rank_change": 51,
+      "category": "6027",
+      "date": "2026-12-09",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/9f/37/7c9f3788-fff2-bdef-72c8-8e2b02d8e44b/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+      "app_name": "Floor Plan & AI Home - CamPlan",
+      "publisher": "CamPlan AI Ltd"
     }
   ]
 }
