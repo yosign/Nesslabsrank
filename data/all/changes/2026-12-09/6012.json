@@ -5,8 +5,8 @@
     {
       "appId": 734547946,
       "previous_rank": 200,
-      "current_rank": 126,
-      "rank_change": 74,
+      "current_rank": 130,
+      "rank_change": 70,
       "category": "6012",
       "date": "2026-12-09",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/5c/82/445c8253-0114-4290-1727-d4fb169c1421/VIVAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
@@ -16,8 +16,8 @@
     {
       "appId": 1515949178,
       "previous_rank": 174,
-      "current_rank": 113,
-      "rank_change": 61,
+      "current_rank": 119,
+      "rank_change": 55,
       "category": "6012",
       "date": "2026-12-09",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/23/4b/30234b81-6aef-fb27-1f6c-63ea34c13ae6/AppIcon.nafta.prod-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
@@ -25,32 +25,10 @@
       "publisher": "FCA US LLC"
     },
     {
-      "appId": 6499230536,
-      "previous_rank": 141,
-      "current_rank": 91,
-      "rank_change": 50,
-      "category": "6012",
-      "date": "2026-12-09",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/61/bf/6261bfd7-66d8-39f7-0e91-746bc73591dc/prodAppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/180x180bb.png",
-      "app_name": "Oasis Lights",
-      "publisher": "Mixtiles Ltd"
-    },
-    {
-      "appId": 6739101147,
-      "previous_rank": 191,
-      "current_rank": 144,
-      "rank_change": 47,
-      "category": "6012",
-      "date": "2026-12-09",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/d4/38/93d4386f-584a-32e8-f089-f55d9d977572/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/180x180bb.png",
-      "app_name": "Whale Framely",
-      "publisher": "Whale TV Europe B.V."
-    },
-    {
       "appId": 6775974979,
       "previous_rank": 142,
-      "current_rank": 98,
-      "rank_change": 44,
+      "current_rank": 94,
+      "rank_change": 48,
       "category": "6012",
       "date": "2026-12-09",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/1e/4d/171e4d44-d74f-be9f-be36-e1a7b01201e7/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
@@ -58,15 +36,37 @@
       "publisher": "Orbit Intelligence, Inc."
     },
     {
+      "appId": 423084029,
+      "previous_rank": 234,
+      "current_rank": 188,
+      "rank_change": 46,
+      "category": "6012",
+      "date": "2026-12-09",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/80/20/62802016-bc1a-c053-2032-b16805d631d6/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/180x180bb.png",
+      "app_name": "Meituan-Eat Better,Live Better",
+      "publisher": "美团"
+    },
+    {
       "appId": 6737612921,
       "previous_rank": 201,
-      "current_rank": 161,
-      "rank_change": 40,
+      "current_rank": 156,
+      "rank_change": 45,
       "category": "6012",
       "date": "2026-12-09",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/f1/f7/74f1f714-e440-472b-3a79-06eb41644a5e/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.jpeg/180x180bb.png",
       "app_name": "Wellance – AI Health & Balance",
       "publisher": "Peppervale"
+    },
+    {
+      "appId": 6499230536,
+      "previous_rank": 141,
+      "current_rank": 97,
+      "rank_change": 44,
+      "category": "6012",
+      "date": "2026-12-09",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/61/bf/6261bfd7-66d8-39f7-0e91-746bc73591dc/prodAppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/180x180bb.png",
+      "app_name": "Oasis Lights",
+      "publisher": "Mixtiles Ltd"
     }
   ]
 }
