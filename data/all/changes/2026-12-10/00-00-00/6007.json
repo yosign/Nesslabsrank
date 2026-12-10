@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-10",
+  "changes": {
+    "6007": {
+      "added": [
+        {
+          "appId": 1216875274,
+          "name": "Zscaler Client Connector",
+          "publisher": "Zscaler Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/06/8b/af068ba5-9b73-8261-66d4-5aa0b3cc522d/AppIcon-Redesign-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 2.5,
+          "ratingCount": 146,
+          "price": "0.00",
+          "rank": 107,
+          "category": "6007"
+        },
+        {
+          "appId": 1610508128,
+          "name": "Authenticator App+",
+          "publisher": "Rocket Apps GmbH",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/e0/c8/46e0c8fa-e144-03b5-7cf0-576d3c5be965/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 12000,
+          "price": "0.00",
+          "rank": 167,
+          "category": "6007"
+        },
+        {
+          "appId": 6739763723,
+          "name": "Informa Connect Tech Events",
+          "publisher": "Informa Market Events",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/de/f8/89def8de-3f8a-53ff-4278-86c11c726c25/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 244,
+          "price": "0.00",
+          "rank": 175,
+          "category": "6007"
+        },
+        {
+          "appId": 6748646638,
+          "name": "LanStudio ***",
+          "publisher": "LanStudio",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/85/51/8c8551fb-0fea-d1e8-d946-c742f4c97315/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 260,
+          "price": "0.00",
+          "rank": 226,
+          "category": "6007"
+        },
+        {
+          "appId": 6800009917,
+          "name": "Ellipsus",
+          "publisher": "Ellipsus",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/65/e9/6165e903-a137-0418-812b-7cc801d540d3/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 234,
+          "price": "0.00",
+          "rank": 228,
+          "category": "6007"
+        },
+        {
+          "appId": 6818549163,
+          "name": "飞书 AI | Transcribe Voice Notes",
+          "publisher": "Nikolaos Christodulus",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/82/3a/a6823af6-da4d-be0c-0334-131772f91d6f/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 6,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6007"
+        },
+        {
+          "appId": 491945275,
+          "name": "iPersia Calendar تقویم ارز",
+          "publisher": "Exeersoft Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/17/e0/ad17e04e-a212-1b6d-d63d-a851b988b96a/AppIcon-0-0-1x_U007emarketing-0-11-85-220.jpeg/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 239000,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6007"
+        },
+        {
+          "appId": 6748603301,
+          "name": "Chillio: Life Planner",
+          "publisher": "COREMOVE LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/38/45/0b384589-7377-c39e-59e4-a6025cb609bb/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 5717,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6007"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 506003812,
+          "name": "Paper: Sketch, Draw & Create",
+          "publisher": "Evernote Corporation",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/e5/94/a2e5943e-fb47-cc60-7f51-d333e528405e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 73500,
+          "price": "0.00",
+          "rank": 220,
+          "category": "6007"
+        },
+        {
+          "appId": 6791808503,
+          "name": "Documented: Custody Logs",
+          "publisher": "Rise Advertising LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/2d/e4/ff2de400-b16b-6688-f880-2e08c865fbc3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 367,
+          "price": "0.00",
+          "rank": 223,
+          "category": "6007"
+        },
+        {
+          "appId": 1314654833,
+          "name": "SignUpGenius",
+          "publisher": "SignUpGenius, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/82/55/cb825519-8803-78ef-fbaa-c1e2dbe1be88/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png",
+          "rating": 1.3,
+          "ratingCount": 163,
+          "price": "0.00",
+          "rank": 240,
+          "category": "6007"
+        },
+        {
+          "appId": 6795790129,
+          "name": "Pickle: Your personal AI agent",
+          "publisher": "Pickle Company",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/e0/f5/24e0f552-f763-742b-d840-9d37c1b77564/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 222,
+          "price": "0.00",
+          "rank": 242,
+          "category": "6007"
+        },
+        {
+          "appId": 6746785083,
+          "name": "Playbacks: AI Note Taker",
+          "publisher": "Playbacks",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/d4/37/1dd43700-cd4a-ca21-9ade-6c53e0c0cca2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 1423,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6007"
+        },
+        {
+          "appId": 407108860,
+          "name": "Cozi Family Organizer",
+          "publisher": "Cozi",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/ad/fa/4aadfa07-5421-5b3b-7acd-4683efe9177a/AppIcon-iPhone-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 405000,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6007"
+        },
+        {
+          "appId": 6756182989,
+          "name": "Countdown Widget: Days Until",
+          "publisher": "APPLAYERS LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/13/5a/f4135a77-dcb3-ad80-98b7-306e1cf6ec7d/Icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 696,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6007"
+        },
+        {
+          "appId": 6791960263,
+          "name": "Job Search by GlobalWorkAI",
+          "publisher": "Expert Remote Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/f2/9d/25f29df4-25f2-246d-4aef-ab96dd6a6d2c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/180x180bb.png",
+          "rating": 3.8,
+          "ratingCount": 308,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6007"
+        }
+      ]
+    }
+  }
+}
