@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-10",
+  "changes": {
+    "6007": {
+      "added": [
+        {
+          "appId": 1216875274,
+          "name": "Zscaler Client Connector",
+          "publisher": "Zscaler Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/06/8b/af068ba5-9b73-8261-66d4-5aa0b3cc522d/AppIcon-Redesign-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 2.5,
+          "ratingCount": 146,
+          "price": "0.00",
+          "rank": 114,
+          "category": "6007"
+        },
+        {
+          "appId": 6827105501,
+          "name": "Strata Archeology",
+          "publisher": "DARIO DENIS KRSTICEVIC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/98/ad/cb98ad60-a819-4fbe-aefb-5689718ddfac/StrataGlyph-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 123,
+          "category": "6007"
+        },
+        {
+          "appId": 6800009917,
+          "name": "Ellipsus",
+          "publisher": "Ellipsus",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/65/e9/6165e903-a137-0418-812b-7cc801d540d3/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 234,
+          "price": "0.00",
+          "rank": 136,
+          "category": "6007"
+        },
+        {
+          "appId": 1610508128,
+          "name": "Authenticator App+",
+          "publisher": "Rocket Apps GmbH",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/e0/c8/46e0c8fa-e144-03b5-7cf0-576d3c5be965/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 12000,
+          "price": "0.00",
+          "rank": 203,
+          "category": "6007"
+        },
+        {
+          "appId": 1477619146,
+          "name": "Bark - Parental Controls",
+          "publisher": "Bark Technologies, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/1d/c3/6e1dc3df-d397-22c4-d63e-52d35a465b68/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 36500,
+          "price": "0.00",
+          "rank": 220,
+          "category": "6007"
+        },
+        {
+          "appId": 6818549163,
+          "name": "飞书 AI | Transcribe Voice Notes",
+          "publisher": "Nikolaos Christodulus",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/82/3a/a6823af6-da4d-be0c-0334-131772f91d6f/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 6,
+          "price": "0.00",
+          "rank": 231,
+          "category": "6007"
+        },
+        {
+          "appId": 6739763723,
+          "name": "Informa Connect Tech Events",
+          "publisher": "Informa Market Events",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/de/f8/89def8de-3f8a-53ff-4278-86c11c726c25/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 244,
+          "price": "0.00",
+          "rank": 235,
+          "category": "6007"
+        },
+        {
+          "appId": 6770693850,
+          "name": "Buna: AI Voice Typing Keyboard",
+          "publisher": "Abenezer Nuro",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/fe/63/22fe63f0-0fe9-9d39-f131-1d9d2d8d47da/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 52,
+          "price": "0.00",
+          "rank": 237,
+          "category": "6007"
+        },
+        {
+          "appId": 6822243279,
+          "name": "Hostinger Mail",
+          "publisher": "Hostinger",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/b0/d2/efb0d225-6083-c619-a2b8-26e3549f6959/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 242,
+          "category": "6007"
+        },
+        {
+          "appId": 922793622,
+          "name": "Email - Edison Mail",
+          "publisher": "Edison Software Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/68/bb/b468bb2b-3408-373e-bc49-12e4f64d7d2c/app-icon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 79200,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6007"
+        },
+        {
+          "appId": 759202892,
+          "name": "Zillow Rental Manager",
+          "publisher": "Zillow.com",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/78/93/1778939d-7307-b0da-24da-376f92eea355/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 11900,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6007"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6621272550,
+          "name": "Alice: AI assistant",
+          "publisher": "Direct Cursus Computer Systems Trading",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/72/00/a37200d9-bb95-2dc7-7990-2677d01a8f69/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 3584,
+          "price": "0.00",
+          "rank": 162,
+          "category": "6007"
+        },
+        {
+          "appId": 6480253221,
+          "name": "Authenticator ® App",
+          "publisher": "MatechMobile Software JSC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/6f/72/e36f721f-2cd5-4b42-db6d-f85c12aca4ff/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 3488,
+          "price": "0.00",
+          "rank": 165,
+          "category": "6007"
+        },
+        {
+          "appId": 1609286976,
+          "name": "Empower, by ISN",
+          "publisher": "ISNetworld",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/77/c0/4177c026-0a4a-8650-29e1-d0d14b8d719f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 31800,
+          "price": "0.00",
+          "rank": 190,
+          "category": "6007"
+        },
+        {
+          "appId": 6775716318,
+          "name": "WipeUp: Phone Storage Cleaner",
+          "publisher": "Pal Patel",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/8c/ee/de8ceefd-6278-380a-4052-2cdc2fc5d1e0/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 145,
+          "price": "0.00",
+          "rank": 192,
+          "category": "6007"
+        },
+        {
+          "appId": 1104165041,
+          "name": "Supershift - Shift Calendar",
+          "publisher": "Supershift GmbH",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/04/65/5e046579-8e56-06eb-41f8-e8ca53ac4fed/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 6063,
+          "price": "0.00",
+          "rank": 193,
+          "category": "6007"
+        },
+        {
+          "appId": 6779576561,
+          "name": "*** Proxy: Fast & Secure ***",
+          "publisher": "Hong Kong Real Joy Technology Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/95/fc/4d95fc6f-5541-15c5-8ec2-f52cab2cdc5a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 901,
+          "price": "0.00",
+          "rank": 206,
+          "category": "6007"
+        },
+        {
+          "appId": 6473046576,
+          "name": "*** FREE Fast Unlimited Proxy",
+          "publisher": "VPN Free Unlimited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/ff/81/d2ff81fa-1f8d-06b9-be4e-016bd2bfc393/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 6383,
+          "price": "0.00",
+          "rank": 210,
+          "category": "6007"
+        },
+        {
+          "appId": 6448588504,
+          "name": "Red***: ***, eSIM & Security",
+          "publisher": "RedVPN",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/42/05/07420588-cf25-8264-e736-2ca81c7a3766/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 560,
+          "price": "0.00",
+          "rank": 216,
+          "category": "6007"
+        },
+        {
+          "appId": 553266487,
+          "name": "Yandex Disk secure storage",
+          "publisher": "Direct Cursus Computer Systems Trading",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/ba/be/f5babe8e-d8eb-0ba5-6033-637f1176be81/AppIconDisk-0-0-1x_U007epad-0-1-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 6508,
+          "price": "0.00",
+          "rank": 233,
+          "category": "6007"
+        },
+        {
+          "appId": 1615422104,
+          "name": "Wire*** - Fast *** & Proxy",
+          "publisher": "WEILAI NETWORK TECHNOLOGY CO., LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/56/21/9156211c-80fe-09d3-b722-efee98d1eb20/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 111000,
+          "price": "0.00",
+          "rank": 234,
+          "category": "6007"
+        },
+        {
+          "appId": 6760273542,
+          "name": "Fire *** - Fast *** Proxy",
+          "publisher": "Da Bomb, LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/39/72/b4397275-869e-c8c9-eca7-f674dba110f2/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 124,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6007"
+        },
+        {
+          "appId": 6746785083,
+          "name": "Playbacks: AI Note Taker",
+          "publisher": "Playbacks",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/d4/37/1dd43700-cd4a-ca21-9ade-6c53e0c0cca2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 1423,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6007"
+        },
+        {
+          "appId": 407108860,
+          "name": "Cozi Family Organizer",
+          "publisher": "Cozi",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/ad/fa/4aadfa07-5421-5b3b-7acd-4683efe9177a/AppIcon-iPhone-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 405000,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6007"
+        },
+        {
+          "appId": 6756182989,
+          "name": "Countdown Widget: Days Until",
+          "publisher": "APPLAYERS LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/13/5a/f4135a77-dcb3-ad80-98b7-306e1cf6ec7d/Icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 696,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6007"
+        },
+        {
+          "appId": 6791960263,
+          "name": "Job Search by GlobalWorkAI",
+          "publisher": "Expert Remote Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/f2/9d/25f29df4-25f2-246d-4aef-ab96dd6a6d2c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/180x180bb.png",
+          "rating": 3.8,
+          "ratingCount": 308,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6007"
+        }
+      ]
+    }
+  }
+}
