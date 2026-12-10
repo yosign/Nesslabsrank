@@ -3,32 +3,10 @@
   "genre": "6012",
   "topRisers": [
     {
-      "appId": 734547946,
-      "previous_rank": 156,
-      "current_rank": 100,
-      "rank_change": 56,
-      "category": "6012",
-      "date": "2026-12-10",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/5c/82/445c8253-0114-4290-1727-d4fb169c1421/VIVAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
-      "app_name": "Vivint",
-      "publisher": "Vivint"
-    },
-    {
-      "appId": 6499230536,
-      "previous_rank": 137,
-      "current_rank": 85,
-      "rank_change": 52,
-      "category": "6012",
-      "date": "2026-12-10",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/61/bf/6261bfd7-66d8-39f7-0e91-746bc73591dc/prodAppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/180x180bb.png",
-      "app_name": "Oasis Lights",
-      "publisher": "Mixtiles Ltd"
-    },
-    {
       "appId": 6755456312,
       "previous_rank": 250,
-      "current_rank": 198,
-      "rank_change": 52,
+      "current_rank": 191,
+      "rank_change": 59,
       "category": "6012",
       "date": "2026-12-10",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/39/10/f539103d-5b1d-09a8-6aeb-e5b5d32f95dc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
@@ -36,21 +14,32 @@
       "publisher": "AI Lover Inc."
     },
     {
-      "appId": 6502682594,
-      "previous_rank": 187,
-      "current_rank": 143,
-      "rank_change": 44,
+      "appId": 6499230536,
+      "previous_rank": 137,
+      "current_rank": 89,
+      "rank_change": 48,
       "category": "6012",
       "date": "2026-12-10",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/47/1a/31471a8d-4f29-8de4-7e56-19d07160175c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
-      "app_name": "BrizLabs",
-      "publisher": "Shenzhen LinkTop Iot Co.,Ltd"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/61/bf/6261bfd7-66d8-39f7-0e91-746bc73591dc/prodAppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/180x180bb.png",
+      "app_name": "Oasis Lights",
+      "publisher": "Mixtiles Ltd"
+    },
+    {
+      "appId": 734547946,
+      "previous_rank": 156,
+      "current_rank": 109,
+      "rank_change": 47,
+      "category": "6012",
+      "date": "2026-12-10",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/5c/82/445c8253-0114-4290-1727-d4fb169c1421/VIVAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+      "app_name": "Vivint",
+      "publisher": "Vivint"
     },
     {
       "appId": 6773065691,
       "previous_rank": 215,
-      "current_rank": 173,
-      "rank_change": 42,
+      "current_rank": 169,
+      "rank_change": 46,
       "category": "6012",
       "date": "2026-12-10",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/e1/14/92e11417-811f-5ac6-6648-f3fe907b2b23/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/180x180bb.png",
@@ -58,15 +47,26 @@
       "publisher": "BETTER BOUND LLC"
     },
     {
-      "appId": 350189835,
-      "previous_rank": 223,
-      "current_rank": 181,
-      "rank_change": 42,
+      "appId": 1595390736,
+      "previous_rank": 224,
+      "current_rank": 179,
+      "rank_change": 45,
       "category": "6012",
       "date": "2026-12-10",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/d0/34/17d03451-f64a-fafa-4132-383798fdd4ba/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/180x180bb.png",
-      "app_name": "Weedmaps: Buy Local Weed",
-      "publisher": "WeedMaps"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/46/71/004671e1-997d-60aa-1fe1-a22d5ccca49d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+      "app_name": "Instinct: Casual Dating App",
+      "publisher": "Instinct Dating Company"
+    },
+    {
+      "appId": 6755449231,
+      "previous_rank": 207,
+      "current_rank": 164,
+      "rank_change": 43,
+      "category": "6012",
+      "date": "2026-12-10",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/22/33/de2233f3-e198-ab27-cc4a-210cd1466a15/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+      "app_name": "Lekondo",
+      "publisher": "Lekondo"
     }
   ]
 }
