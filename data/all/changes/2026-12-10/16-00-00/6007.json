@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-10",
+  "changes": {
+    "6007": {
+      "added": [
+        {
+          "appId": 1216875274,
+          "name": "Zscaler Client Connector",
+          "publisher": "Zscaler Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/06/8b/af068ba5-9b73-8261-66d4-5aa0b3cc522d/AppIcon-Redesign-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 2.5,
+          "ratingCount": 146,
+          "price": "0.00",
+          "rank": 116,
+          "category": "6007"
+        },
+        {
+          "appId": 6800009917,
+          "name": "Ellipsus",
+          "publisher": "Ellipsus",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/65/e9/6165e903-a137-0418-812b-7cc801d540d3/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 234,
+          "price": "0.00",
+          "rank": 133,
+          "category": "6007"
+        },
+        {
+          "appId": 6818549163,
+          "name": "飞书 AI | Transcribe Voice Notes",
+          "publisher": "Nikolaos Christodulus",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/82/3a/a6823af6-da4d-be0c-0334-131772f91d6f/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 6,
+          "price": "0.00",
+          "rank": 172,
+          "category": "6007"
+        },
+        {
+          "appId": 6822243279,
+          "name": "Hostinger Mail",
+          "publisher": "Hostinger",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/b0/d2/efb0d225-6083-c619-a2b8-26e3549f6959/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 213,
+          "category": "6007"
+        },
+        {
+          "appId": 6748646638,
+          "name": "LanStudio ***",
+          "publisher": "LanStudio",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/85/51/8c8551fb-0fea-d1e8-d946-c742f4c97315/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 260,
+          "price": "0.00",
+          "rank": 216,
+          "category": "6007"
+        },
+        {
+          "appId": 1466214871,
+          "name": "My MTN Ghana",
+          "publisher": "Scancom Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/1f/ab/ed1fab62-c870-e468-d55c-9d225998cbe7/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 32400.000000000004,
+          "price": "0.00",
+          "rank": 227,
+          "category": "6007"
+        },
+        {
+          "appId": 897003024,
+          "name": "Mail Master by NetEase",
+          "publisher": "NetEase (Hangzhou) Network Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/55/4b/fd554b87-8c94-a9c9-54dc-64cdb8c8ede5/AppIconStore-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 2326,
+          "price": "0.00",
+          "rank": 228,
+          "category": "6007"
+        },
+        {
+          "appId": 1659600798,
+          "name": "SurfProtector ***",
+          "publisher": "DEVELOPERS FAMILY LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/c3/93/63c39313-860e-f8cb-ed8d-8edc40fe1bcb/AppIcon-0-0-1x_U007epad-0-7-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 352,
+          "price": "0.00",
+          "rank": 236,
+          "category": "6007"
+        },
+        {
+          "appId": 1610508128,
+          "name": "Authenticator App+",
+          "publisher": "Rocket Apps GmbH",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/e0/c8/46e0c8fa-e144-03b5-7cf0-576d3c5be965/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 12000,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6007"
+        },
+        {
+          "appId": 6447014685,
+          "name": "Finalist: Daily Planner",
+          "publisher": "Diversion Marketing Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/45/62/50456225-00ca-287d-9b1e-8b0fe2e58c31/Finalist41-0-0-85-220-0-0-6-0-2x-sRGB.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 566,
+          "price": "0.00",
+          "rank": 240,
+          "category": "6007"
+        },
+        {
+          "appId": 1477619146,
+          "name": "Bark - Parental Controls",
+          "publisher": "Bark Technologies, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/1d/c3/6e1dc3df-d397-22c4-d63e-52d35a465b68/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 36500,
+          "price": "0.00",
+          "rank": 241,
+          "category": "6007"
+        },
+        {
+          "appId": 922793622,
+          "name": "Email - Edison Mail",
+          "publisher": "Edison Software Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/68/bb/b468bb2b-3408-373e-bc49-12e4f64d7d2c/app-icon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 79200,
+          "price": "0.00",
+          "rank": 242,
+          "category": "6007"
+        },
+        {
+          "appId": 6770693850,
+          "name": "Buna: AI Voice Typing Keyboard",
+          "publisher": "Abenezer Nuro",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/fe/63/22fe63f0-0fe9-9d39-f131-1d9d2d8d47da/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 52,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6007"
+        },
+        {
+          "appId": 1595774070,
+          "name": "Digilink-Protect your privacy",
+          "publisher": "RIPWALL, LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/1b/77/b11b7754-89ed-6ebe-bc99-18c4b1ee3ca7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 12300,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6007"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6779576561,
+          "name": "*** Proxy: Fast & Secure ***",
+          "publisher": "Hong Kong Real Joy Technology Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/95/fc/4d95fc6f-5541-15c5-8ec2-f52cab2cdc5a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 901,
+          "price": "0.00",
+          "rank": 206,
+          "category": "6007"
+        },
+        {
+          "appId": 6447513549,
+          "name": "Chain Driver",
+          "publisher": "Chaine, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/18/60/9b1860c6-2518-1278-be17-afaca3dec7f1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 3859,
+          "price": "0.00",
+          "rank": 214,
+          "category": "6007"
+        },
+        {
+          "appId": 6448588504,
+          "name": "Red***: ***, eSIM & Security",
+          "publisher": "RedVPN",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/42/05/07420588-cf25-8264-e736-2ca81c7a3766/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 560,
+          "price": "0.00",
+          "rank": 216,
+          "category": "6007"
+        },
+        {
+          "appId": 506003812,
+          "name": "Paper: Sketch, Draw & Create",
+          "publisher": "Evernote Corporation",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/e5/94/a2e5943e-fb47-cc60-7f51-d333e528405e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 73500,
+          "price": "0.00",
+          "rank": 220,
+          "category": "6007"
+        },
+        {
+          "appId": 1615422104,
+          "name": "Wire*** - Fast *** & Proxy",
+          "publisher": "WEILAI NETWORK TECHNOLOGY CO., LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/56/21/9156211c-80fe-09d3-b722-efee98d1eb20/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 111000,
+          "price": "0.00",
+          "rank": 234,
+          "category": "6007"
+        },
+        {
+          "appId": 489262811,
+          "name": "SignNow: e-Signature app",
+          "publisher": "airSlate, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/f3/7f/5cf37fcd-5788-69cb-12c2-038b46249075/AppIcon-0-0-1x_U007emarketing-0-11-0-0-GLES2_U002c0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 18400,
+          "price": "0.00",
+          "rank": 235,
+          "category": "6007"
+        },
+        {
+          "appId": 6760273542,
+          "name": "Fire *** - Fast *** Proxy",
+          "publisher": "Da Bomb, LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/39/72/b4397275-869e-c8c9-eca7-f674dba110f2/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 124,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6007"
+        },
+        {
+          "appId": 1314654833,
+          "name": "SignUpGenius",
+          "publisher": "SignUpGenius, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/82/55/cb825519-8803-78ef-fbaa-c1e2dbe1be88/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png",
+          "rating": 1.3,
+          "ratingCount": 163,
+          "price": "0.00",
+          "rank": 240,
+          "category": "6007"
+        },
+        {
+          "appId": 6471020127,
+          "name": "Kidtime Coparenting Calendar",
+          "publisher": "VMGM Software LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/68/6b/c2686b0c-2057-1b06-b1a8-73a490e5afd8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 632,
+          "price": "0.00",
+          "rank": 241,
+          "category": "6007"
+        },
+        {
+          "appId": 6746785083,
+          "name": "Playbacks: AI Note Taker",
+          "publisher": "Playbacks",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/d4/37/1dd43700-cd4a-ca21-9ade-6c53e0c0cca2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 1423,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6007"
+        },
+        {
+          "appId": 407108860,
+          "name": "Cozi Family Organizer",
+          "publisher": "Cozi",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/ad/fa/4aadfa07-5421-5b3b-7acd-4683efe9177a/AppIcon-iPhone-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 405000,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6007"
+        },
+        {
+          "appId": 6756182989,
+          "name": "Countdown Widget: Days Until",
+          "publisher": "APPLAYERS LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/13/5a/f4135a77-dcb3-ad80-98b7-306e1cf6ec7d/Icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 696,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6007"
+        },
+        {
+          "appId": 6791960263,
+          "name": "Job Search by GlobalWorkAI",
+          "publisher": "Expert Remote Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/f2/9d/25f29df4-25f2-246d-4aef-ab96dd6a6d2c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/180x180bb.png",
+          "rating": 3.8,
+          "ratingCount": 308,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6007"
+        },
+        {
+          "appId": 1506329289,
+          "name": "Clio for Clients",
+          "publisher": "Themis Solutions Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/e6/f2/31e6f231-f376-4e69-e0e9-73af42da84fd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 13600.000000000002,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6007"
+        }
+      ]
+    }
+  }
+}
