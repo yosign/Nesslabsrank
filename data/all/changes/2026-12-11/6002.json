@@ -5,8 +5,8 @@
     {
       "appId": 322664011,
       "previous_rank": 222,
-      "current_rank": 88,
-      "rank_change": 134,
+      "current_rank": 92,
+      "rank_change": 130,
       "category": "6002",
       "date": "2026-12-11",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/a8/7b/b0a87bcf-de40-c4c9-88ba-45d186b18528/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png",
@@ -16,8 +16,8 @@
     {
       "appId": 6771698060,
       "previous_rank": 221,
-      "current_rank": 148,
-      "rank_change": 73,
+      "current_rank": 159,
+      "rank_change": 62,
       "category": "6002",
       "date": "2026-12-11",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/a8/6a/99a86a65-1009-9f5b-ee8c-5bf65cc00a49/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
@@ -25,10 +25,21 @@
       "publisher": "TinyWork Apps"
     },
     {
+      "appId": 6794257189,
+      "previous_rank": 209,
+      "current_rank": 150,
+      "rank_change": 59,
+      "category": "6002",
+      "date": "2026-12-11",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/56/04/715604f4-27c2-902c-f27b-931fc13719b4/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/180x180bb.png",
+      "app_name": "Clash - Rule Based Proxy",
+      "publisher": "Open Sourced"
+    },
+    {
       "appId": 1670649189,
       "previous_rank": 243,
-      "current_rank": 179,
-      "rank_change": 64,
+      "current_rank": 186,
+      "rank_change": 57,
       "category": "6002",
       "date": "2026-12-11",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/62/ae/9662aede-7e77-927b-bbe7-8f3a48a91862/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
@@ -36,37 +47,26 @@
       "publisher": "Zap Software Studio BV"
     },
     {
+      "appId": 1441195209,
+      "previous_rank": 121,
+      "current_rank": 66,
+      "rank_change": 55,
+      "category": "6002",
+      "date": "2026-12-11",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/18/dd/92/18dd9277-aed3-f744-453f-0a9cb9c66f0e/AppIcon-1x_U007emarketing-0-7-0-85-220.png/180x180bb.png",
+      "app_name": "WireGuard",
+      "publisher": "WireGuard Development Team"
+    },
+    {
       "appId": 6807298469,
       "previous_rank": 165,
-      "current_rank": 103,
-      "rank_change": 62,
+      "current_rank": 110,
+      "rank_change": 55,
       "category": "6002",
       "date": "2026-12-11",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/20/45/ce20458b-e9d8-6cf1-08d5-92f3aaa4bcc4/AppIcon-1x_U007emarketing-0-6-0-85-220-0.png/180x180bb.png",
       "app_name": "Screen Mirroring With Miracast",
       "publisher": "Ahtisham Muhammad Sagheer"
-    },
-    {
-      "appId": 6755316041,
-      "previous_rank": 205,
-      "current_rank": 151,
-      "rank_change": 54,
-      "category": "6002",
-      "date": "2026-12-11",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/fb/c3/96fbc39e-ea4f-f3d7-47ff-1b9da756ed86/AppIcon-100-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
-      "app_name": "TCL Remote Control for TV",
-      "publisher": "Apps Venture Inc."
-    },
-    {
-      "appId": 921827126,
-      "previous_rank": 150,
-      "current_rank": 99,
-      "rank_change": 51,
-      "category": "6002",
-      "date": "2026-12-11",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/5d/4a/125d4a33-3b07-58ae-b34a-a658213a1a25/AppIconProd-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
-      "app_name": "Case Tracker for USCIS & NVC",
-      "publisher": "ImmiVision, LLC"
     }
   ]
 }
