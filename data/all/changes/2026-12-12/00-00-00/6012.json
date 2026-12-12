@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-12",
+  "changes": {
+    "6012": {
+      "added": [
+        {
+          "appId": 6836548899,
+          "name": "The Loaded Tea Shop",
+          "publisher": "Champs Tea Shop Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/7a/9f/7d7a9f53-6069-6bcd-dcaa-03cbdd82293f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 5,
+          "ratingCount": 1427,
+          "price": "0.00",
+          "rank": 18,
+          "category": "6012"
+        },
+        {
+          "appId": 6760149692,
+          "name": "\\'47: Sports Hats & Fan Apparel",
+          "publisher": "'47 Brand",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/3a/e9/493ae970-bd1e-a417-b047-f8040c077c21/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 14,
+          "price": "0.00",
+          "rank": 78,
+          "category": "6012"
+        },
+        {
+          "appId": 6778938226,
+          "name": "human friends",
+          "publisher": "Stefano Savvidis",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/18/62/95/1862957f-2458-b840-9722-6459478f2425/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 91,
+          "category": "6012"
+        },
+        {
+          "appId": 6450612690,
+          "name": "222 - find your people.",
+          "publisher": "TwoTwoTwo Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/bf/18/09bf1865-e879-931f-ff33-afad6c0bc0b3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 8139,
+          "price": "0.00",
+          "rank": 229,
+          "category": "6012"
+        },
+        {
+          "appId": 1465996742,
+          "name": "Kwikset",
+          "publisher": "ASSA ABLOY AMERICAS RESIDENTIAL INC.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/21/53/572153fe-d871-3c3b-f99c-12e6da00bb51/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 63300,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6012"
+        },
+        {
+          "appId": 1567636697,
+          "name": "ATLAS:EARTH: Collect Places",
+          "publisher": "Atlas Reality, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/bb/6f/50bb6f68-cb0f-e5a3-48ff-5cb78a71ded8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 120000,
+          "price": "0.00",
+          "rank": 243,
+          "category": "6012"
+        },
+        {
+          "appId": 6816910269,
+          "name": "VoyaScope: Live World Map",
+          "publisher": "Flying Rainbow Network Technology Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/2e/52/0b2e5211-1015-88b6-b31c-791099d128ca/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 15,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6012"
+        },
+        {
+          "appId": 1462195529,
+          "name": "Survey Junkie",
+          "publisher": "Survey Junkie",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/53/b9/d453b9ba-664f-77e8-11c8-ba6eb6dbeb47/SJAppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 87700,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6012"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6740480652,
+          "name": "TopSurveys: Paid Survey & Poll",
+          "publisher": "Top Survey AB",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/64/b8/3e64b8e4-50cd-03c0-2b9b-adacdc1824b6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 116000,
+          "price": "0.00",
+          "rank": 211,
+          "category": "6012"
+        },
+        {
+          "appId": 6755228595,
+          "name": "NightGrace：Sleep & Podcasts",
+          "publisher": "Forerunner Technology Limited (HK)",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/3e/82/aa3e82fc-3564-745f-0873-9a9884054ec1/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 6560,
+          "price": "0.00",
+          "rank": 230,
+          "category": "6012"
+        },
+        {
+          "appId": 1623569698,
+          "name": "JoinBrands: UGC Creator Jobs",
+          "publisher": "Join Brands",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/9c/1b/509c1b15-ea5f-cbce-ce24-ebab1a47a595/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 908,
+          "price": "0.00",
+          "rank": 232,
+          "category": "6012"
+        },
+        {
+          "appId": 1042814349,
+          "name": "HUD™ Casual Dating: Chat, Meet",
+          "publisher": "HUD STUDIO LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/78/5b/de785bc6-ae58-8144-c626-90b7c2eaad27/Hud_App_Icon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.1,
+          "ratingCount": 209000,
+          "price": "0.00",
+          "rank": 235,
+          "category": "6012"
+        },
+        {
+          "appId": 6757750161,
+          "name": "Core of the Heart Daily",
+          "publisher": "Core Of The Heart",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/3a/1c/3f3a1cfb-e456-afb9-b1b4-0a6f8e5ae357/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 5,
+          "ratingCount": 14400,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6012"
+        },
+        {
+          "appId": 981863450,
+          "name": "Yoosee",
+          "publisher": "GWELL TIMES(HK)CO,LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/3d/ac/c93dac81-7247-0738-15f7-4bd79cfbe8b1/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 11900,
+          "price": "0.00",
+          "rank": 242,
+          "category": "6012"
+        },
+        {
+          "appId": 1254346490,
+          "name": "SmartHome (MSmartHome)",
+          "publisher": "ShenZhen Shuzhi Scene Positioning Technology Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/12/56/fd125631-349e-7e6c-bc1a-df3f5f65fb77/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 20900,
+          "price": "0.00",
+          "rank": 243,
+          "category": "6012"
+        },
+        {
+          "appId": 552472249,
+          "name": "CARFAX Car Care",
+          "publisher": "CARFAX, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/4e/ba/014ebae8-4e19-27e7-b9e4-61db409679c3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 130000,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6012"
+        }
+      ]
+    }
+  }
+}
