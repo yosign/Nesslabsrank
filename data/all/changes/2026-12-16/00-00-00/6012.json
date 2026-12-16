@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-16",
+  "changes": {
+    "6012": {
+      "added": [
+        {
+          "appId": 6627336149,
+          "name": "16Personalities",
+          "publisher": "NERIS Analytics Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/de/e9/d9dee974-33c6-9a59-68e2-fa298989dcd1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 5,
+          "ratingCount": 2,
+          "price": "0.00",
+          "rank": 69,
+          "category": "6012"
+        },
+        {
+          "appId": 6779358810,
+          "name": "Velly Live",
+          "publisher": "Van Thanh Nguyen",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/c8/e6/23c8e692-14b3-b8fc-2911-e2c59c79c9e3/AppIcon-0-1x_U007ephone-0-1-85-220-0.jpeg/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 188,
+          "category": "6012"
+        },
+        {
+          "appId": 1516518499,
+          "name": "myQ Community",
+          "publisher": "The Chamberlain Group, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/0b/26/840b2643-0731-6470-c7bd-b64b691bcbc8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 41000,
+          "price": "0.00",
+          "rank": 205,
+          "category": "6012"
+        },
+        {
+          "appId": 1376880637,
+          "name": "Surveymonkey Rewards",
+          "publisher": "SurveyMonkey",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/07/c8/e307c85a-d9e3-5b02-8fd7-6538ae2fc464/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 25700,
+          "price": "0.00",
+          "rank": 206,
+          "category": "6012"
+        },
+        {
+          "appId": 6746632522,
+          "name": "Halo: GPS Dog Fence",
+          "publisher": "Protect Animals With Satellites, LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/43/92/9c43929f-d510-5ab6-3d7a-5e9f2adb63a1/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 320,
+          "price": "0.00",
+          "rank": 225,
+          "category": "6012"
+        },
+        {
+          "appId": 6755228595,
+          "name": "NightGrace：Sleep & Podcasts",
+          "publisher": "Forerunner Technology Limited (HK)",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/3e/82/aa3e82fc-3564-745f-0873-9a9884054ec1/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 6560,
+          "price": "0.00",
+          "rank": 228,
+          "category": "6012"
+        },
+        {
+          "appId": 6471983227,
+          "name": "IDEXX Vello",
+          "publisher": "IDEXX Laboratories",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/0c/7a/9a0c7aef-630f-f254-6a6b-ce998791a596/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 35,
+          "price": "0.00",
+          "rank": 240,
+          "category": "6012"
+        },
+        {
+          "appId": 328453619,
+          "name": "Care.com: Hire Caregivers",
+          "publisher": "Care.com, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/69/6a/e9696ab9-c442-863f-8fc7-b060ab43a480/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 44200,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6012"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6844806360,
+          "name": "Side Quest: Couples Missions",
+          "publisher": "Corbin Lilya",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/1d/14/0e1d1421-78be-cf95-0014-678f463f5949/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 160,
+          "category": "6012"
+        },
+        {
+          "appId": 6758983027,
+          "name": "Karpo:Personal AI for Wonder",
+          "publisher": "MACHINEPULSE PTE. LTD.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/5a/97/875a978e-b783-a671-bd33-e6cafc5fc648/AppIconClassic-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 79,
+          "price": "0.00",
+          "rank": 165,
+          "category": "6012"
+        },
+        {
+          "appId": 6768380647,
+          "name": "KidHub by Unleashed Brands",
+          "publisher": "Unleashed Services",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/8b/5f/068b5f6d-4975-e02f-b2ed-1ac44fdd9a2f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 893,
+          "price": "0.00",
+          "rank": 190,
+          "category": "6012"
+        },
+        {
+          "appId": 6816910269,
+          "name": "VoyaScope: Live World Map",
+          "publisher": "Flying Rainbow Network Technology Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/2e/52/0b2e5211-1015-88b6-b31c-791099d128ca/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 15,
+          "price": "0.00",
+          "rank": 203,
+          "category": "6012"
+        },
+        {
+          "appId": 1375330146,
+          "name": "Super Slime Simulator",
+          "publisher": "Dramaton LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/76/9b/79769bc8-6c38-862d-82ff-21c2f651ffe7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 423000,
+          "price": "0.00",
+          "rank": 214,
+          "category": "6012"
+        },
+        {
+          "appId": 6766795119,
+          "name": "PineReels",
+          "publisher": "TOP GENIUS TECHNOLOGY LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/c8/b4/07c8b451-3f12-2641-7756-67ded701696a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 2.3,
+          "ratingCount": 38,
+          "price": "0.00",
+          "rank": 240,
+          "category": "6012"
+        },
+        {
+          "appId": 6502682594,
+          "name": "BrizLabs",
+          "publisher": "Shenzhen LinkTop Iot Co.,Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/47/1a/31471a8d-4f29-8de4-7e56-19d07160175c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 2.8,
+          "ratingCount": 84,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6012"
+        },
+        {
+          "appId": 6473748536,
+          "name": "Astra - Life Advice",
+          "publisher": "Vert Ventures",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/43/cf/2843cfe9-9538-6820-c966-961eac1db2ee/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 40400,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6012"
+        }
+      ]
+    }
+  }
+}
