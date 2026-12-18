@@ -3,21 +3,10 @@
   "genre": "6012",
   "topRisers": [
     {
-      "appId": 6800616432,
-      "previous_rank": 207,
-      "current_rank": 108,
-      "rank_change": 99,
-      "category": "6012",
-      "date": "2026-12-18",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/9f/e8/c59fe846-b812-0216-9f6a-50dc29c58004/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
-      "app_name": "Mani: Any Receipt Rewards",
-      "publisher": "bridgeworks"
-    },
-    {
       "appId": 6746632522,
       "previous_rank": 231,
-      "current_rank": 157,
-      "rank_change": 74,
+      "current_rank": 135,
+      "rank_change": 96,
       "category": "6012",
       "date": "2026-12-18",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/43/92/9c43929f-d510-5ab6-3d7a-5e9f2adb63a1/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/180x180bb.png",
@@ -27,8 +16,8 @@
     {
       "appId": 1163863113,
       "previous_rank": 162,
-      "current_rank": 124,
-      "rank_change": 38,
+      "current_rank": 99,
+      "rank_change": 63,
       "category": "6012",
       "date": "2026-12-18",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/8e/ac/808eac0e-58b7-b149-8dbe-55d195fd9615/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-0-85-220.png/180x180bb.png",
@@ -36,37 +25,48 @@
       "publisher": "Zumiez Inc."
     },
     {
-      "appId": 1208433822,
-      "previous_rank": 237,
-      "current_rank": 200,
-      "rank_change": 37,
+      "appId": 6737291521,
+      "previous_rank": 228,
+      "current_rank": 171,
+      "rank_change": 57,
       "category": "6012",
       "date": "2026-12-18",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/01/6a/05016acd-073c-31e3-1d13-710d398bf1a6/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/180x180bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/9d/c3/9e9dc3e3-d366-ee87-df3c-31bdf1f1e614/PlayStation_Family-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/180x180bb.png",
+      "app_name": "PlayStation Family",
+      "publisher": "PlayStation Mobile Inc."
+    },
+    {
+      "appId": 1586120661,
+      "previous_rank": 186,
+      "current_rank": 133,
+      "rank_change": 53,
+      "category": "6012",
+      "date": "2026-12-18",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/a3/3d/99a33dd3-7317-4cca-859e-5776e1d43762/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+      "app_name": "Petlibro",
+      "publisher": "Designlibro Inc"
+    },
+    {
+      "appId": 1208433822,
+      "previous_rank": 237,
+      "current_rank": 187,
+      "rank_change": 50,
+      "category": "6012",
+      "date": "2026-12-18",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/1d/67/d21d675f-7da6-ee73-e1b6-2fc09ca8bae2/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/180x180bb.png",
       "app_name": "Astrotalk - Talk to Astrologer",
       "publisher": "Codeyeti Software Solutions Private Limited"
     },
     {
-      "appId": 6767473764,
-      "previous_rank": 203,
-      "current_rank": 170,
-      "rank_change": 33,
+      "appId": 6800616432,
+      "previous_rank": 207,
+      "current_rank": 158,
+      "rank_change": 49,
       "category": "6012",
       "date": "2026-12-18",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/e2/e2/33e2e2b3-4c82-4595-d88c-bf07d74fa1ab/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
-      "app_name": "Scoper: Profile Insights",
-      "publisher": "POINT ONE TECHNOLOGY LIMITED"
-    },
-    {
-      "appId": 6473748536,
-      "previous_rank": 238,
-      "current_rank": 211,
-      "rank_change": 27,
-      "category": "6012",
-      "date": "2026-12-18",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/43/cf/2843cfe9-9538-6820-c966-961eac1db2ee/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
-      "app_name": "Astra - Life Advice",
-      "publisher": "Vert Ventures"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/9f/e8/c59fe846-b812-0216-9f6a-50dc29c58004/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+      "app_name": "Mani: Any Receipt Rewards",
+      "publisher": "bridgeworks"
     }
   ]
 }
