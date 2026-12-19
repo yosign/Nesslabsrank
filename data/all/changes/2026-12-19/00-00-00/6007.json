@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-19",
+  "changes": {
+    "6007": {
+      "added": [
+        {
+          "appId": 6843590176,
+          "name": "FolioPDF: Book Scanner",
+          "publisher": "Paul Chavarria",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/40/31/73403181-c750-77b4-c575-696869b6fe58/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 114,
+          "category": "6007"
+        },
+        {
+          "appId": 461316429,
+          "name": "mail.com - email & cloud",
+          "publisher": "1&1 Mail & Media Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/46/97/274697e6-5428-94b2-4cc6-a5ec94f2d7f0/MAILCOM_AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 106000,
+          "price": "0.00",
+          "rank": 143,
+          "category": "6007"
+        },
+        {
+          "appId": 6756030391,
+          "name": "Pilotbase",
+          "publisher": "Flight Schedule Pro",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/3f/b1/073fb12b-2ed0-61a4-b386-3edb65dc9526/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 3.5,
+          "ratingCount": 20,
+          "price": "0.00",
+          "rank": 155,
+          "category": "6007"
+        },
+        {
+          "appId": 1583175414,
+          "name": "Mistero ***: Privacy & Proxy",
+          "publisher": "Mistero VPN",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/cc/f1/daccf110-f72d-700f-25b3-ba74595d29c9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 1143,
+          "price": "0.00",
+          "rank": 199,
+          "category": "6007"
+        },
+        {
+          "appId": 6826112518,
+          "name": "Kimi - K3.1 Pro is Live",
+          "publisher": "NOVASCENT PRIVATE LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/ab/9b/5bab9bbd-51c3-1cd0-2dfc-11181571cc89/AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 229,
+          "category": "6007"
+        },
+        {
+          "appId": 1662804571,
+          "name": "Axon",
+          "publisher": "Axon Enterprise, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/02/76/8302767a-8d07-6f0c-2ea1-697fe8fce5d7/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 1316,
+          "price": "0.00",
+          "rank": 234,
+          "category": "6007"
+        },
+        {
+          "appId": 6756182989,
+          "name": "Countdown Widget: Days Until",
+          "publisher": "APPLAYERS LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/13/5a/f4135a77-dcb3-ad80-98b7-306e1cf6ec7d/Icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 742,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6007"
+        },
+        {
+          "appId": 6779576561,
+          "name": "*** Proxy: Fast & Secure ***",
+          "publisher": "Hong Kong Real Joy Technology Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/95/fc/4d95fc6f-5541-15c5-8ec2-f52cab2cdc5a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 1079,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6007"
+        },
+        {
+          "appId": 491945275,
+          "name": "iPersia Calendar تقویم ارز",
+          "publisher": "Exeersoft Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/17/e0/ad17e04e-a212-1b6d-d63d-a851b988b96a/AppIcon-0-0-1x_U007emarketing-0-11-85-220.jpeg/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 239000,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6007"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6764626781,
+          "name": "Hermes Agent: Smart Assistant",
+          "publisher": "Gatis Purmale",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/a0/c4/cda0c4fa-35cc-8cee-4f9c-4d939cc3a187/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 3.5,
+          "ratingCount": 8,
+          "price": "0.00",
+          "rank": 104,
+          "category": "6007"
+        },
+        {
+          "appId": 1544827472,
+          "name": "Form+ for Google Forms",
+          "publisher": "Amad Marwat",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/b3/b1/c8b3b14d-ea82-e8f0-2b41-133b6f5d793e/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 45100,
+          "price": "0.00",
+          "rank": 229,
+          "category": "6007"
+        },
+        {
+          "appId": 6736793117,
+          "name": "Foqos - Tap to Block",
+          "publisher": "AI Tools Apps SRL",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/e5/8f/25e58f7c-7708-8878-cec7-f8541c7ce431/foqos-icon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 6463,
+          "price": "0.00",
+          "rank": 231,
+          "category": "6007"
+        },
+        {
+          "appId": 1610508128,
+          "name": "Authenticator App+",
+          "publisher": "Rocket Apps GmbH",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/e0/c8/46e0c8fa-e144-03b5-7cf0-576d3c5be965/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 12000,
+          "price": "0.00",
+          "rank": 232,
+          "category": "6007"
+        },
+        {
+          "appId": 6778490599,
+          "name": "Orbit - grow your world",
+          "publisher": "Pluto Insights Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/55/5c/14555c94-1e09-c22f-2ec8-4edc64b065fc/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 5,
+          "ratingCount": 7,
+          "price": "0.00",
+          "rank": 236,
+          "category": "6007"
+        },
+        {
+          "appId": 1104165041,
+          "name": "Supershift - Shift Calendar",
+          "publisher": "Supershift GmbH",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/a4/00/65a40084-ce0c-df82-f965-c63b8e41b4df/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 6125,
+          "price": "0.00",
+          "rank": 238,
+          "category": "6007"
+        },
+        {
+          "appId": 6754835526,
+          "name": "Authenticator App．",
+          "publisher": "Quantum Security Service",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/06/8b/94068bc5-26bb-52fe-2a2e-70b8dc238f24/AppIcon-0-0-1x_U007emarketing-0-0-0-11-0-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 62,
+          "price": "0.00",
+          "rank": 243,
+          "category": "6007"
+        },
+        {
+          "appId": 6776005049,
+          "name": "Glacier App",
+          "publisher": "Security App LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/67/1f/12671f28-85ce-8ae4-1810-a48b0e9ab37d/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.2,
+          "ratingCount": 350,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6007"
+        },
+        {
+          "appId": 6502432790,
+          "name": "Form For Google Forms & Docs",
+          "publisher": "Seven Mile Apps",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/55/d4/b155d408-2c9c-4472-b761-e936c48f95d7/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 4993,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6007"
+        }
+      ]
+    }
+  }
+}
