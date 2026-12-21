@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-21",
+  "changes": {
+    "6002": {
+      "added": [
+        {
+          "appId": 6759721531,
+          "name": "Vita - Core Station",
+          "publisher": "PRABHU DOO",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/48/22/33482288-bd19-27f0-a69a-426b5325a7ec/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 3716,
+          "price": "0.00",
+          "rank": 28,
+          "category": "6002"
+        },
+        {
+          "appId": 6843937714,
+          "name": "Battery Flow Sense",
+          "publisher": "Doan Duc Anh",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/df/89/3adf893e-afa9-669a-85d6-5027c0a6e16d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 105,
+          "category": "6002"
+        },
+        {
+          "appId": 725056417,
+          "name": "PSE",
+          "publisher": "Puget Sound Energy",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e9/f5/b4/e9f5b4d9-daf0-fccc-9d6c-9144abec1fe3/appicon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png",
+          "rating": 2.9,
+          "ratingCount": 27,
+          "price": "0.00",
+          "rank": 119,
+          "category": "6002"
+        },
+        {
+          "appId": 6746750584,
+          "name": "Clean Lion",
+          "publisher": "EIGHT PUNCH(HONGKONG)CO.,LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/d7/50/9fd75069-58a9-423e-cfab-b0ff6b0a1cbb/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 196,
+          "price": "0.00",
+          "rank": 138,
+          "category": "6002"
+        },
+        {
+          "appId": 6755063709,
+          "name": "Nova Shield – Safiora",
+          "publisher": "Aero-race-tech ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/8f/66/d98f668c-62d6-5799-9a77-f4fc05ff16b3/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/180x180bb.png",
+          "rating": 4,
+          "ratingCount": 42,
+          "price": "0.00",
+          "rank": 150,
+          "category": "6002"
+        },
+        {
+          "appId": 6749566371,
+          "name": "Pulse Monitor-Blood Sugar",
+          "publisher": "PIECES OF WOOD CO., LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/fa/77/2cfa77ad-2df8-ef56-3615-32c9bcf8cf76/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 2.3,
+          "ratingCount": 12,
+          "price": "0.00",
+          "rank": 157,
+          "category": "6002"
+        },
+        {
+          "appId": 6758107727,
+          "name": "Phone Cleaner: Clean Up Phone",
+          "publisher": "Hoang Vixtor",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/9e/40/189e40ca-8aad-4012-76ef-691b274ec507/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 870,
+          "price": "0.00",
+          "rank": 176,
+          "category": "6002"
+        },
+        {
+          "appId": 6753127459,
+          "name": "Predator: Sex Offender Map",
+          "publisher": "Prince Technologies",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/68/34/266834aa-d12a-3dc7-7923-d713c0b80919/Predator-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 1859,
+          "price": "0.00",
+          "rank": 190,
+          "category": "6002"
+        },
+        {
+          "appId": 1661904719,
+          "name": "TV Remote - Universal Control・",
+          "publisher": "Fire Technologies Hong Kong Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/19/00/001900e4-bb53-a0a3-f62f-a9a22d9257b0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 3231,
+          "price": "0.00",
+          "rank": 193,
+          "category": "6002"
+        },
+        {
+          "appId": 1016562846,
+          "name": "Rokie - Remote for Roku Player",
+          "publisher": "KRAFTWERK 9 LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/f1/a6/7df1a6e5-946c-79ea-ef3b-e04974abd76a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 715000,
+          "price": "0.00",
+          "rank": 196,
+          "category": "6002"
+        },
+        {
+          "appId": 6744162059,
+          "name": "2FA - Protect Your Data",
+          "publisher": "SASU DYDY",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/a5/cb/c1a5cbc9-6429-ef85-041c-c317cee8fec2/AppIcon-1x_U007ephone-0-1-0-85-220-0.jpeg/180x180bb.png",
+          "rating": 2.5,
+          "ratingCount": 17,
+          "price": "0.00",
+          "rank": 203,
+          "category": "6002"
+        },
+        {
+          "appId": 1016814119,
+          "name": "Phone Guardian Safe Mobile ***",
+          "publisher": "Distimo",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/de/71/dade71c5-2cbb-4083-ef16-b3880004784b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 42100,
+          "price": "0.00",
+          "rank": 204,
+          "category": "6002"
+        },
+        {
+          "appId": 6783668979,
+          "name": "Wordbox: Text,Voice&Translate",
+          "publisher": "思斯 黄",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/13/22/ab132210-1721-80cf-bc15-60f5ee62b140/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 5,
+          "price": "0.00",
+          "rank": 217,
+          "category": "6002"
+        },
+        {
+          "appId": 6473672621,
+          "name": "QRing",
+          "publisher": "Shenzhen Qingcheng Wireless Technology Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/34/87/0f3487c7-920c-7218-5838-c39aff4d3d46/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 2.6,
+          "ratingCount": 441,
+          "price": "0.00",
+          "rank": 228,
+          "category": "6002"
+        },
+        {
+          "appId": 6452552789,
+          "name": "EarVision",
+          "publisher": "静 郭",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/6a/2c/c76a2c95-de02-9d56-c125-8fa99efd87a4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 2.7,
+          "ratingCount": 215,
+          "price": "0.00",
+          "rank": 229,
+          "category": "6002"
+        },
+        {
+          "appId": 6748596826,
+          "name": "Tripo AI: 3D Model Generator",
+          "publisher": "Holymolly Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/64/59/b1645927-6abc-884f-e774-7fcc28f328d0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 3535,
+          "price": "0.00",
+          "rank": 233,
+          "category": "6002"
+        },
+        {
+          "appId": 6740205332,
+          "name": "Universal TV Remote Control .",
+          "publisher": "Apps Venture Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/0b/c2/270bc2aa-53d9-81ec-ccf2-76c9a563c475/AppIcon-104-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 13000,
+          "price": "0.00",
+          "rank": 238,
+          "category": "6002"
+        },
+        {
+          "appId": 1502909594,
+          "name": "Translator Keyboard - AI Agent",
+          "publisher": "Air Apps Systems",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/86/29/0886298a-a67f-48ad-b34c-69296f80b099/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 21600,
+          "price": "0.00",
+          "rank": 243,
+          "category": "6002"
+        },
+        {
+          "appId": 1585952175,
+          "name": "Tiny Print",
+          "publisher": "厦门喵小芽科技有限公司",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/07/31/7a07310a-cc0c-df32-8472-764f863adf3e/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 3,
+          "ratingCount": 213,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6002"
+        },
+        {
+          "appId": 1599728398,
+          "name": "Remote for LG",
+          "publisher": "Quick Smart",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/0a/f7/8a0af787-f01b-69a8-df9f-873b00a48ccf/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.2,
+          "ratingCount": 19100,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6002"
+        },
+        {
+          "appId": 1502012385,
+          "name": "Vivitar Mobile Reader",
+          "publisher": "振峰 皮",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/64/d5/ff/64d5ff0a-daff-7b09-ff86-c360d76703d6/AppIcon-Vivitar-iStorage-0-1x_U007emarketing-0-7-0-0-85-220.png/180x180bb.png",
+          "rating": 1.7,
+          "ratingCount": 1006,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6002"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6843383845,
+          "name": "PocketDownload: Video Saver",
+          "publisher": "维平 郭",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/34/1a/ab341a4a-2a32-3e82-06a5-436e89a392cb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 99,
+          "category": "6002"
+        },
+        {
+          "appId": 777875529,
+          "name": "Verizon Call Filter",
+          "publisher": "Verizon Wireless",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/03/21/00032194-d81d-deea-aaf8-5dd72ee0ab06/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 338000,
+          "price": "0.00",
+          "rank": 163,
+          "category": "6002"
+        },
+        {
+          "appId": 6799810207,
+          "name": "WarpLane *** - Proxy for Phone",
+          "publisher": "Brother Business Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/f0/b5/7af0b572-284d-caf1-4c55-6f58599c8055/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 1477,
+          "price": "0.00",
+          "rank": 173,
+          "category": "6002"
+        },
+        {
+          "appId": 6794257189,
+          "name": "Clash - Rule Based Proxy",
+          "publisher": "Open Sourced",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/2b/91/422b9184-3f28-7ccd-eb07-a7b34bda6e57/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 357,
+          "price": "0.00",
+          "rank": 180,
+          "category": "6002"
+        },
+        {
+          "appId": 6596777532,
+          "name": "Hiddify Proxy & ***",
+          "publisher": "Holistic Resilience",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/ac/3a/a3ac3a57-9b77-b5e8-51ed-c7dd344dcbd8/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.jpg",
+          "rating": 4.4,
+          "ratingCount": 1052,
+          "price": "0.00",
+          "rank": 189,
+          "category": "6002"
+        },
+        {
+          "appId": 590379981,
+          "name": "Open*** Connect",
+          "publisher": "OpenVPN Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/4c/a6/274ca6e1-d3ba-8ad1-0847-9bd91a6d19c2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 39900,
+          "price": "0.00",
+          "rank": 190,
+          "category": "6002"
+        },
+        {
+          "appId": 6749314049,
+          "name": "نفطكم",
+          "publisher": "Tabadul Bank",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/f5/3a/13f53a57-fafc-bbde-9168-f51a0e60d9fd/AppIcon-production-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 3.1,
+          "ratingCount": 319,
+          "price": "0.00",
+          "rank": 192,
+          "category": "6002"
+        },
+        {
+          "appId": 1033578819,
+          "name": "Brivo Mobile Key",
+          "publisher": "Brivo Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/b1/13/1db11369-9153-5f58-8573-5cb04546fc0c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 180000,
+          "price": "0.00",
+          "rank": 198,
+          "category": "6002"
+        },
+        {
+          "appId": 1624635075,
+          "name": "Blackhole Spliter",
+          "publisher": "PROGMORE FOR WEB DESIGN AND MANAGEMENT",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/8e/ad/188ead74-f1ec-bdf8-0a7d-27bb6f363c91/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 20000,
+          "price": "0.00",
+          "rank": 202,
+          "category": "6002"
+        },
+        {
+          "appId": 483693909,
+          "name": "Yandex Browser with Alice AI",
+          "publisher": "Direct Cursus Computer Systems Trading",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/6a/96/876a96de-abd2-bbf5-9f2a-96478c8d0891/Icon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 35500,
+          "price": "0.00",
+          "rank": 208,
+          "category": "6002"
+        },
+        {
+          "appId": 6788693021,
+          "name": "QR Scanner, Verify & QR Maker",
+          "publisher": "Mengchuang Technology Co. Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/43/05/804305a1-d308-8496-7db7-f6f301a99218/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 168,
+          "price": "0.00",
+          "rank": 209,
+          "category": "6002"
+        },
+        {
+          "appId": 494168017,
+          "name": "Twilio Authy",
+          "publisher": "Authy Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/db/61/acdb610e-a044-2abb-d80c-05a2c94d38f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 53600,
+          "price": "0.00",
+          "rank": 215,
+          "category": "6002"
+        },
+        {
+          "appId": 6831699886,
+          "name": "iTell: Second Phone Bridge",
+          "publisher": "Amir AKBARZADEH",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/f2/0c/7cf20cc5-a644-be86-580d-494ab79d463f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 65,
+          "price": "0.00",
+          "rank": 219,
+          "category": "6002"
+        },
+        {
+          "appId": 6764216992,
+          "name": "PDF Maker: Converter & Scanner",
+          "publisher": "泽裕 王",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/d1/6e/fad16e9e-c879-1bd3-b3ce-032df9317978/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 112,
+          "price": "0.00",
+          "rank": 222,
+          "category": "6002"
+        },
+        {
+          "appId": 1327105431,
+          "name": "Malwarebytes - Mobile Security",
+          "publisher": "Malwarebytes",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/59/e2/4159e2db-e980-c361-a701-4e94bcd8db3c/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 116000,
+          "price": "0.00",
+          "rank": 227,
+          "category": "6002"
+        },
+        {
+          "appId": 1437807477,
+          "name": "Tape Measure®",
+          "publisher": "AI Photo Editor Lab SRL",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/27/28/c4272884-b333-db35-88c7-219f7d0bf14f/AppIcon1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 45800,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6002"
+        },
+        {
+          "appId": 6754379195,
+          "name": "PDF Crisp View-Scanner,Maker",
+          "publisher": "Running River Network Technology Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/54/99/bc54998f-50c5-fe87-764e-4c61b10e78af/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 241,
+          "category": "6002"
+        },
+        {
+          "appId": 1453537222,
+          "name": "Tape Measure & Ruler Арр",
+          "publisher": "Free Style Dev LCC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/42/24/c6422430-4f76-6339-d3aa-b742a6369577/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.2,
+          "ratingCount": 4636,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6002"
+        },
+        {
+          "appId": 6450534064,
+          "name": "Streisand",
+          "publisher": "ARCADIA ODYSSEY INC.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/2c/6a/532c6aa1-eba0-8a9d-1caf-ab5505c12fde/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 2160,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6002"
+        },
+        {
+          "appId": 6780790030,
+          "name": "Air planet ***",
+          "publisher": "Super VPN Master Expree VPN",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/2a/77/ac2a7733-0126-f997-41a0-5ce15063587b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6002"
+        },
+        {
+          "appId": 6748106726,
+          "name": "SpeedTop ***: Fast & Secure",
+          "publisher": "SOON BODYWERKZ AUTO PTE. LTD.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/17/e4/8517e4ec-265c-8daa-21c6-d4ff31b1d5cb/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 1668,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6002"
+        }
+      ]
+    }
+  }
+}
