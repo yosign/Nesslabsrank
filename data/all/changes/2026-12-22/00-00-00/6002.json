@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-22",
+  "changes": {
+    "6002": {
+      "added": [
+        {
+          "appId": 6758107727,
+          "name": "Phone Cleaner: Clean Up Phone",
+          "publisher": "Hoang Vixtor",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/9e/40/189e40ca-8aad-4012-76ef-691b274ec507/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 870,
+          "price": "0.00",
+          "rank": 71,
+          "category": "6002"
+        },
+        {
+          "appId": 725056417,
+          "name": "PSE",
+          "publisher": "Puget Sound Energy",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e9/f5/b4/e9f5b4d9-daf0-fccc-9d6c-9144abec1fe3/appicon-1x_U007emarketing-0-8-0-85-220-0.png/180x180bb.png",
+          "rating": 2.9,
+          "ratingCount": 27,
+          "price": "0.00",
+          "rank": 108,
+          "category": "6002"
+        },
+        {
+          "appId": 6443508147,
+          "name": "Authenticator App ™",
+          "publisher": "Codenhagen.IO ApS",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/87/f4/8b87f494-475d-77c6-e0a7-8a8886a3aa5a/AppIcon-0-0-1x_U007epad-0-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 25299.999999999996,
+          "price": "0.00",
+          "rank": 142,
+          "category": "6002"
+        },
+        {
+          "appId": 6783668979,
+          "name": "Wordbox: Text,Voice&Translate",
+          "publisher": "思斯 黄",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/13/22/ab132210-1721-80cf-bc15-60f5ee62b140/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 5,
+          "price": "0.00",
+          "rank": 151,
+          "category": "6002"
+        },
+        {
+          "appId": 494168017,
+          "name": "Twilio Authy",
+          "publisher": "Authy Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/db/61/acdb610e-a044-2abb-d80c-05a2c94d38f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 53600,
+          "price": "0.00",
+          "rank": 193,
+          "category": "6002"
+        },
+        {
+          "appId": 1033578819,
+          "name": "Brivo Mobile Key",
+          "publisher": "Brivo Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/b1/13/1db11369-9153-5f58-8573-5cb04546fc0c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 181000,
+          "price": "0.00",
+          "rank": 204,
+          "category": "6002"
+        },
+        {
+          "appId": 6788693021,
+          "name": "QR Scanner, Verify & QR Maker",
+          "publisher": "Mengchuang Technology Co. Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/43/05/804305a1-d308-8496-7db7-f6f301a99218/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 183,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6002"
+        },
+        {
+          "appId": 6756063147,
+          "name": "CardCosmic",
+          "publisher": "CardCosmic, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/86/48/ec8648a3-55c6-1301-21d7-99628a7e0463/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 4167,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6002"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6751626729,
+          "name": "Fire Remote - Smart TV Remote",
+          "publisher": "Oliaviz GmbH",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/fa/1f/7bfa1f12-3add-61b3-aeab-0ed1d157ab79/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 692,
+          "price": "0.00",
+          "rank": 222,
+          "category": "6002"
+        },
+        {
+          "appId": 6746798716,
+          "name": "TCL Remote Control: Home & TV",
+          "publisher": "Remote Control Systems",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/94/53/fd945350-8985-ca4b-95bd-6e1e2091e14a/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.jpeg/180x180bb.png",
+          "rating": 4.1,
+          "ratingCount": 1841,
+          "price": "0.00",
+          "rank": 235,
+          "category": "6002"
+        },
+        {
+          "appId": 1564419343,
+          "name": "Dreamehome",
+          "publisher": "Dreame Innovation Technology (Suzhou) Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/95/ec/0395ec43-f7c8-8f69-0aee-f66554ec0db2/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 14600,
+          "price": "0.00",
+          "rank": 236,
+          "category": "6002"
+        },
+        {
+          "appId": 6463374220,
+          "name": "Birdfy",
+          "publisher": "NETVUE, INC.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/61/c5/cc61c53f-f63b-3f36-fd2f-d7f6d8aa8d61/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.2,
+          "ratingCount": 4204,
+          "price": "0.00",
+          "rank": 237,
+          "category": "6002"
+        },
+        {
+          "appId": 1630403500,
+          "name": "APTV",
+          "publisher": "Suzhou Xiying Guangnian Technology Co., Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/9f/4d/fc9f4d27-7132-a87f-7b2f-5a52e35b5e48/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 3530,
+          "price": "0.00",
+          "rank": 238,
+          "category": "6002"
+        },
+        {
+          "appId": 1117310635,
+          "name": "Samsung Galaxy Watch (Gear S)",
+          "publisher": "Samsung Electronics Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/27/a0/bf/27a0bfaf-3df0-385d-eeb0-a44663348484/AppIcon-1x_U007emarketing-0-5-0-0-85-220.png/180x180bb.png",
+          "rating": 4,
+          "ratingCount": 15900,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6002"
+        },
+        {
+          "appId": 6753862870,
+          "name": "Telicall: Second Phone Number",
+          "publisher": "GETVERIFY LDA",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/0e/a4/900ea4c2-27f3-f155-97a3-500607769e7c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 220,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6002"
+        },
+        {
+          "appId": 6826235775,
+          "name": "Phone Number Locator - Lookup",
+          "publisher": "sojitra milan",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/fa/cd/6dfacd4e-3f9e-0284-9162-2ad84067cd5b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 8,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6002"
+        }
+      ]
+    }
+  }
+}
