@@ -5,8 +5,8 @@
     {
       "appId": 912636512,
       "previous_rank": 194,
-      "current_rank": 109,
-      "rank_change": 85,
+      "current_rank": 123,
+      "rank_change": 71,
       "category": "6012",
       "date": "2026-12-22",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/20/5e/7b205e0f-d769-77c5-9606-a646633cf86b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
@@ -14,43 +14,10 @@
       "publisher": "Sandboxx, Inc."
     },
     {
-      "appId": 315010649,
-      "previous_rank": 228,
-      "current_rank": 158,
-      "rank_change": 70,
-      "category": "6012",
-      "date": "2026-12-22",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/91/00/3991002a-9c4e-e70e-94df-f360e501b8e6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
-      "app_name": "Alarm.com",
-      "publisher": "Alarm.com"
-    },
-    {
-      "appId": 1455415833,
-      "previous_rank": 217,
-      "current_rank": 151,
-      "rank_change": 66,
-      "category": "6012",
-      "date": "2026-12-22",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/56/e6/9d56e690-56e4-6819-2fe4-8adda5d188ed/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
-      "app_name": "Tasker by Taskrabbit",
-      "publisher": "TaskRabbit"
-    },
-    {
-      "appId": 6800616432,
-      "previous_rank": 247,
-      "current_rank": 181,
-      "rank_change": 66,
-      "category": "6012",
-      "date": "2026-12-22",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/9f/e8/c59fe846-b812-0216-9f6a-50dc29c58004/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
-      "app_name": "Mani: Any Receipt Rewards",
-      "publisher": "bridgeworks"
-    },
-    {
       "appId": 333244247,
       "previous_rank": 182,
-      "current_rank": 134,
-      "rank_change": 48,
+      "current_rank": 121,
+      "rank_change": 61,
       "category": "6012",
       "date": "2026-12-22",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/15/16/441516a6-f80e-de03-3e7a-caf5144ac2c4/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/180x180bb.png",
@@ -58,15 +25,48 @@
       "publisher": "RealPage, Inc."
     },
     {
-      "appId": 631377773,
-      "previous_rank": 126,
-      "current_rank": 82,
-      "rank_change": 44,
+      "appId": 1455415833,
+      "previous_rank": 217,
+      "current_rank": 164,
+      "rank_change": 53,
       "category": "6012",
       "date": "2026-12-22",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/7d/55/157d5584-2f62-35da-af55-a2f3de8d2bbc/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/180x180bb.png",
-      "app_name": "PetDesk",
-      "publisher": "PetDesk, LLC"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/56/e6/9d56e690-56e4-6819-2fe4-8adda5d188ed/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+      "app_name": "Tasker by Taskrabbit",
+      "publisher": "TaskRabbit"
+    },
+    {
+      "appId": 315010649,
+      "previous_rank": 228,
+      "current_rank": 177,
+      "rank_change": 51,
+      "category": "6012",
+      "date": "2026-12-22",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/91/00/3991002a-9c4e-e70e-94df-f360e501b8e6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+      "app_name": "Alarm.com",
+      "publisher": "Alarm.com"
+    },
+    {
+      "appId": 1664083251,
+      "previous_rank": 232,
+      "current_rank": 182,
+      "rank_change": 50,
+      "category": "6012",
+      "date": "2026-12-22",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/ad/d7/50add77c-488a-6676-c02c-127497323773/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+      "app_name": "LED Light Controller Universal",
+      "publisher": "Codenhagen.IO ApS"
+    },
+    {
+      "appId": 6463766369,
+      "previous_rank": 161,
+      "current_rank": 120,
+      "rank_change": 41,
+      "category": "6012",
+      "date": "2026-12-22",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/3f/d3/ee3fd315-b43e-0d3d-c85f-d599b971b616/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+      "app_name": "Cozy Couples: Relationship App",
+      "publisher": "Clarity Applications"
     }
   ]
 }
