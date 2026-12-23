@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-23",
+  "changes": {
+    "6012": {
+      "added": [
+        {
+          "appId": 6827347147,
+          "name": "OnlyBills: Pay-it-Forward",
+          "publisher": "Nucleus Sovereign Systems, LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/0d/43/fa0d43a6-f35a-ce57-8e7e-448f3db14f8e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 69,
+          "price": "0.00",
+          "rank": 177,
+          "category": "6012"
+        },
+        {
+          "appId": 6761958634,
+          "name": "Contracted",
+          "publisher": "Contracted AI",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/04/c1/1304c149-72cf-964a-5d97-f32b72b98964/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 1364,
+          "price": "0.00",
+          "rank": 197,
+          "category": "6012"
+        },
+        {
+          "appId": 1590146817,
+          "name": "ShopGoodwill",
+          "publisher": "ShopGoodwill.com",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/54/2d/a5542df9-ef8e-663a-30bc-cc01a83cf664/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 2.4,
+          "ratingCount": 1019,
+          "price": "0.00",
+          "rank": 220,
+          "category": "6012"
+        },
+        {
+          "appId": 6590609277,
+          "name": "Short Acts-Stream Drama Shorts",
+          "publisher": "Shaanxi Meiteyoupin Network Technology Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/23/9d/42239dd6-7a92-67c5-cd25-634d1c6a1513/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 12,
+          "price": "0.00",
+          "rank": 233,
+          "category": "6012"
+        },
+        {
+          "appId": 1042822181,
+          "name": "Meeting Guide",
+          "publisher": "Alcoholics Anonymous World Services, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/d4/da/71d4dad5-f9e9-5ca3-be14-784c748643f6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 1073,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6012"
+        },
+        {
+          "appId": 432633172,
+          "name": "Angi: Find Local Home Services",
+          "publisher": "Angi Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/5c/95/cf5c95db-86f9-034f-a28d-0125cb572f11/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 117000,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6012"
+        },
+        {
+          "appId": 1519461680,
+          "name": "Whering: Your Digital Closet",
+          "publisher": "Whering Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/43/58/1f435868-3918-8529-c5b5-6f12cafcf0eb/AppIcon-production-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 12400,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6012"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6785965006,
+          "name": "MogU: Glow Up",
+          "publisher": "Azim Qudrat",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/52/35/025235b3-523d-a344-fce3-7640ab64753d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4,
+          "ratingCount": 40,
+          "price": "0.00",
+          "rank": 232,
+          "category": "6012"
+        },
+        {
+          "appId": 1016299342,
+          "name": "Blueair",
+          "publisher": "Blueair AB",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/a4/34/10a434e6-a8c5-50a3-8a57-365e7407c55f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 24300,
+          "price": "0.00",
+          "rank": 235,
+          "category": "6012"
+        },
+        {
+          "appId": 1577975475,
+          "name": "Cosmos: Search & Discover",
+          "publisher": "Cosmos Entity",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/95/05/039505dd-3ad9-d89f-4451-76aaa7a203b7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 6444,
+          "price": "0.00",
+          "rank": 241,
+          "category": "6012"
+        },
+        {
+          "appId": 6843222650,
+          "name": "Twine: Relationship Support",
+          "publisher": "Malachy Doyle",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/9b/7d/d49b7d36-c967-abd2-12c4-780c6bde9fd6/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 243,
+          "category": "6012"
+        },
+        {
+          "appId": 6505107527,
+          "name": "Listful - Wishlist Maker",
+          "publisher": "Listful LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/05/ed/5905ed91-ff6b-25b8-3bec-84bd3ff74edb/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 49000,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6012"
+        },
+        {
+          "appId": 6773065691,
+          "name": "Slay 75",
+          "publisher": "BETTER BOUND LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/67/97/89679707-b515-1966-e0ae-a52e6be69f3d/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 12600,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6012"
+        },
+        {
+          "appId": 6466933712,
+          "name": "Sherwin-Williams Color Expert™",
+          "publisher": "The Sherwin-Williams Company",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e9/30/c3/e930c3bd-38b0-3101-9543-8ac89eeba72c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 7566,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6012"
+        }
+      ]
+    }
+  }
+}
