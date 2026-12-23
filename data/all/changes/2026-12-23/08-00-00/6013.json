@@ -1,0 +1,451 @@
+{
+  "date": "2026-12-23",
+  "changes": {
+    "6013": {
+      "added": [
+        {
+          "appId": 6759092224,
+          "name": "My LEA",
+          "publisher": "Zakipoint Health Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/bb/f5/f4bbf537-f72f-1dda-52e3-80c2062d4b38/AppIcon-Leading-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 68,
+          "category": "6013"
+        },
+        {
+          "appId": 6794404416,
+          "name": "PumpDuel: Push Up Counter",
+          "publisher": "10Q Solutions Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/b4/d8/19b4d886-5f03-3754-1090-39389e803d84/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 78,
+          "category": "6013"
+        },
+        {
+          "appId": 6827821536,
+          "name": "HemoVanta: BP Tracker",
+          "publisher": "FANTASY INTERACTION NETWORK TECHNOLOGY LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/58/fa/5e58fa5e-944d-51a3-a9a7-580946f27649/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/180x180bb.png",
+          "rating": 3.6,
+          "ratingCount": 13,
+          "price": "0.00",
+          "rank": 149,
+          "category": "6013"
+        },
+        {
+          "appId": 6756586920,
+          "name": "Calmeter - AI Calorie Tracker",
+          "publisher": "Calorie AI Tracker",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/6a/ee/6e6aeed2-07a2-66d5-53df-997b4e07b962/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 24,
+          "price": "0.00",
+          "rank": 188,
+          "category": "6013"
+        },
+        {
+          "appId": 6809832168,
+          "name": "Logr: Gym Workout Tracker Log",
+          "publisher": "Lurnex, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/2d/31/102d318c-9d12-a4c1-9473-05169fa15a69/AppIcon-ChristmasMain-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 5,
+          "ratingCount": 33,
+          "price": "0.00",
+          "rank": 192,
+          "category": "6013"
+        },
+        {
+          "appId": 1139271535,
+          "name": "Premera",
+          "publisher": "Premera Blue Cross",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/09/ee/2609ee0a-3ab5-1216-d436-0502aa73a707/AppIcon_prod-1x_U007emarketing-0-11-0-85-220-0.png/180x180bb.png",
+          "rating": 2,
+          "ratingCount": 427,
+          "price": "0.00",
+          "rank": 206,
+          "category": "6013"
+        },
+        {
+          "appId": 6448140130,
+          "name": "Health Ring.",
+          "publisher": "shenzhen kingstar industrial co., ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/88/91/948891db-3329-a592-ef9a-294cfa16799d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 3.4,
+          "ratingCount": 269,
+          "price": "0.00",
+          "rank": 215,
+          "category": "6013"
+        },
+        {
+          "appId": 1032114463,
+          "name": "Regence Health Insurance",
+          "publisher": "Regence Health Insurance",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/e6/1b/00e61bab-effc-a048-e5c8-64ce3a1d02ea/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 1818,
+          "price": "0.00",
+          "rank": 217,
+          "category": "6013"
+        },
+        {
+          "appId": 1445397411,
+          "name": "TASC app for iPhone",
+          "publisher": "TASC Mobile",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/87/3c/00873c23-6223-b945-9076-3a628c7e7f33/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 15400,
+          "price": "0.00",
+          "rank": 219,
+          "category": "6013"
+        },
+        {
+          "appId": 6747757018,
+          "name": "PureGym US",
+          "publisher": "Blink Holdings Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/54/c8/f654c8da-e5de-1239-065d-8472fd11436a/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 19200,
+          "price": "0.00",
+          "rank": 223,
+          "category": "6013"
+        },
+        {
+          "appId": 6800393990,
+          "name": "MamaBot",
+          "publisher": "BAR-ALL, INC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/2e/fb/ee2efba5-1701-2d59-bed8-66b8f27f7fdd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 224,
+          "category": "6013"
+        },
+        {
+          "appId": 1134998522,
+          "name": "Fitbit to Apple Health Sync",
+          "publisher": "Bickster LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/42/02/864202bd-1c79-87d8-968a-4a335c7821eb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 29900.000000000004,
+          "price": "0.00",
+          "rank": 226,
+          "category": "6013"
+        },
+        {
+          "appId": 1632059799,
+          "name": "luna: teen health & period app",
+          "publisher": "Luna Life",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/fc/2a/3efc2aa4-72e5-2592-d2b4-6868ed2f9eb9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 328,
+          "price": "0.00",
+          "rank": 227,
+          "category": "6013"
+        },
+        {
+          "appId": 6504930082,
+          "name": "Optum",
+          "publisher": "Optum Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/ce/81/0bce8198-8b7e-2431-d00d-82723e2240b2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 15200,
+          "price": "0.00",
+          "rank": 228,
+          "category": "6013"
+        },
+        {
+          "appId": 6447005546,
+          "name": "Ozlo Sleepbuds",
+          "publisher": "Drowsy Digital Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/c3/c1/3bc3c136-9a33-150f-7624-f582a9d5cf2e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 3053,
+          "price": "0.00",
+          "rank": 239,
+          "category": "6013"
+        },
+        {
+          "appId": 1138066420,
+          "name": "SleepWatch - Top Sleep Tracker",
+          "publisher": "Bodymatter, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/6f/9f/9d6f9f3a-295d-b4f3-c44a-d62cfa9bb6a7/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 328000,
+          "price": "0.00",
+          "rank": 242,
+          "category": "6013"
+        },
+        {
+          "appId": 793039965,
+          "name": "Evidation",
+          "publisher": "Evidation Health, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/d3/d5/09d3d55c-5d9f-a874-0634-8e6fe2a11b77/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 28800,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6013"
+        },
+        {
+          "appId": 1621719397,
+          "name": "Stronger - Gym Workout Planner",
+          "publisher": "Atlas Smart Technologies LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/77/2b/4a772b76-7816-88a6-c79e-17fae671fb7b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 18300,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6013"
+        },
+        {
+          "appId": 433457624,
+          "name": "Florida Blue",
+          "publisher": "Blue Cross and Blue Shield of Florida, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/e6/6e/6de66ed4-c5d6-27ce-8cbe-c7c3dbb6292f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 33700,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6013"
+        },
+        {
+          "appId": 1464632516,
+          "name": "Evolt Active",
+          "publisher": "Evolt Active",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/82/f5/7082f557-836a-5b8e-c4f8-74e9910c3557/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
+          "rating": 2,
+          "ratingCount": 109,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6013"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6450389240,
+          "name": "BMI Calculator - Healthy & Fit",
+          "publisher": "Nhu Dinh Tao",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/fa/c3/29fac354-3014-6001-8d92-c579531b9fcb/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 70,
+          "price": "0.00",
+          "rank": 174,
+          "category": "6013"
+        },
+        {
+          "appId": 6446337210,
+          "name": "Fitbit Sync To Apple Health",
+          "publisher": "MPR MEDIA INC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/fb/05/ccfb056e-3cd1-8fc3-3c48-2d309a45df0c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 21200,
+          "price": "0.00",
+          "rank": 187,
+          "category": "6013"
+        },
+        {
+          "appId": 6754829116,
+          "name": "StridePay: Walk & Earn Rewards",
+          "publisher": "LemonGo Digital Technology Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/d3/96/8fd39605-b304-ea75-fd51-ca6595282fc0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 3395,
+          "price": "0.00",
+          "rank": 190,
+          "category": "6013"
+        },
+        {
+          "appId": 1325481372,
+          "name": "HUAWEI Health",
+          "publisher": "Huawei Software Technologies Co., Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/d0/e1/bcd0e1d7-c80f-d23a-59ac-5045b3c579ea/healthlogo_app_release-0-0-1x_U007emarketing-0-5-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 15700,
+          "price": "0.00",
+          "rank": 192,
+          "category": "6013"
+        },
+        {
+          "appId": 6499554412,
+          "name": "Death Clock: The Life Lab",
+          "publisher": "Most Days",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/a0/f3/fea0f39c-bd41-2b35-3d6a-af43b94971ad/Icon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 18800,
+          "price": "0.00",
+          "rank": 196,
+          "category": "6013"
+        },
+        {
+          "appId": 6816813763,
+          "name": "GainWalker:   Walk & Earn",
+          "publisher": "Guangzhou Changtong Wuxian Technology Co.,Ltd.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2c/d3/bb/2cd3bb6a-d0d4-88b9-84d3-bb3c22c19c99/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 104,
+          "price": "0.00",
+          "rank": 197,
+          "category": "6013"
+        },
+        {
+          "appId": 1478033056,
+          "name": "Body Alive Fitness",
+          "publisher": "Body Alive Fitness, LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/32/1c/c9321caf-bc09-1d04-aefb-a92c0459662a/BodyAliveAppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 6277,
+          "price": "0.00",
+          "rank": 210,
+          "category": "6013"
+        },
+        {
+          "appId": 6832983883,
+          "name": "Sleep Analyzer: Score Tracker",
+          "publisher": "Helix Apps LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/df/44/22df448d-045e-1b52-ab78-64ee23152e8f/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 211,
+          "category": "6013"
+        },
+        {
+          "appId": 1593841717,
+          "name": "Perfit: Walk to Earn Rewards",
+          "publisher": "Taihe Technology Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/b3/b9/80b3b9b3-949f-ed06-fd73-773a2192ba12/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 3983,
+          "price": "0.00",
+          "rank": 214,
+          "category": "6013"
+        },
+        {
+          "appId": 1446447749,
+          "name": "Muscle Booster Workout Tracker",
+          "publisher": "WELLTECH APPS LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/d6/f8/8cd6f8e9-dc42-19d5-2894-16363f034289/AppIcon-0-0-1x_U007ephone-0-11-0-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 141000,
+          "price": "0.00",
+          "rank": 218,
+          "category": "6013"
+        },
+        {
+          "appId": 1564694267,
+          "name": "WalkPay: Walk & Earn Rewards",
+          "publisher": "Bussness xc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/22/ac/9322ac8f-2357-fa4b-af5c-b5217647d51d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 9344,
+          "price": "0.00",
+          "rank": 219,
+          "category": "6013"
+        },
+        {
+          "appId": 6737156524,
+          "name": "MacroFactor Workouts: Tracker",
+          "publisher": "Stronger By Science Technologies LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/e5/00/05e500f6-b090-eaa4-2f36-281b6a19c6a0/WorkoutsAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 5266,
+          "price": "0.00",
+          "rank": 220,
+          "category": "6013"
+        },
+        {
+          "appId": 6569262069,
+          "name": "FitFast: Intermittent Fasting",
+          "publisher": "VALSELA LTD",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/c2/47/e4c24739-0596-f2bd-5545-db050349d588/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 1430,
+          "price": "0.00",
+          "rank": 228,
+          "category": "6013"
+        },
+        {
+          "appId": 6754943623,
+          "name": "LeanBites - Healthy Dining",
+          "publisher": "Chorus Labs LLC (CA)",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/b9/d3/d2b9d339-7060-e242-26b3-af97bffa8478/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 4514,
+          "price": "0.00",
+          "rank": 232,
+          "category": "6013"
+        },
+        {
+          "appId": 6774491374,
+          "name": "BP Track: Heart Rate Monitor",
+          "publisher": "NAM PHUONG PHAT COMPANY LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/80/81/be80814a-1db9-5f36-cbd8-0c408845723c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 240,
+          "price": "0.00",
+          "rank": 233,
+          "category": "6013"
+        },
+        {
+          "appId": 1107266414,
+          "name": "Playbook - Trainers & Workouts",
+          "publisher": "Playbook Technologies Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/c4/2d/3fc42d44-6ef6-7b4d-138b-c76949f53a93/AppIcon-0-0-1x_U007ephone-0-11-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.9,
+          "ratingCount": 38200,
+          "price": "0.00",
+          "rank": 235,
+          "category": "6013"
+        },
+        {
+          "appId": 6444292787,
+          "name": "Hybrid Calisthenics",
+          "publisher": "Hybrid Calisthenics LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/9d/d0/969dd0ef-6e45-f53b-1a2f-aed5fee8fe47/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 3344,
+          "price": "0.00",
+          "rank": 237,
+          "category": "6013"
+        },
+        {
+          "appId": 6775539444,
+          "name": "Run The Date: Run Challenges",
+          "publisher": "Run The Date Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/42/73/c64273f0-c000-59cd-3fd9-4129c77bdbee/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 5,
+          "ratingCount": 8,
+          "price": "0.00",
+          "rank": 243,
+          "category": "6013"
+        },
+        {
+          "appId": 805711008,
+          "name": "Omada",
+          "publisher": "Omada Health, inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/b0/25/acb02581-1d01-b42a-761a-84bffcc864be/OmadaAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 94900,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6013"
+        },
+        {
+          "appId": 1534654470,
+          "name": "Lyra Health",
+          "publisher": "Lyra Health, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/8e/8d/3e8e8d01-57b6-35da-9a01-2c25f77c191a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 8263,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6013"
+        }
+      ]
+    }
+  }
+}
