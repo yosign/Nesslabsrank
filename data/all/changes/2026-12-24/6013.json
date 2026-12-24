@@ -5,8 +5,8 @@
     {
       "appId": 6827821536,
       "previous_rank": 187,
-      "current_rank": 93,
-      "rank_change": 94,
+      "current_rank": 87,
+      "rank_change": 100,
       "category": "6013",
       "date": "2026-12-24",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/58/fa/5e58fa5e-944d-51a3-a9a7-580946f27649/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/180x180bb.png",
@@ -14,32 +14,10 @@
       "publisher": "FANTASY INTERACTION NETWORK TECHNOLOGY LIMITED"
     },
     {
-      "appId": 6756586920,
-      "previous_rank": 232,
-      "current_rank": 156,
-      "rank_change": 76,
-      "category": "6013",
-      "date": "2026-12-24",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/6a/ee/6e6aeed2-07a2-66d5-53df-997b4e07b962/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
-      "app_name": "Calmeter - AI Calorie Tracker",
-      "publisher": "Calorie AI Tracker"
-    },
-    {
-      "appId": 6514310473,
-      "previous_rank": 209,
-      "current_rank": 137,
-      "rank_change": 72,
-      "category": "6013",
-      "date": "2026-12-24",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/7c/38/2d7c38b1-e706-f284-5f0f-d89d003e1faa/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/180x180bb.png",
-      "app_name": "Sleep Tracker & Sound by Remly",
-      "publisher": "CODEWAY TECHNOLOGIES - FZCO"
-    },
-    {
       "appId": 1490078804,
       "previous_rank": 184,
-      "current_rank": 119,
-      "rank_change": 65,
+      "current_rank": 104,
+      "rank_change": 80,
       "category": "6013",
       "date": "2026-12-24",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/b5/d6/66b5d6bb-08e6-340e-7241-3ea2cb3c8e86/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
@@ -47,10 +25,21 @@
       "publisher": "Enerjoy Pte. Ltd."
     },
     {
+      "appId": 6514310473,
+      "previous_rank": 209,
+      "current_rank": 129,
+      "rank_change": 80,
+      "category": "6013",
+      "date": "2026-12-24",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/7c/38/2d7c38b1-e706-f284-5f0f-d89d003e1faa/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/180x180bb.png",
+      "app_name": "Sleep Tracker & Sound by Remly",
+      "publisher": "CODEWAY TECHNOLOGIES - FZCO"
+    },
+    {
       "appId": 292987597,
       "previous_rank": 199,
-      "current_rank": 134,
-      "rank_change": 65,
+      "current_rank": 121,
+      "rank_change": 78,
       "category": "6013",
       "date": "2026-12-24",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/8f/47/368f4729-9ae6-bd32-4e27-bafdc9f55e9e/AppIconFree-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
@@ -58,15 +47,26 @@
       "publisher": "TMSOFT"
     },
     {
-      "appId": 6792862798,
-      "previous_rank": 153,
-      "current_rank": 92,
-      "rank_change": 61,
+      "appId": 6744356512,
+      "previous_rank": 178,
+      "current_rank": 102,
+      "rank_change": 76,
       "category": "6013",
       "date": "2026-12-24",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/e9/94/dfe994ca-2320-e228-1eba-5c5e1ac3db82/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
-      "app_name": "Tonight: Sleep Stories",
-      "publisher": "Code Cast Productions"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/f7/52/aff7526e-e356-eba9-7db6-93a56628b8b0/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+      "app_name": "White Noise Relax Sleep Sounds",
+      "publisher": "Atom Apps LLC"
+    },
+    {
+      "appId": 6756586920,
+      "previous_rank": 232,
+      "current_rank": 161,
+      "rank_change": 71,
+      "category": "6013",
+      "date": "2026-12-24",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/6a/ee/6e6aeed2-07a2-66d5-53df-997b4e07b962/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+      "app_name": "Calmeter - AI Calorie Tracker",
+      "publisher": "Calorie AI Tracker"
     }
   ]
 }
