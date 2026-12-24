@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-24",
+  "changes": {
+    "6027": {
+      "added": [
+        {
+          "appId": 6820031774,
+          "name": "MESONA",
+          "publisher": "by Vegalia",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/d6/61/83d661ab-8c30-79cd-a958-f1ed3894157e/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.1,
+          "ratingCount": 74,
+          "price": "0.00",
+          "rank": 102,
+          "category": "6027"
+        },
+        {
+          "appId": 6472727759,
+          "name": "Uniform - 3D Editor",
+          "publisher": "Sparseal SL",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/48/f1/ca48f166-30a8-327c-12ed-4536c7217b1a/appicon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 117,
+          "category": "6027"
+        },
+        {
+          "appId": 6842442731,
+          "name": "Huwisp",
+          "publisher": "Sunshine Inc. Residential and Support Services",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/73/6d/aa736da3-a2d2-142c-f911-857a29e07024/AppIcon-1x_U007ephone-0-1-85-220-0.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 160,
+          "category": "6027"
+        },
+        {
+          "appId": 641900855,
+          "name": "Tayasui Sketches",
+          "publisher": "SKETCHES SRL",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/7b/f3/9a7bf335-3d18-bd3e-fb09-bb48deaa1c49/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 56100,
+          "price": "0.00",
+          "rank": 187,
+          "category": "6027"
+        },
+        {
+          "appId": 6754966952,
+          "name": "AR Draw & Sketch Studio",
+          "publisher": "Viktoriia Kononiuk",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/51/67/be5167b0-227b-2c91-0728-f8634e15dd00/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 197,
+          "category": "6027"
+        },
+        {
+          "appId": 6747033485,
+          "name": "AR Sketch : Trace Drawing",
+          "publisher": "Kaushik Mayani",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/fd/97/adfd9766-16ed-9344-1453-5275e7ec0705/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 33,
+          "price": "0.00",
+          "rank": 201,
+          "category": "6027"
+        },
+        {
+          "appId": 6447413446,
+          "name": "AI Art Generator,Photo Enhance",
+          "publisher": "COOL SUMMER LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/d5/f7/f1d5f738-0f9c-f68b-3ad0-c23e83a9f188/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
+          "rating": 4.1,
+          "ratingCount": 2938,
+          "price": "0.00",
+          "rank": 203,
+          "category": "6027"
+        },
+        {
+          "appId": 1532641230,
+          "name": "TapeKit・Lab of Top Widgets・GIF",
+          "publisher": "Pavel Serdziukou",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/24/99/8724993b-dfe4-24a7-c713-134162eeb874/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 6107,
+          "price": "0.00",
+          "rank": 204,
+          "category": "6027"
+        },
+        {
+          "appId": 6821776327,
+          "name": "DraftCAD: DWG, DXF Plan Viewer",
+          "publisher": "丽佩 章",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/d1/39/7cd13976-6f4c-d1cf-3b38-e55f5ba25bf2/AppIconFoldedPlan-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 212,
+          "category": "6027"
+        },
+        {
+          "appId": 6504740318,
+          "name": "Lagguy Wallpaper Background",
+          "publisher": "Moh Shafiq Khan",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/ba/dd/5dbaddbb-156c-e5e6-8028-9e57e5203ee7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 223,
+          "category": "6027"
+        },
+        {
+          "appId": 6784614916,
+          "name": "yes&: AI Video & Character",
+          "publisher": "Inspova, Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/25/ee/7625eecc-2718-b070-0e72-6131a7bbc027/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 200,
+          "price": "0.00",
+          "rank": 228,
+          "category": "6027"
+        },
+        {
+          "appId": 6447926878,
+          "name": "AI Tattoo Generator & Maker",
+          "publisher": "DATA PROTECTION SERVICES",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/2d/6e/fd2d6ea9-0474-89de-0837-76c65ec3c701/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 7469,
+          "price": "0.00",
+          "rank": 232,
+          "category": "6027"
+        },
+        {
+          "appId": 1616862692,
+          "name": "Revive: Animate Photo & Face",
+          "publisher": "RefaceAI Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/e2/3f/f9e23fa4-cff1-87c8-21a5-c8ffe7c5dd03/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 25200,
+          "price": "0.00",
+          "rank": 237,
+          "category": "6027"
+        },
+        {
+          "appId": 6788737364,
+          "name": "Aevo - Ai Video Studio",
+          "publisher": "elhoussin razouki",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/2f/ba/782fbad3-ccc5-af1a-68c9-0589de3dee2a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 5,
+          "ratingCount": 7,
+          "price": "0.00",
+          "rank": 238,
+          "category": "6027"
+        },
+        {
+          "appId": 6767499295,
+          "name": "ChargeLive: 4K Live Wallpapers",
+          "publisher": "Hong Kong Deepscape Technology Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/cc/04/19cc04cb-9cfe-8b23-1486-a7ebaa0a44c3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 50,
+          "price": "0.00",
+          "rank": 242,
+          "category": "6027"
+        },
+        {
+          "appId": 6468759466,
+          "name": "Glass Wallpapers 4K: Depth 27",
+          "publisher": "Nishan Singh",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/4e/de/754edee6-9e39-a23d-8296-53e85bc6f113/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 1300,
+          "price": "0.00",
+          "rank": 244,
+          "category": "6027"
+        },
+        {
+          "appId": 1546795392,
+          "name": "Motion Ninja Video Editor",
+          "publisher": "立亚 林",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/de/47/f6de4700-17a6-164c-147c-1283e642e369/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 1516,
+          "price": "0.00",
+          "rank": 245,
+          "category": "6027"
+        },
+        {
+          "appId": 6448485512,
+          "name": "HTVRONT",
+          "publisher": "HK SIJIU INTERNATIONAL SHARE CO.,LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/08/fb/9008fb04-0082-f42e-e68f-adaf08dfc98d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 303,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6027"
+        },
+        {
+          "appId": 6762168734,
+          "name": "Droli: AR Draw & Trace",
+          "publisher": "ASIAN MOBILE SOFTWARE COMPANY LIMITED",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/fb/71/eafb718e-213d-a56d-924c-e6f6c1d267e8/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 159,
+          "price": "0.00",
+          "rank": 247,
+          "category": "6027"
+        },
+        {
+          "appId": 6845764023,
+          "name": "A+ Flag Maker",
+          "publisher": "Hsin Yee Low",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/58/db/a658db80-5019-d79e-65d7-f7e93a25c6d0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 5,
+          "ratingCount": 12,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6027"
+        },
+        {
+          "appId": 1169413062,
+          "name": "Drawing Pad -",
+          "publisher": "Sunny Side Hurricane LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/0a/e9/a10ae9ae-063b-3f88-f576-1c9d9663630b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 99600.00000000001,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6027"
+        }
+      ],
+      "removed": [
+        {
+          "appId": 6504559449,
+          "name": "PicTrace®: AR Drawing & Sketch",
+          "publisher": "AvnTech Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/4d/f0/984df04b-4d1e-c043-75d0-f22e05212db9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.6,
+          "ratingCount": 61700,
+          "price": "0.00",
+          "rank": 23,
+          "category": "6027"
+        },
+        {
+          "appId": 6478513085,
+          "name": "Creati: Gen AI Content Creator",
+          "publisher": "IMGCreator Limited",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/16/31/651631c6-2eaa-22e0-7638-1d15483b4587/AppIcon-0-0-1x_U007ephone-0-11-85-220.jpeg/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 15800,
+          "price": "0.00",
+          "rank": 125,
+          "category": "6027"
+        },
+        {
+          "appId": 6839954943,
+          "name": "Glive.",
+          "publisher": "ZERINA VERDEL",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/73/d5/e373d59f-4cef-0147-0a46-b8caa250990e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 127,
+          "category": "6027"
+        },
+        {
+          "appId": 6799877608,
+          "name": "CAD Assistant - dwg viewer",
+          "publisher": "Foshan Fullstack Technology",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/7e/23/9f7e2356-e779-d885-3303-a31748d057a8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 143,
+          "category": "6027"
+        },
+        {
+          "appId": 6811880662,
+          "name": "ViewCAD Pro",
+          "publisher": "昂 熊",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/a0/d9/8ea0d970-c1da-5b86-44a0-ad5f04e15262/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 162,
+          "category": "6027"
+        },
+        {
+          "appId": 6474271573,
+          "name": "Frame Screenshots: Shareshot",
+          "publisher": "Montana Floss Co.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/c9/51/e7c95123-71b8-d5cf-97a3-6f97cfff8f9d/Shareshot_Icon_Release-0-0-85-220-0-6-0-2x.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 99,
+          "price": "0.00",
+          "rank": 171,
+          "category": "6027"
+        },
+        {
+          "appId": 6494989453,
+          "name": "Image Resizer.",
+          "publisher": "Viet Ho Duc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/f9/d8/1cf9d815-76b7-bbb4-ce1f-404b66c8abbb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 93,
+          "price": "0.00",
+          "rank": 182,
+          "category": "6027"
+        },
+        {
+          "appId": 6799134331,
+          "name": "Emoji Battery: Icon Customize",
+          "publisher": "Noureddine hafidoun",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/29/f3/ce29f34b-2e0a-a541-bafd-c0a557841810/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 3.9,
+          "ratingCount": 411,
+          "price": "0.00",
+          "rank": 185,
+          "category": "6027"
+        },
+        {
+          "appId": 6842930054,
+          "name": "Boxwright: Paper Box Maker",
+          "publisher": "Brijendra Sethi",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/23/24/8e2324f9-cf88-a93e-d933-8c2672ee6a5d/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 192,
+          "category": "6027"
+        },
+        {
+          "appId": 6670479357,
+          "name": "Future Self Face Aging Changer",
+          "publisher": "AvnTech Inc.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/35/71/5d3571fb-fbe7-fa80-e4e1-d2e27a43d7c3/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.4,
+          "ratingCount": 3456,
+          "price": "0.00",
+          "rank": 194,
+          "category": "6027"
+        },
+        {
+          "appId": 6749439526,
+          "name": "Deco - AI Home Design",
+          "publisher": "DeePix AI",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/56/fb/c056fbb9-c725-45bb-3b57-28f031868b97/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 1.7,
+          "ratingCount": 3,
+          "price": "0.00",
+          "rank": 198,
+          "category": "6027"
+        },
+        {
+          "appId": 6847540313,
+          "name": "豆有数 - 拼豆图纸助手",
+          "publisher": "小旋 王",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/00/46/0f004667-9ad8-008e-9a77-788ee4e4ea0d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 0,
+          "ratingCount": 0,
+          "price": "0.00",
+          "rank": 222,
+          "category": "6027"
+        },
+        {
+          "appId": 1217017670,
+          "name": "Logo Maker _ AI Design Creator",
+          "publisher": "CONTENT ARCADE (UK) LTD.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/be/ad/67beadc4-a323-7f30-8a1a-118d7f369dfd/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 19600,
+          "price": "0.00",
+          "rank": 228,
+          "category": "6027"
+        },
+        {
+          "appId": 1661709494,
+          "name": "Renovate AI - Home Remodel App",
+          "publisher": "Trial and Error, Inc",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/f8/c4/62f8c443-2a4e-60c4-928e-2c2a40cf7977/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 10900,
+          "price": "0.00",
+          "rank": 229,
+          "category": "6027"
+        },
+        {
+          "appId": 6790143181,
+          "name": "Room Planner : Home 3d Design",
+          "publisher": "Muhammad Nur Hazrul Hisham",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/9d/ca/d89dcac5-09a0-7e71-f86e-40c9eaf39c11/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
+          "rating": 3.6,
+          "ratingCount": 19,
+          "price": "0.00",
+          "rank": 232,
+          "category": "6027"
+        },
+        {
+          "appId": 1638890248,
+          "name": "Vidu AI: Photo Video Generator",
+          "publisher": "Monjur Morshed",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/57/05/24570572-3bb8-a177-f711-4373947f19a9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
+          "rating": 4.3,
+          "ratingCount": 405,
+          "price": "0.00",
+          "rank": 237,
+          "category": "6027"
+        },
+        {
+          "appId": 1492235157,
+          "name": "Passport Booth",
+          "publisher": "TAPUNIVERSE LLC",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/5e/b7/a95eb73a-9ce8-6530-6d11-4ba3d2385fc1/PassportBooth-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 16900,
+          "price": "0.00",
+          "rank": 240,
+          "category": "6027"
+        },
+        {
+          "appId": 6770871854,
+          "name": "Vency: AI Photo & Video Studio",
+          "publisher": "Insebia",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/6f/e4/636fe481-4eb9-6d01-2192-735e6ec22839/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
+          "rating": 5,
+          "ratingCount": 5,
+          "price": "0.00",
+          "rank": 246,
+          "category": "6027"
+        },
+        {
+          "appId": 6755180534,
+          "name": "Prompts for Midjourney AI: MLX",
+          "publisher": "Patel Sameer Ibrahim",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f0/a7/f0/f0a7f0bc-7734-7f2f-b389-fc94c2d72b74/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
+          "rating": 4.5,
+          "ratingCount": 799,
+          "price": "0.00",
+          "rank": 248,
+          "category": "6027"
+        },
+        {
+          "appId": 6444421373,
+          "name": "Floor Plan & AI Home - CamPlan",
+          "publisher": "CamPlan AI Ltd",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/ce/2f/74ce2fce-93b4-c6d1-723d-45e898a9ae68/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+          "rating": 4.7,
+          "ratingCount": 2565,
+          "price": "0.00",
+          "rank": 249,
+          "category": "6027"
+        },
+        {
+          "appId": 1337666644,
+          "name": "Flyer Maker + Poster Maker",
+          "publisher": "Bhavesh Gabani",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/ce/6d/eece6d6c-bbfd-8c92-22aa-3d4dce4cc927/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+          "rating": 4.8,
+          "ratingCount": 49100,
+          "price": "0.00",
+          "rank": 250,
+          "category": "6027"
+        }
+      ]
+    }
+  }
+}
