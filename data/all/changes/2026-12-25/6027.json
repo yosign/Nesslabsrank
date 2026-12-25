@@ -3,21 +3,10 @@
   "genre": "6027",
   "topRisers": [
     {
-      "appId": 6808945166,
-      "previous_rank": 241,
-      "current_rank": 147,
-      "rank_change": 94,
-      "category": "6027",
-      "date": "2026-12-25",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/a3/11/dba311db-dc32-e1af-2b8d-380485339033/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
-      "app_name": "Handy 3D Models For Bambu Lab",
-      "publisher": "Bushra Bibi"
-    },
-    {
       "appId": 6784614916,
       "previous_rank": 227,
-      "current_rank": 140,
-      "rank_change": 87,
+      "current_rank": 135,
+      "rank_change": 92,
       "category": "6027",
       "date": "2026-12-25",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/25/ee/7625eecc-2718-b070-0e72-6131a7bbc027/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
@@ -25,32 +14,21 @@
       "publisher": "Inspova, Inc."
     },
     {
-      "appId": 6472727759,
-      "previous_rank": 188,
-      "current_rank": 120,
-      "rank_change": 68,
+      "appId": 6808945166,
+      "previous_rank": 241,
+      "current_rank": 150,
+      "rank_change": 91,
       "category": "6027",
       "date": "2026-12-25",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/48/f1/ca48f166-30a8-327c-12ed-4536c7217b1a/appicon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
-      "app_name": "Uniform - 3D Editor",
-      "publisher": "Sparseal SL"
-    },
-    {
-      "appId": 6758740671,
-      "previous_rank": 127,
-      "current_rank": 61,
-      "rank_change": 66,
-      "category": "6027",
-      "date": "2026-12-25",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/72/07/727207d2-b878-ae88-760d-a872f9df5264/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
-      "app_name": "Oasis Studio",
-      "publisher": "Kinetic Oasis LLC"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/a3/11/dba311db-dc32-e1af-2b8d-380485339033/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+      "app_name": "Handy 3D Models For Bambu Lab",
+      "publisher": "Bushra Bibi"
     },
     {
       "appId": 6769044282,
       "previous_rank": 178,
-      "current_rank": 112,
-      "rank_change": 66,
+      "current_rank": 109,
+      "rank_change": 69,
       "category": "6027",
       "date": "2026-12-25",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/e2/9e/46e29e80-d80f-368c-951c-f0b4a9978be6/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
@@ -58,15 +36,37 @@
       "publisher": "Zain Ul Abadeen"
     },
     {
-      "appId": 6670361104,
-      "previous_rank": 187,
-      "current_rank": 141,
-      "rank_change": 46,
+      "appId": 6758740671,
+      "previous_rank": 127,
+      "current_rank": 62,
+      "rank_change": 65,
       "category": "6027",
       "date": "2026-12-25",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/f5/f9/3ff5f945-829d-a8d8-8a52-7f32a06c7767/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.jpeg/180x180bb.png",
-      "app_name": "Endless Zoom Canvas - ZoomArt",
-      "publisher": "Infinitefy OU"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/72/07/727207d2-b878-ae88-760d-a872f9df5264/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+      "app_name": "Oasis Studio",
+      "publisher": "Kinetic Oasis LLC"
+    },
+    {
+      "appId": 6472727759,
+      "previous_rank": 188,
+      "current_rank": 124,
+      "rank_change": 64,
+      "category": "6027",
+      "date": "2026-12-25",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/48/f1/ca48f166-30a8-327c-12ed-4536c7217b1a/appicon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+      "app_name": "Uniform - 3D Editor",
+      "publisher": "Sparseal SL"
+    },
+    {
+      "appId": 6763632360,
+      "previous_rank": 129,
+      "current_rank": 68,
+      "rank_change": 61,
+      "category": "6027",
+      "date": "2026-12-25",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/e8/cf/b8e8cf51-ecd8-9815-ab47-91daf88c0378/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/180x180bb.png",
+      "app_name": "Sketch Steps: AI Loomis Draw",
+      "publisher": "Recep Can Akdemir"
     }
   ]
 }
