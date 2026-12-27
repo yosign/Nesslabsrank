@@ -3,32 +3,10 @@
   "genre": "6007",
   "topRisers": [
     {
-      "appId": 645682444,
-      "previous_rank": 238,
-      "current_rank": 150,
-      "rank_change": 88,
-      "category": "6007",
-      "date": "2026-12-27",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/ef/3f/c1ef3f30-e908-ae74-a8ae-d2a2bec16334/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
-      "app_name": "Verizon Cloud",
-      "publisher": "Verizon Wireless"
-    },
-    {
-      "appId": 6480351200,
-      "previous_rank": 114,
-      "current_rank": 52,
-      "rank_change": 62,
-      "category": "6007",
-      "date": "2026-12-27",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/20/e1/6020e1cd-0ce7-843c-e008-dfcfae14e50f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
-      "app_name": "Pixa - Year in Pixels",
-      "publisher": "Tulip Tech AB"
-    },
-    {
       "appId": 608834326,
       "previous_rank": 249,
-      "current_rank": 187,
-      "rank_change": 62,
+      "current_rank": 166,
+      "rank_change": 83,
       "category": "6007",
       "date": "2026-12-27",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/3b/02/f63b026f-8964-540a-ee88-6b37a5cc2b06/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/180x180bb.png",
@@ -38,8 +16,8 @@
     {
       "appId": 1438388363,
       "previous_rank": 166,
-      "current_rank": 105,
-      "rank_change": 61,
+      "current_rank": 88,
+      "rank_change": 78,
       "category": "6007",
       "date": "2026-12-27",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/27/8c/f9278c5b-976e-aec5-8e11-19b7089d738e/AppIcon-pink-gr-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
@@ -49,8 +27,8 @@
     {
       "appId": 6758457625,
       "previous_rank": 246,
-      "current_rank": 199,
-      "rank_change": 47,
+      "current_rank": 169,
+      "rank_change": 77,
       "category": "6007",
       "date": "2026-12-27",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/9f/92/e89f9288-703e-1406-c200-8f21d9dcf50e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
@@ -58,15 +36,37 @@
       "publisher": "Second Round Inc."
     },
     {
+      "appId": 952578473,
+      "previous_rank": 193,
+      "current_rank": 124,
+      "rank_change": 69,
+      "category": "6007",
+      "date": "2026-12-27",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/15/e8/0915e8f3-f6c4-3dbf-0df4-f0821b6fb8dc/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/180x180bb.png",
+      "app_name": "TimeTree: Shared Calendar",
+      "publisher": "TimeTree, Inc."
+    },
+    {
       "appId": 6832701891,
       "previous_rank": 250,
-      "current_rank": 203,
-      "rank_change": 47,
+      "current_rank": 187,
+      "rank_change": 63,
       "category": "6007",
       "date": "2026-12-27",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/16/f1/7716f114-43eb-ec75-47ab-c49e774595af/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
       "app_name": "SeaSoul - Chat AI",
       "publisher": "Eliane Carneiro"
+    },
+    {
+      "appId": 1499198946,
+      "previous_rank": 158,
+      "current_rank": 99,
+      "rank_change": 59,
+      "category": "6007",
+      "date": "2026-12-27",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/59/ab/a559abc7-857c-1768-5ceb-95d4bc885530/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+      "app_name": "Structured: Daily Planner Todo",
+      "publisher": "unorderly GmbH"
     }
   ]
 }
