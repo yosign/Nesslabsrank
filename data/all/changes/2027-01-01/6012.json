@@ -5,8 +5,8 @@
     {
       "appId": 1493744997,
       "previous_rank": 239,
-      "current_rank": 87,
-      "rank_change": 152,
+      "current_rank": 132,
+      "rank_change": 107,
       "category": "6012",
       "date": "2027-01-01",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/51/92/e3519202-ca5e-99b1-e72e-52a727beae10/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/180x180bb.png",
@@ -14,10 +14,32 @@
       "publisher": "NEXTSTYLE TECHNOLOGY CO., LIMITED"
     },
     {
+      "appId": 1375330146,
+      "previous_rank": 250,
+      "current_rank": 180,
+      "rank_change": 70,
+      "category": "6012",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/7b/15/d77b15e2-059b-63e8-b33d-7d3ae6b89a66/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+      "app_name": "Super Slime Simulator",
+      "publisher": "Dramaton LTD"
+    },
+    {
+      "appId": 1357742931,
+      "previous_rank": 208,
+      "current_rank": 142,
+      "rank_change": 66,
+      "category": "6012",
+      "date": "2027-01-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/96/d4/3596d467-d733-c690-b853-4c4360c8fea5/app_icon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+      "app_name": "Church Center",
+      "publisher": "Ministry Centered Technologies"
+    },
+    {
       "appId": 1582810683,
       "previous_rank": 117,
-      "current_rank": 48,
-      "rank_change": 69,
+      "current_rank": 52,
+      "rank_change": 65,
       "category": "6012",
       "date": "2027-01-01",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/c0/99/6bc099da-9ce6-b975-dfe2-f17f1931d70f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/180x180bb.png",
@@ -27,8 +49,8 @@
     {
       "appId": 6504404937,
       "previous_rank": 159,
-      "current_rank": 91,
-      "rank_change": 68,
+      "current_rank": 103,
+      "rank_change": 56,
       "category": "6012",
       "date": "2027-01-01",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/85/00/688500f6-5e13-dfab-fe06-b4d00370fdf1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
@@ -36,37 +58,15 @@
       "publisher": "SiHai"
     },
     {
-      "appId": 351091731,
-      "previous_rank": 209,
-      "current_rank": 176,
-      "rank_change": 33,
+      "appId": 1137885597,
+      "previous_rank": 178,
+      "current_rank": 126,
+      "rank_change": 52,
       "category": "6012",
       "date": "2027-01-01",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/6b/6f/7b6b6f39-75f4-62c8-9067-4384d281d408/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
-      "app_name": "Dianping: Discover Good Places",
-      "publisher": "Hanhai Information Technology (Shanghai) Co.Ltd"
-    },
-    {
-      "appId": 443831139,
-      "previous_rank": 146,
-      "current_rank": 114,
-      "rank_change": 32,
-      "category": "6012",
-      "date": "2027-01-01",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/58/93/3b58938f-9894-bdb5-07df-41f88a711565/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
-      "app_name": "Resident Portal Mobile",
-      "publisher": "Entrata, Inc."
-    },
-    {
-      "appId": 414012602,
-      "previous_rank": 58,
-      "current_rank": 27,
-      "rank_change": 31,
-      "category": "6012",
-      "date": "2027-01-01",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/af/3e/89af3e27-f10f-e803-1bbc-316f6bc711ee/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/180x180bb.png",
-      "app_name": "Great Clips Online Check-in",
-      "publisher": "Great Clips"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/31/63/ed3163a1-d08b-9ff0-a76b-d35a5d5873b7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/180x180bb.png",
+      "app_name": "Nanit",
+      "publisher": "Udisense inc."
     }
   ]
 }
