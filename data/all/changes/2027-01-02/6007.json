@@ -5,8 +5,8 @@
     {
       "appId": 1532634346,
       "previous_rank": 214,
-      "current_rank": 72,
-      "rank_change": 142,
+      "current_rank": 83,
+      "rank_change": 131,
       "category": "6007",
       "date": "2027-01-02",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/91/0b/7f910b08-96c6-550a-b7f7-01f7fd4d09e4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/180x180bb.png",
@@ -14,32 +14,10 @@
       "publisher": "GeWare Technology Limited"
     },
     {
-      "appId": 1457872372,
-      "previous_rank": 126,
-      "current_rank": 37,
-      "rank_change": 89,
-      "category": "6007",
-      "date": "2027-01-02",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/ef/66/98ef6679-cd1c-8668-231d-a9a8f86c46c3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
-      "app_name": "Lantern: Fast, Secure ***",
-      "publisher": "Brave New Software Project, Inc"
-    },
-    {
-      "appId": 6502579498,
-      "previous_rank": 124,
-      "current_rank": 46,
-      "rank_change": 78,
-      "category": "6007",
-      "date": "2027-01-02",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/e9/24/9ae924b5-3348-69ef-512e-4e4334c69f23/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
-      "app_name": "PocketPal AI",
-      "publisher": "Gooya UG (haftungsbeschraenkt)"
-    },
-    {
       "appId": 6476824223,
       "previous_rank": 130,
-      "current_rank": 55,
-      "rank_change": 75,
+      "current_rank": 28,
+      "rank_change": 102,
       "category": "6007",
       "date": "2027-01-02",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/84/d8/5384d8a2-efcf-2dc9-d434-b64e2243206d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
@@ -49,8 +27,8 @@
     {
       "appId": 6443918070,
       "previous_rank": 172,
-      "current_rank": 103,
-      "rank_change": 69,
+      "current_rank": 71,
+      "rank_change": 101,
       "category": "6007",
       "date": "2027-01-02",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/34/82/ad3482b2-9505-1c33-648a-2bfe674df99c/NewAppIcon-0-0-1x_U007ephone-0-1-85-220.png/180x180bb.png",
@@ -58,15 +36,37 @@
       "publisher": "Sebastian Roehl"
     },
     {
+      "appId": 6502579498,
+      "previous_rank": 124,
+      "current_rank": 35,
+      "rank_change": 89,
+      "category": "6007",
+      "date": "2027-01-02",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/e9/24/9ae924b5-3348-69ef-512e-4e4334c69f23/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.png",
+      "app_name": "PocketPal AI",
+      "publisher": "Gooya UG (haftungsbeschraenkt)"
+    },
+    {
       "appId": 1048191045,
       "previous_rank": 246,
-      "current_rank": 183,
-      "rank_change": 63,
+      "current_rank": 159,
+      "rank_change": 87,
       "category": "6007",
       "date": "2027-01-02",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/6f/b4/e7/6fb4e7ed-10df-119a-b2d3-138d9af2c81b/AppIcon-1x_U007emarketing-0-7-0-85-220.png/180x180bb.png",
       "app_name": "HabitShare - Habit Tracker",
       "publisher": "Lucas Bickston"
+    },
+    {
+      "appId": 1457872372,
+      "previous_rank": 126,
+      "current_rank": 42,
+      "rank_change": 84,
+      "category": "6007",
+      "date": "2027-01-02",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/ef/66/98ef6679-cd1c-8668-231d-a9a8f86c46c3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/180x180bb.png",
+      "app_name": "Lantern: Fast, Secure ***",
+      "publisher": "Brave New Software Project, Inc"
     }
   ]
 }
